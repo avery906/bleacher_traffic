@@ -1,0 +1,1378 @@
+game_pk,game_date,game_datetime,season,game_type,detailed_state,home_team_name,away_team_name,home_score,away_score,venue_name,series_description
+263810,2010-04-05,2010-04-05T18:05:00Z,2010,R,Final,Chicago White Sox,Cleveland Indians,6.0,0.0,U.S. Cellular Field,Regular Season
+263831,2010-04-07,2010-04-08T00:10:00Z,2010,R,Final,Chicago White Sox,Cleveland Indians,3.0,5.0,U.S. Cellular Field,Regular Season
+263846,2010-04-08,2010-04-09T00:10:00Z,2010,R,Final,Chicago White Sox,Cleveland Indians,3.0,5.0,U.S. Cellular Field,Regular Season
+263860,2010-04-09,2010-04-10T00:10:00Z,2010,R,Final,Chicago White Sox,Minnesota Twins,3.0,4.0,U.S. Cellular Field,Regular Season
+263876,2010-04-10,2010-04-10T17:05:00Z,2010,R,Final,Chicago White Sox,Minnesota Twins,1.0,2.0,U.S. Cellular Field,Regular Season
+263890,2010-04-11,2010-04-11T18:05:00Z,2010,R,Final,Chicago White Sox,Minnesota Twins,5.0,4.0,U.S. Cellular Field,Regular Season
+264012,2010-04-20,2010-04-21T00:10:00Z,2010,R,Final,Chicago White Sox,Tampa Bay Rays,4.0,1.0,U.S. Cellular Field,Regular Season
+264027,2010-04-21,2010-04-22T00:10:00Z,2010,R,Final,Chicago White Sox,Tampa Bay Rays,0.0,12.0,U.S. Cellular Field,Regular Season
+264039,2010-04-22,2010-04-23T00:10:00Z,2010,R,Final,Chicago White Sox,Tampa Bay Rays,2.0,10.0,U.S. Cellular Field,Regular Season
+264054,2010-04-23,2010-04-24T00:10:00Z,2010,R,Final,Chicago White Sox,Seattle Mariners,7.0,6.0,U.S. Cellular Field,Regular Season
+264069,2010-04-24,2010-04-24T20:10:00Z,2010,R,Final,Chicago White Sox,Seattle Mariners,5.0,4.0,U.S. Cellular Field,Regular Season
+264084,2010-04-25,2010-04-25T18:05:00Z,2010,R,Final,Chicago White Sox,Seattle Mariners,3.0,2.0,U.S. Cellular Field,Regular Season
+264187,2010-05-03,2010-05-04T00:10:00Z,2010,R,Final,Chicago White Sox,Kansas City Royals,5.0,1.0,U.S. Cellular Field,Regular Season
+264199,2010-05-04,2010-05-05T00:10:00Z,2010,R,Final,Chicago White Sox,Kansas City Royals,2.0,7.0,U.S. Cellular Field,Regular Season
+264214,2010-05-05,2010-05-06T00:10:00Z,2010,R,Final,Chicago White Sox,Kansas City Royals,9.0,2.0,U.S. Cellular Field,Regular Season
+264232,2010-05-06,2010-05-07T00:10:00Z,2010,R,Final,Chicago White Sox,Toronto Blue Jays,0.0,2.0,U.S. Cellular Field,Regular Season
+264247,2010-05-07,2010-05-08T00:10:00Z,2010,R,Final,Chicago White Sox,Toronto Blue Jays,4.0,7.0,U.S. Cellular Field,Regular Season
+264262,2010-05-08,2010-05-08T23:05:00Z,2010,R,Final,Chicago White Sox,Toronto Blue Jays,7.0,3.0,U.S. Cellular Field,Regular Season
+264277,2010-05-09,2010-05-09T18:05:00Z,2010,R,Final,Chicago White Sox,Toronto Blue Jays,7.0,9.0,U.S. Cellular Field,Regular Season
+264402,2010-05-19,2010-05-20T00:10:00Z,2010,R,Final,Chicago White Sox,Los Angeles Angels,2.0,3.0,U.S. Cellular Field,Regular Season
+264417,2010-05-20,2010-05-21T00:10:00Z,2010,R,Final,Chicago White Sox,Los Angeles Angels,5.0,6.0,U.S. Cellular Field,Regular Season
+264439,2010-05-21,2010-05-22T00:10:00Z,2010,R,Final,Chicago White Sox,Florida Marlins,8.0,0.0,U.S. Cellular Field,Regular Season
+264454,2010-05-22,2010-05-22T18:05:00Z,2010,R,Final,Chicago White Sox,Florida Marlins,4.0,1.0,U.S. Cellular Field,Regular Season
+264469,2010-05-23,2010-05-23T18:05:00Z,2010,R,Final,Chicago White Sox,Florida Marlins,0.0,13.0,U.S. Cellular Field,Regular Season
+264591,2010-06-01,2010-06-02T00:10:00Z,2010,R,Final,Chicago White Sox,Texas Rangers,6.0,9.0,U.S. Cellular Field,Regular Season
+264606,2010-06-02,2010-06-03T00:10:00Z,2010,R,Final,Chicago White Sox,Texas Rangers,5.0,9.0,U.S. Cellular Field,Regular Season
+264618,2010-06-03,2010-06-04T00:10:00Z,2010,R,Final,Chicago White Sox,Texas Rangers,4.0,3.0,U.S. Cellular Field,Regular Season
+264624,2010-06-04,2010-06-05T00:10:00Z,2010,R,Final,Chicago White Sox,Cleveland Indians,1.0,10.0,U.S. Cellular Field,Regular Season
+264639,2010-06-05,2010-06-05T23:05:00Z,2010,R,Final,Chicago White Sox,Cleveland Indians,1.0,3.0,U.S. Cellular Field,Regular Season
+264654,2010-06-06,2010-06-06T18:05:00Z,2010,R,Final,Chicago White Sox,Cleveland Indians,8.0,7.0,U.S. Cellular Field,Regular Season
+264677,2010-06-08,2010-06-09T00:10:00Z,2010,R,Final,Chicago White Sox,Detroit Tigers,2.0,7.0,U.S. Cellular Field,Regular Season
+264692,2010-06-09,2010-06-10T00:10:00Z,2010,R,Final,Chicago White Sox,Detroit Tigers,15.0,3.0,U.S. Cellular Field,Regular Season
+264707,2010-06-10,2010-06-10T18:05:00Z,2010,R,Final,Chicago White Sox,Detroit Tigers,3.0,0.0,U.S. Cellular Field,Regular Season
+264856,2010-06-22,2010-06-23T00:10:00Z,2010,R,Final,Chicago White Sox,Atlanta Braves,9.0,6.0,U.S. Cellular Field,Regular Season
+264871,2010-06-23,2010-06-24T00:10:00Z,2010,R,Final,Chicago White Sox,Atlanta Braves,4.0,2.0,U.S. Cellular Field,Regular Season
+264886,2010-06-24,2010-06-24T18:05:00Z,2010,R,Final,Chicago White Sox,Atlanta Braves,2.0,0.0,U.S. Cellular Field,Regular Season
+264898,2010-06-25,2010-06-25T20:05:00Z,2010,R,Final,Chicago White Sox,Chicago Cubs,6.0,0.0,U.S. Cellular Field,Regular Season
+264914,2010-06-26,2010-06-26T23:10:00Z,2010,R,Final,Chicago White Sox,Chicago Cubs,3.0,2.0,U.S. Cellular Field,Regular Season
+264928,2010-06-27,2010-06-27T18:05:00Z,2010,R,Final,Chicago White Sox,Chicago Cubs,6.0,8.0,U.S. Cellular Field,Regular Season
+265039,2010-07-05,2010-07-05T23:05:00Z,2010,R,Final,Chicago White Sox,Los Angeles Angels,9.0,2.0,U.S. Cellular Field,Regular Season
+265050,2010-07-06,2010-07-07T00:10:00Z,2010,R,Final,Chicago White Sox,Los Angeles Angels,4.0,1.0,U.S. Cellular Field,Regular Season
+265065,2010-07-07,2010-07-08T00:10:00Z,2010,R,Final,Chicago White Sox,Los Angeles Angels,5.0,2.0,U.S. Cellular Field,Regular Season
+265080,2010-07-08,2010-07-08T18:05:00Z,2010,R,Final,Chicago White Sox,Los Angeles Angels,1.0,0.0,U.S. Cellular Field,Regular Season
+265099,2010-07-09,2010-07-10T00:10:00Z,2010,R,Final,Chicago White Sox,Kansas City Royals,8.0,2.0,U.S. Cellular Field,Regular Season
+265114,2010-07-10,2010-07-10T23:05:00Z,2010,R,Final,Chicago White Sox,Kansas City Royals,5.0,1.0,U.S. Cellular Field,Regular Season
+265129,2010-07-11,2010-07-11T18:05:00Z,2010,R,Final,Chicago White Sox,Kansas City Royals,15.0,5.0,U.S. Cellular Field,Regular Season
+265295,2010-07-26,2010-07-27T00:10:00Z,2010,R,Final,Chicago White Sox,Seattle Mariners,6.0,1.0,U.S. Cellular Field,Regular Season
+265309,2010-07-27,2010-07-28T00:10:00Z,2010,R,Final,Chicago White Sox,Seattle Mariners,11.0,0.0,U.S. Cellular Field,Regular Season
+265324,2010-07-28,2010-07-29T00:10:00Z,2010,R,Final,Chicago White Sox,Seattle Mariners,6.0,5.0,U.S. Cellular Field,Regular Season
+265337,2010-07-29,2010-07-30T00:10:00Z,2010,R,Final,Chicago White Sox,Seattle Mariners,9.0,5.0,U.S. Cellular Field,Regular Season
+265347,2010-07-30,2010-07-31T00:10:00Z,2010,R,Final,Chicago White Sox,Oakland Athletics,6.0,1.0,U.S. Cellular Field,Regular Season
+265363,2010-07-31,2010-07-31T23:05:00Z,2010,R,Final,Chicago White Sox,Oakland Athletics,2.0,6.0,U.S. Cellular Field,Regular Season
+265377,2010-08-01,2010-08-01T18:05:00Z,2010,R,Final,Chicago White Sox,Oakland Athletics,4.0,1.0,U.S. Cellular Field,Regular Season
+265495,2010-08-10,2010-08-11T00:10:00Z,2010,R,Final,Chicago White Sox,Minnesota Twins,6.0,12.0,U.S. Cellular Field,Regular Season
+265510,2010-08-11,2010-08-12T00:10:00Z,2010,R,Final,Chicago White Sox,Minnesota Twins,6.0,1.0,U.S. Cellular Field,Regular Season
+265525,2010-08-12,2010-08-13T00:10:00Z,2010,R,Final,Chicago White Sox,Minnesota Twins,1.0,6.0,U.S. Cellular Field,Regular Season
+265532,2010-08-13,2010-08-14T00:10:00Z,2010,R,Final,Chicago White Sox,Detroit Tigers,8.0,4.0,U.S. Cellular Field,Regular Season
+265548,2010-08-14,2010-08-14T23:05:00Z,2010,R,Final,Chicago White Sox,Detroit Tigers,2.0,3.0,U.S. Cellular Field,Regular Season
+265562,2010-08-15,2010-08-15T18:05:00Z,2010,R,Final,Chicago White Sox,Detroit Tigers,8.0,13.0,U.S. Cellular Field,Regular Season
+265682,2010-08-24,2010-08-25T00:10:00Z,2010,R,Final,Chicago White Sox,Baltimore Orioles,7.0,5.0,U.S. Cellular Field,Regular Season
+265697,2010-08-25,2010-08-26T00:10:00Z,2010,R,Final,Chicago White Sox,Baltimore Orioles,2.0,4.0,U.S. Cellular Field,Regular Season
+265711,2010-08-26,2010-08-27T00:10:00Z,2010,R,Final,Chicago White Sox,Baltimore Orioles,8.0,0.0,U.S. Cellular Field,Regular Season
+265727,2010-08-27,2010-08-28T00:10:00Z,2010,R,Final,Chicago White Sox,New York Yankees,9.0,4.0,U.S. Cellular Field,Regular Season
+265743,2010-08-28,2010-08-28T23:05:00Z,2010,R,Final,Chicago White Sox,New York Yankees,9.0,12.0,U.S. Cellular Field,Regular Season
+265757,2010-08-29,2010-08-29T18:05:00Z,2010,R,Final,Chicago White Sox,New York Yankees,1.0,2.0,U.S. Cellular Field,Regular Season
+265913,2010-09-10,2010-09-11T00:10:00Z,2010,R,Final,Chicago White Sox,Kansas City Royals,4.0,3.0,U.S. Cellular Field,Regular Season
+265928,2010-09-11,2010-09-11T23:05:00Z,2010,R,Final,Chicago White Sox,Kansas City Royals,2.0,8.0,U.S. Cellular Field,Regular Season
+265943,2010-09-12,2010-09-12T18:05:00Z,2010,R,Final,Chicago White Sox,Kansas City Royals,12.0,6.0,U.S. Cellular Field,Regular Season
+265968,2010-09-14,2010-09-15T00:10:00Z,2010,R,Final,Chicago White Sox,Minnesota Twins,3.0,9.0,U.S. Cellular Field,Regular Season
+265983,2010-09-15,2010-09-16T00:10:00Z,2010,R,Final,Chicago White Sox,Minnesota Twins,3.0,9.0,U.S. Cellular Field,Regular Season
+265996,2010-09-16,2010-09-17T00:10:00Z,2010,R,Final,Chicago White Sox,Minnesota Twins,5.0,8.0,U.S. Cellular Field,Regular Season
+266006,2010-09-17,2010-09-18T00:10:00Z,2010,R,Final,Chicago White Sox,Detroit Tigers,2.0,9.0,U.S. Cellular Field,Regular Season
+266021,2010-09-18,2010-09-18T20:10:00Z,2010,R,Final,Chicago White Sox,Detroit Tigers,3.0,6.0,U.S. Cellular Field,Regular Season
+266036,2010-09-19,2010-09-20T00:05:00Z,2010,R,Final,Chicago White Sox,Detroit Tigers,7.0,9.0,U.S. Cellular Field,Regular Season
+266140,2010-09-27,2010-09-28T00:10:00Z,2010,R,Final,Chicago White Sox,Boston Red Sox,1.0,6.0,U.S. Cellular Field,Regular Season
+266153,2010-09-28,2010-09-29T00:10:00Z,2010,R,Final,Chicago White Sox,Boston Red Sox,5.0,4.0,U.S. Cellular Field,Regular Season
+266168,2010-09-29,2010-09-30T00:10:00Z,2010,R,Final,Chicago White Sox,Boston Red Sox,5.0,2.0,U.S. Cellular Field,Regular Season
+266183,2010-09-30,2010-10-01T00:10:00Z,2010,R,Final,Chicago White Sox,Boston Red Sox,8.0,2.0,U.S. Cellular Field,Regular Season
+266196,2010-10-01,2010-10-02T00:10:00Z,2010,R,Final,Chicago White Sox,Cleveland Indians,3.0,7.0,U.S. Cellular Field,Regular Season
+266211,2010-10-02,2010-10-02T23:05:00Z,2010,R,Completed Early,Chicago White Sox,Cleveland Indians,6.0,2.0,U.S. Cellular Field,Regular Season
+266226,2010-10-03,2010-10-03T18:05:00Z,2010,R,Final,Chicago White Sox,Cleveland Indians,6.0,5.0,U.S. Cellular Field,Regular Season
+286984,2011-04-07,2011-04-07T18:10:00Z,2011,R,Final,Chicago White Sox,Tampa Bay Rays,5.0,1.0,U.S. Cellular Field,Regular Season
+286997,2011-04-08,2011-04-09T00:10:00Z,2011,R,Final,Chicago White Sox,Tampa Bay Rays,7.0,9.0,U.S. Cellular Field,Regular Season
+287012,2011-04-09,2011-04-09T20:10:00Z,2011,R,Final,Chicago White Sox,Tampa Bay Rays,4.0,2.0,U.S. Cellular Field,Regular Season
+287027,2011-04-10,2011-04-10T18:10:00Z,2011,R,Final,Chicago White Sox,Tampa Bay Rays,6.0,1.0,U.S. Cellular Field,Regular Season
+287036,2011-04-11,2011-04-12T00:10:00Z,2011,R,Final,Chicago White Sox,Oakland Athletics,1.0,2.0,U.S. Cellular Field,Regular Season
+287050,2011-04-12,2011-04-13T00:10:00Z,2011,R,Final,Chicago White Sox,Oakland Athletics,6.0,5.0,U.S. Cellular Field,Regular Season
+287065,2011-04-13,2011-04-13T18:10:00Z,2011,R,Final,Chicago White Sox,Oakland Athletics,4.0,7.0,U.S. Cellular Field,Regular Season
+287081,2011-04-15,2011-04-16T00:10:00Z,2011,R,Final,Chicago White Sox,Los Angeles Angels,3.0,4.0,U.S. Cellular Field,Regular Season
+287096,2011-04-16,2011-04-16T20:10:00Z,2011,R,Final,Chicago White Sox,Los Angeles Angels,2.0,7.0,U.S. Cellular Field,Regular Season
+287111,2011-04-17,2011-04-17T18:10:00Z,2011,R,Final,Chicago White Sox,Los Angeles Angels,2.0,4.0,U.S. Cellular Field,Regular Season
+287272,2011-04-29,2011-04-30T00:10:00Z,2011,R,Final,Chicago White Sox,Baltimore Orioles,4.0,10.0,U.S. Cellular Field,Regular Season
+287287,2011-04-30,2011-04-30T23:10:00Z,2011,R,Final,Chicago White Sox,Baltimore Orioles,2.0,6.0,U.S. Cellular Field,Regular Season
+287302,2011-05-01,2011-05-01T18:10:00Z,2011,R,Final,Chicago White Sox,Baltimore Orioles,4.0,6.0,U.S. Cellular Field,Regular Season
+287317,2011-05-02,2011-05-03T00:10:00Z,2011,R,Final,Chicago White Sox,Baltimore Orioles,6.0,2.0,U.S. Cellular Field,Regular Season
+287334,2011-05-03,2011-05-04T00:10:00Z,2011,R,Final,Chicago White Sox,Minnesota Twins,0.0,1.0,U.S. Cellular Field,Regular Season
+287349,2011-05-04,2011-05-04T18:10:00Z,2011,R,Final,Chicago White Sox,Minnesota Twins,2.0,3.0,U.S. Cellular Field,Regular Season
+287516,2011-05-16,2011-05-17T00:10:00Z,2011,R,Final,Chicago White Sox,Texas Rangers,0.0,4.0,U.S. Cellular Field,Regular Season
+287531,2011-05-17,2011-05-18T00:10:00Z,2011,R,Final,Chicago White Sox,Texas Rangers,4.0,3.0,U.S. Cellular Field,Regular Season
+287536,2011-05-18,2011-05-19T00:10:00Z,2011,R,Final,Chicago White Sox,Cleveland Indians,1.0,0.0,U.S. Cellular Field,Regular Season
+287551,2011-05-19,2011-05-20T00:10:00Z,2011,R,Final,Chicago White Sox,Cleveland Indians,8.0,2.0,U.S. Cellular Field,Regular Season
+287569,2011-05-20,2011-05-21T00:10:00Z,2011,R,Final,Chicago White Sox,Los Angeles Dodgers,4.0,6.0,U.S. Cellular Field,Regular Season
+287584,2011-05-21,2011-05-21T18:10:00Z,2011,R,Final,Chicago White Sox,Los Angeles Dodgers,9.0,2.0,U.S. Cellular Field,Regular Season
+287599,2011-05-22,2011-05-22T18:10:00Z,2011,R,Final,Chicago White Sox,Los Angeles Dodgers,8.0,3.0,U.S. Cellular Field,Regular Season
+287756,2011-06-03,2011-06-04T00:10:00Z,2011,R,Final,Chicago White Sox,Detroit Tigers,6.0,4.0,U.S. Cellular Field,Regular Season
+287771,2011-06-04,2011-06-04T23:10:00Z,2011,R,Final,Chicago White Sox,Detroit Tigers,2.0,4.0,U.S. Cellular Field,Regular Season
+287786,2011-06-05,2011-06-05T18:10:00Z,2011,R,Final,Chicago White Sox,Detroit Tigers,3.0,7.0,U.S. Cellular Field,Regular Season
+287805,2011-06-06,2011-06-07T00:10:00Z,2011,R,Final,Chicago White Sox,Seattle Mariners,3.0,1.0,U.S. Cellular Field,Regular Season
+287819,2011-06-07,2011-06-08T00:10:00Z,2011,R,Final,Chicago White Sox,Seattle Mariners,5.0,1.0,U.S. Cellular Field,Regular Season
+287834,2011-06-08,2011-06-09T00:10:00Z,2011,R,Final,Chicago White Sox,Seattle Mariners,4.0,7.0,U.S. Cellular Field,Regular Season
+287846,2011-06-09,2011-06-10T00:10:00Z,2011,R,Final,Chicago White Sox,Oakland Athletics,9.0,4.0,U.S. Cellular Field,Regular Season
+287861,2011-06-10,2011-06-11T00:10:00Z,2011,R,Final,Chicago White Sox,Oakland Athletics,5.0,7.0,U.S. Cellular Field,Regular Season
+287876,2011-06-11,2011-06-11T23:10:00Z,2011,R,Final,Chicago White Sox,Oakland Athletics,3.0,2.0,U.S. Cellular Field,Regular Season
+287891,2011-06-12,2011-06-12T18:10:00Z,2011,R,Final,Chicago White Sox,Oakland Athletics,5.0,4.0,U.S. Cellular Field,Regular Season
+287994,2011-06-20,2011-06-21T00:10:00Z,2011,R,Final,Chicago White Sox,Chicago Cubs,3.0,6.0,U.S. Cellular Field,Regular Season
+288005,2011-06-21,2011-06-22T00:10:00Z,2011,R,Final,Chicago White Sox,Chicago Cubs,3.0,2.0,U.S. Cellular Field,Regular Season
+288020,2011-06-22,2011-06-23T00:10:00Z,2011,R,Final,Chicago White Sox,Chicago Cubs,4.0,3.0,U.S. Cellular Field,Regular Season
+288051,2011-06-24,2011-06-25T00:10:00Z,2011,R,Final,Chicago White Sox,Washington Nationals,5.0,9.0,U.S. Cellular Field,Regular Season
+288066,2011-06-25,2011-06-25T20:10:00Z,2011,R,Final,Chicago White Sox,Washington Nationals,3.0,0.0,U.S. Cellular Field,Regular Season
+288081,2011-06-26,2011-06-26T18:10:00Z,2011,R,Final,Chicago White Sox,Washington Nationals,1.0,2.0,U.S. Cellular Field,Regular Season
+288179,2011-07-04,2011-07-04T23:10:00Z,2011,R,Final,Chicago White Sox,Kansas City Royals,5.0,4.0,U.S. Cellular Field,Regular Season
+288194,2011-07-05,2011-07-06T00:10:00Z,2011,R,Final,Chicago White Sox,Kansas City Royals,3.0,5.0,U.S. Cellular Field,Regular Season
+288209,2011-07-06,2011-07-06T18:10:00Z,2011,R,Final,Chicago White Sox,Kansas City Royals,1.0,4.0,U.S. Cellular Field,Regular Season
+288224,2011-07-07,2011-07-08T00:10:00Z,2011,R,Final,Chicago White Sox,Minnesota Twins,2.0,6.0,U.S. Cellular Field,Regular Season
+288238,2011-07-08,2011-07-09T00:10:00Z,2011,R,Final,Chicago White Sox,Minnesota Twins,5.0,8.0,U.S. Cellular Field,Regular Season
+288253,2011-07-09,2011-07-09T20:10:00Z,2011,R,Final,Chicago White Sox,Minnesota Twins,4.0,3.0,U.S. Cellular Field,Regular Season
+288268,2011-07-10,2011-07-10T18:10:00Z,2011,R,Final,Chicago White Sox,Minnesota Twins,3.0,6.0,U.S. Cellular Field,Regular Season
+288424,2011-07-25,2011-07-26T00:10:00Z,2011,R,Final,Chicago White Sox,Detroit Tigers,6.0,3.0,U.S. Cellular Field,Regular Season
+288438,2011-07-26,2011-07-27T00:10:00Z,2011,R,Final,Chicago White Sox,Detroit Tigers,4.0,5.0,U.S. Cellular Field,Regular Season
+288453,2011-07-27,2011-07-27T18:10:00Z,2011,R,Final,Chicago White Sox,Detroit Tigers,2.0,1.0,U.S. Cellular Field,Regular Season
+288478,2011-07-29,2011-07-30T00:10:00Z,2011,R,Final,Chicago White Sox,Boston Red Sox,3.0,1.0,U.S. Cellular Field,Regular Season
+288493,2011-07-30,2011-07-30T23:10:00Z,2011,R,Final,Chicago White Sox,Boston Red Sox,2.0,10.0,U.S. Cellular Field,Regular Season
+288508,2011-07-31,2011-07-31T18:10:00Z,2011,R,Final,Chicago White Sox,Boston Red Sox,3.0,5.0,U.S. Cellular Field,Regular Season
+288527,2011-08-01,2011-08-02T00:10:00Z,2011,R,Final,Chicago White Sox,New York Yankees,2.0,3.0,U.S. Cellular Field,Regular Season
+288540,2011-08-02,2011-08-03T00:10:00Z,2011,R,Completed Early,Chicago White Sox,New York Yankees,0.0,6.0,U.S. Cellular Field,Regular Season
+288555,2011-08-03,2011-08-04T00:10:00Z,2011,R,Final,Chicago White Sox,New York Yankees,7.0,18.0,U.S. Cellular Field,Regular Season
+288565,2011-08-04,2011-08-05T00:10:00Z,2011,R,Final,Chicago White Sox,New York Yankees,2.0,7.0,U.S. Cellular Field,Regular Season
+288672,2011-08-12,2011-08-13T00:10:00Z,2011,R,Final,Chicago White Sox,Kansas City Royals,1.0,5.0,U.S. Cellular Field,Regular Season
+288687,2011-08-13,2011-08-13T23:10:00Z,2011,R,Final,Chicago White Sox,Kansas City Royals,5.0,4.0,U.S. Cellular Field,Regular Season
+288702,2011-08-14,2011-08-14T18:10:00Z,2011,R,Final,Chicago White Sox,Kansas City Royals,6.0,2.0,U.S. Cellular Field,Regular Season
+288727,2011-08-16,2011-08-17T00:10:00Z,2011,R,Final,Chicago White Sox,Cleveland Indians,8.0,7.0,U.S. Cellular Field,Regular Season
+288742,2011-08-17,2011-08-18T00:10:00Z,2011,R,Final,Chicago White Sox,Cleveland Indians,1.0,4.0,U.S. Cellular Field,Regular Season
+288755,2011-08-18,2011-08-19T00:10:00Z,2011,R,Final,Chicago White Sox,Cleveland Indians,2.0,4.0,U.S. Cellular Field,Regular Season
+288775,2011-08-19,2011-08-20T00:10:00Z,2011,R,Final,Chicago White Sox,Texas Rangers,4.0,7.0,U.S. Cellular Field,Regular Season
+288790,2011-08-20,2011-08-20T23:10:00Z,2011,R,Final,Chicago White Sox,Texas Rangers,3.0,2.0,U.S. Cellular Field,Regular Season
+288805,2011-08-21,2011-08-21T18:10:00Z,2011,R,Final,Chicago White Sox,Texas Rangers,10.0,0.0,U.S. Cellular Field,Regular Season
+288907,2011-08-29,2011-08-30T00:10:00Z,2011,R,Final,Chicago White Sox,Minnesota Twins,3.0,0.0,U.S. Cellular Field,Regular Season
+288919,2011-08-30,2011-08-31T00:10:00Z,2011,R,Final,Chicago White Sox,Minnesota Twins,8.0,6.0,U.S. Cellular Field,Regular Season
+288934,2011-08-31,2011-08-31T18:10:00Z,2011,R,Final,Chicago White Sox,Minnesota Twins,6.0,7.0,U.S. Cellular Field,Regular Season
+289044,2011-09-08,2011-09-09T00:10:00Z,2011,R,Final,Chicago White Sox,Cleveland Indians,8.0,1.0,U.S. Cellular Field,Regular Season
+289054,2011-09-09,2011-09-10T00:10:00Z,2011,R,Final,Chicago White Sox,Cleveland Indians,4.0,8.0,U.S. Cellular Field,Regular Season
+289069,2011-09-10,2011-09-10T20:10:00Z,2011,R,Final,Chicago White Sox,Cleveland Indians,7.0,3.0,U.S. Cellular Field,Regular Season
+289084,2011-09-11,2011-09-11T18:10:00Z,2011,R,Final,Chicago White Sox,Cleveland Indians,3.0,7.0,U.S. Cellular Field,Regular Season
+289097,2011-09-12,2011-09-13T00:10:00Z,2011,R,Final,Chicago White Sox,Detroit Tigers,4.0,14.0,U.S. Cellular Field,Regular Season
+289110,2011-09-13,2011-09-14T00:10:00Z,2011,R,Final,Chicago White Sox,Detroit Tigers,0.0,5.0,U.S. Cellular Field,Regular Season
+289125,2011-09-14,2011-09-14T18:10:00Z,2011,R,Final,Chicago White Sox,Detroit Tigers,5.0,6.0,U.S. Cellular Field,Regular Season
+289242,2011-09-23,2011-09-24T00:10:00Z,2011,R,Final,Chicago White Sox,Kansas City Royals,1.0,11.0,U.S. Cellular Field,Regular Season
+289257,2011-09-24,2011-09-24T23:10:00Z,2011,R,Final,Chicago White Sox,Kansas City Royals,6.0,3.0,U.S. Cellular Field,Regular Season
+289272,2011-09-25,2011-09-25T18:10:00Z,2011,R,Final,Chicago White Sox,Kansas City Royals,1.0,2.0,U.S. Cellular Field,Regular Season
+289293,2011-09-26,2011-09-27T00:10:00Z,2011,R,Final,Chicago White Sox,Toronto Blue Jays,4.0,3.0,U.S. Cellular Field,Regular Season
+289308,2011-09-27,2011-09-28T00:10:00Z,2011,R,Final,Chicago White Sox,Toronto Blue Jays,2.0,1.0,U.S. Cellular Field,Regular Season
+289323,2011-09-28,2011-09-28T18:10:00Z,2011,R,Final,Chicago White Sox,Toronto Blue Jays,2.0,3.0,U.S. Cellular Field,Regular Season
+317834,2012-04-13,2012-04-13T18:10:00Z,2012,R,Final,Chicago White Sox,Detroit Tigers,5.0,2.0,U.S. Cellular Field,Regular Season
+317849,2012-04-14,2012-04-14T20:10:00Z,2012,R,Final,Chicago White Sox,Detroit Tigers,5.0,1.0,U.S. Cellular Field,Regular Season
+317864,2012-04-15,2012-04-15T18:10:00Z,2012,R,Final,Chicago White Sox,Detroit Tigers,2.0,5.0,U.S. Cellular Field,Regular Season
+317873,2012-04-16,2012-04-17T00:10:00Z,2012,R,Final,Chicago White Sox,Baltimore Orioles,4.0,10.0,U.S. Cellular Field,Regular Season
+317883,2012-04-17,2012-04-18T00:10:00Z,2012,R,Final,Chicago White Sox,Baltimore Orioles,2.0,3.0,U.S. Cellular Field,Regular Season
+317898,2012-04-18,2012-04-19T00:10:00Z,2012,R,Final,Chicago White Sox,Baltimore Orioles,8.0,1.0,U.S. Cellular Field,Regular Season
+317914,2012-04-19,2012-04-19T18:10:00Z,2012,R,Final,Chicago White Sox,Baltimore Orioles,3.0,5.0,U.S. Cellular Field,Regular Season
+318011,2012-04-26,2012-04-27T00:10:00Z,2012,R,Final,Chicago White Sox,Boston Red Sox,3.0,10.0,U.S. Cellular Field,Regular Season
+318020,2012-04-27,2012-04-28T00:10:00Z,2012,R,Final,Chicago White Sox,Boston Red Sox,3.0,10.0,U.S. Cellular Field,Regular Season
+318035,2012-04-28,2012-04-28T23:10:00Z,2012,R,Final,Chicago White Sox,Boston Red Sox,0.0,1.0,U.S. Cellular Field,Regular Season
+318050,2012-04-29,2012-04-29T18:10:00Z,2012,R,Final,Chicago White Sox,Boston Red Sox,4.0,1.0,U.S. Cellular Field,Regular Season
+318078,2012-05-01,2012-05-02T00:10:00Z,2012,R,Final,Chicago White Sox,Cleveland Indians,7.0,2.0,U.S. Cellular Field,Regular Season
+318093,2012-05-02,2012-05-03T00:10:00Z,2012,R,Final,Chicago White Sox,Cleveland Indians,3.0,6.0,U.S. Cellular Field,Regular Season
+318107,2012-05-03,2012-05-04T00:10:00Z,2012,R,Final,Chicago White Sox,Cleveland Indians,5.0,7.0,U.S. Cellular Field,Regular Season
+318214,2012-05-11,2012-05-12T00:10:00Z,2012,R,Final,Chicago White Sox,Kansas City Royals,5.0,0.0,U.S. Cellular Field,Regular Season
+318229,2012-05-12,2012-05-12T23:10:00Z,2012,R,Final,Chicago White Sox,Kansas City Royals,0.0,5.0,U.S. Cellular Field,Regular Season
+318244,2012-05-13,2012-05-13T18:10:00Z,2012,R,Final,Chicago White Sox,Kansas City Royals,1.0,9.0,U.S. Cellular Field,Regular Season
+318257,2012-05-14,2012-05-15T00:10:00Z,2012,R,Final,Chicago White Sox,Detroit Tigers,7.0,5.0,U.S. Cellular Field,Regular Season
+318272,2012-05-15,2012-05-15T18:10:00Z,2012,R,Final,Chicago White Sox,Detroit Tigers,8.0,10.0,U.S. Cellular Field,Regular Season
+318378,2012-05-22,2012-05-23T00:10:00Z,2012,R,Final,Chicago White Sox,Minnesota Twins,2.0,9.0,U.S. Cellular Field,Regular Season
+318393,2012-05-23,2012-05-24T00:10:00Z,2012,R,Final,Chicago White Sox,Minnesota Twins,6.0,0.0,U.S. Cellular Field,Regular Season
+318403,2012-05-24,2012-05-25T00:10:00Z,2012,R,Final,Chicago White Sox,Minnesota Twins,11.0,8.0,U.S. Cellular Field,Regular Season
+318409,2012-05-25,2012-05-26T00:10:00Z,2012,R,Final,Chicago White Sox,Cleveland Indians,9.0,3.0,U.S. Cellular Field,Regular Season
+318424,2012-05-26,2012-05-26T20:10:00Z,2012,R,Final,Chicago White Sox,Cleveland Indians,14.0,7.0,U.S. Cellular Field,Regular Season
+318439,2012-05-27,2012-05-27T18:10:00Z,2012,R,Final,Chicago White Sox,Cleveland Indians,12.0,6.0,U.S. Cellular Field,Regular Season
+318512,2012-06-01,2012-06-02T00:10:00Z,2012,R,Final,Chicago White Sox,Seattle Mariners,7.0,4.0,U.S. Cellular Field,Regular Season
+318527,2012-06-02,2012-06-02T20:10:00Z,2012,R,Final,Chicago White Sox,Seattle Mariners,8.0,10.0,U.S. Cellular Field,Regular Season
+318542,2012-06-03,2012-06-03T18:10:00Z,2012,R,Final,Chicago White Sox,Seattle Mariners,4.0,2.0,U.S. Cellular Field,Regular Season
+318564,2012-06-05,2012-06-06T00:10:00Z,2012,R,Final,Chicago White Sox,Toronto Blue Jays,5.0,9.0,U.S. Cellular Field,Regular Season
+318579,2012-06-06,2012-06-07T00:10:00Z,2012,R,Final,Chicago White Sox,Toronto Blue Jays,0.0,4.0,U.S. Cellular Field,Regular Season
+318592,2012-06-07,2012-06-08T00:10:00Z,2012,R,Final,Chicago White Sox,Toronto Blue Jays,4.0,3.0,U.S. Cellular Field,Regular Season
+318597,2012-06-08,2012-06-09T00:10:00Z,2012,R,Final,Chicago White Sox,Houston Astros,3.0,8.0,U.S. Cellular Field,Regular Season
+318612,2012-06-09,2012-06-09T20:10:00Z,2012,R,Final,Chicago White Sox,Houston Astros,10.0,1.0,U.S. Cellular Field,Regular Season
+318627,2012-06-10,2012-06-10T18:10:00Z,2012,R,Final,Chicago White Sox,Houston Astros,9.0,11.0,U.S. Cellular Field,Regular Season
+318730,2012-06-18,2012-06-19T00:10:00Z,2012,R,Final,Chicago White Sox,Chicago Cubs,3.0,12.0,U.S. Cellular Field,Regular Season
+318739,2012-06-19,2012-06-20T00:10:00Z,2012,R,Final,Chicago White Sox,Chicago Cubs,1.0,2.0,U.S. Cellular Field,Regular Season
+318754,2012-06-20,2012-06-21T00:10:00Z,2012,R,Final,Chicago White Sox,Chicago Cubs,7.0,0.0,U.S. Cellular Field,Regular Season
+318779,2012-06-22,2012-06-23T00:10:00Z,2012,R,Final,Chicago White Sox,Milwaukee Brewers,0.0,1.0,U.S. Cellular Field,Regular Season
+318794,2012-06-23,2012-06-23T23:15:00Z,2012,R,Final,Chicago White Sox,Milwaukee Brewers,8.0,6.0,U.S. Cellular Field,Regular Season
+318809,2012-06-24,2012-06-24T18:10:00Z,2012,R,Final,Chicago White Sox,Milwaukee Brewers,1.0,0.0,U.S. Cellular Field,Regular Season
+318943,2012-07-03,2012-07-04T00:10:00Z,2012,R,Final,Chicago White Sox,Texas Rangers,19.0,2.0,U.S. Cellular Field,Regular Season
+318958,2012-07-04,2012-07-04T23:10:00Z,2012,R,Final,Chicago White Sox,Texas Rangers,5.0,4.0,U.S. Cellular Field,Regular Season
+318972,2012-07-05,2012-07-05T18:10:00Z,2012,R,Final,Chicago White Sox,Texas Rangers,2.0,1.0,U.S. Cellular Field,Regular Season
+318987,2012-07-06,2012-07-07T00:10:00Z,2012,R,Final,Chicago White Sox,Toronto Blue Jays,4.0,2.0,U.S. Cellular Field,Regular Season
+319002,2012-07-07,2012-07-07T20:10:00Z,2012,R,Final,Chicago White Sox,Toronto Blue Jays,2.0,0.0,U.S. Cellular Field,Regular Season
+319017,2012-07-08,2012-07-08T18:10:00Z,2012,R,Final,Chicago White Sox,Toronto Blue Jays,9.0,11.0,U.S. Cellular Field,Regular Season
+319172,2012-07-23,2012-07-24T00:10:00Z,2012,R,Final,Chicago White Sox,Minnesota Twins,7.0,4.0,U.S. Cellular Field,Regular Season
+319185,2012-07-24,2012-07-25T00:10:00Z,2012,R,Final,Chicago White Sox,Minnesota Twins,11.0,4.0,U.S. Cellular Field,Regular Season
+319200,2012-07-25,2012-07-25T18:10:00Z,2012,R,Final,Chicago White Sox,Minnesota Twins,8.0,2.0,U.S. Cellular Field,Regular Season
+319310,2012-08-03,2012-08-04T00:10:00Z,2012,R,Final,Chicago White Sox,Los Angeles Angels,8.0,6.0,U.S. Cellular Field,Regular Season
+319325,2012-08-04,2012-08-04T23:10:00Z,2012,R,Final,Chicago White Sox,Los Angeles Angels,5.0,6.0,U.S. Cellular Field,Regular Season
+319340,2012-08-05,2012-08-05T18:10:00Z,2012,R,Final,Chicago White Sox,Los Angeles Angels,4.0,2.0,U.S. Cellular Field,Regular Season
+319361,2012-08-06,2012-08-07T00:10:00Z,2012,R,Final,Chicago White Sox,Kansas City Royals,4.0,2.0,U.S. Cellular Field,Regular Season
+319375,2012-08-07,2012-08-08T00:10:00Z,2012,R,Final,Chicago White Sox,Kansas City Royals,2.0,5.0,U.S. Cellular Field,Regular Season
+319390,2012-08-08,2012-08-09T00:10:00Z,2012,R,Final,Chicago White Sox,Kansas City Royals,1.0,2.0,U.S. Cellular Field,Regular Season
+319416,2012-08-10,2012-08-11T00:10:00Z,2012,R,Final,Chicago White Sox,Oakland Athletics,4.0,3.0,U.S. Cellular Field,Regular Season
+319431,2012-08-11,2012-08-11T23:10:00Z,2012,R,Final,Chicago White Sox,Oakland Athletics,7.0,9.0,U.S. Cellular Field,Regular Season
+319446,2012-08-12,2012-08-12T18:10:00Z,2012,R,Final,Chicago White Sox,Oakland Athletics,7.0,3.0,U.S. Cellular Field,Regular Season
+319557,2012-08-20,2012-08-21T00:10:00Z,2012,R,Final,Chicago White Sox,New York Yankees,9.0,6.0,U.S. Cellular Field,Regular Season
+319571,2012-08-21,2012-08-22T00:10:00Z,2012,R,Final,Chicago White Sox,New York Yankees,7.0,3.0,U.S. Cellular Field,Regular Season
+319586,2012-08-22,2012-08-23T00:10:00Z,2012,R,Final,Chicago White Sox,New York Yankees,2.0,1.0,U.S. Cellular Field,Regular Season
+319610,2012-08-24,2012-08-25T00:10:00Z,2012,R,Final,Chicago White Sox,Seattle Mariners,9.0,8.0,U.S. Cellular Field,Regular Season
+319625,2012-08-25,2012-08-25T23:10:00Z,2012,R,Final,Chicago White Sox,Seattle Mariners,5.0,4.0,U.S. Cellular Field,Regular Season
+319640,2012-08-26,2012-08-26T18:10:00Z,2012,R,Completed Early,Chicago White Sox,Seattle Mariners,4.0,3.0,U.S. Cellular Field,Regular Season
+319750,2012-09-03,2012-09-03T23:10:00Z,2012,R,Final,Chicago White Sox,Minnesota Twins,4.0,2.0,U.S. Cellular Field,Regular Season
+319765,2012-09-04,2012-09-05T00:10:00Z,2012,R,Final,Chicago White Sox,Minnesota Twins,9.0,18.0,U.S. Cellular Field,Regular Season
+319780,2012-09-05,2012-09-05T18:10:00Z,2012,R,Final,Chicago White Sox,Minnesota Twins,6.0,2.0,U.S. Cellular Field,Regular Season
+319799,2012-09-07,2012-09-08T00:10:00Z,2012,R,Final,Chicago White Sox,Kansas City Royals,5.0,7.0,U.S. Cellular Field,Regular Season
+319814,2012-09-08,2012-09-08T20:05:00Z,2012,R,Final,Chicago White Sox,Kansas City Royals,5.0,4.0,U.S. Cellular Field,Regular Season
+319829,2012-09-09,2012-09-09T18:10:00Z,2012,R,Final,Chicago White Sox,Kansas City Royals,1.0,2.0,U.S. Cellular Field,Regular Season
+319839,2012-09-10,2012-09-11T00:10:00Z,2012,R,Final,Chicago White Sox,Detroit Tigers,6.0,1.0,U.S. Cellular Field,Regular Season
+319850,2012-09-11,2012-09-12T00:10:00Z,2012,R,Final,Chicago White Sox,Detroit Tigers,3.0,5.0,U.S. Cellular Field,Regular Season
+319865,2012-09-12,2012-09-13T00:10:00Z,2012,R,Final,Chicago White Sox,Detroit Tigers,6.0,8.0,U.S. Cellular Field,Regular Season
+319878,2012-09-13,2012-09-14T00:10:00Z,2012,R,Postponed,Chicago White Sox,Detroit Tigers,,,U.S. Cellular Field,Regular Season
+319878,2012-09-17,2012-09-17T18:10:00Z,2012,R,Final,Chicago White Sox,Detroit Tigers,5.0,4.0,U.S. Cellular Field,Regular Season
+320025,2012-09-24,2012-09-25T00:10:00Z,2012,R,Final,Chicago White Sox,Cleveland Indians,5.0,4.0,U.S. Cellular Field,Regular Season
+320034,2012-09-25,2012-09-25T18:10:00Z,2012,R,Final,Chicago White Sox,Cleveland Indians,3.0,4.0,U.S. Cellular Field,Regular Season
+320049,2012-09-26,2012-09-27T00:10:00Z,2012,R,Final,Chicago White Sox,Cleveland Indians,4.0,6.0,U.S. Cellular Field,Regular Season
+320072,2012-09-27,2012-09-28T00:10:00Z,2012,R,Final,Chicago White Sox,Tampa Bay Rays,2.0,3.0,U.S. Cellular Field,Regular Season
+320087,2012-09-28,2012-09-29T00:10:00Z,2012,R,Final,Chicago White Sox,Tampa Bay Rays,3.0,1.0,U.S. Cellular Field,Regular Season
+320102,2012-09-29,2012-09-29T20:05:00Z,2012,R,Final,Chicago White Sox,Tampa Bay Rays,4.0,10.0,U.S. Cellular Field,Regular Season
+320117,2012-09-30,2012-09-30T18:10:00Z,2012,R,Final,Chicago White Sox,Tampa Bay Rays,2.0,6.0,U.S. Cellular Field,Regular Season
+346186,2013-04-01,2013-04-01T20:10:00Z,2013,R,Final,Chicago White Sox,Kansas City Royals,1.0,0.0,U.S. Cellular Field,Regular Season
+346767,2013-04-03,2013-04-03T18:10:00Z,2013,R,Final,Chicago White Sox,Kansas City Royals,5.0,2.0,U.S. Cellular Field,Regular Season
+346782,2013-04-04,2013-04-04T18:10:00Z,2013,R,Final,Chicago White Sox,Kansas City Royals,1.0,3.0,U.S. Cellular Field,Regular Season
+346797,2013-04-05,2013-04-06T00:10:00Z,2013,R,Final,Chicago White Sox,Seattle Mariners,7.0,8.0,U.S. Cellular Field,Regular Season
+346814,2013-04-06,2013-04-06T17:10:00Z,2013,R,Final,Chicago White Sox,Seattle Mariners,4.0,3.0,U.S. Cellular Field,Regular Season
+346828,2013-04-07,2013-04-07T18:10:00Z,2013,R,Final,Chicago White Sox,Seattle Mariners,4.0,3.0,U.S. Cellular Field,Regular Season
+346984,2013-04-19,2013-04-20T00:10:00Z,2013,R,Postponed,Chicago White Sox,Minnesota Twins,,,U.S. Cellular Field,Regular Season
+347000,2013-04-20,2013-04-20T19:05:00Z,2013,R,Final,Chicago White Sox,Minnesota Twins,1.0,2.0,U.S. Cellular Field,Regular Season
+347014,2013-04-21,2013-04-21T18:10:00Z,2013,R,Final,Chicago White Sox,Minnesota Twins,3.0,5.0,U.S. Cellular Field,Regular Season
+347025,2013-04-22,2013-04-23T00:10:00Z,2013,R,Final,Chicago White Sox,Cleveland Indians,2.0,3.0,U.S. Cellular Field,Regular Season
+347038,2013-04-23,2013-04-24T00:10:00Z,2013,R,Postponed,Chicago White Sox,Cleveland Indians,,,U.S. Cellular Field,Regular Season
+347053,2013-04-24,2013-04-24T18:10:00Z,2013,R,Final,Chicago White Sox,Cleveland Indians,3.0,2.0,U.S. Cellular Field,Regular Season
+347070,2013-04-25,2013-04-26T00:10:00Z,2013,R,Final,Chicago White Sox,Tampa Bay Rays,5.0,2.0,U.S. Cellular Field,Regular Season
+347084,2013-04-26,2013-04-27T00:10:00Z,2013,R,Final,Chicago White Sox,Tampa Bay Rays,5.0,4.0,U.S. Cellular Field,Regular Season
+347101,2013-04-27,2013-04-27T23:10:00Z,2013,R,Final,Chicago White Sox,Tampa Bay Rays,4.0,10.0,U.S. Cellular Field,Regular Season
+347115,2013-04-28,2013-04-28T18:10:00Z,2013,R,Final,Chicago White Sox,Tampa Bay Rays,3.0,8.0,U.S. Cellular Field,Regular Season
+347263,2013-05-10,2013-05-11T00:10:00Z,2013,R,Final,Chicago White Sox,Los Angeles Angels,5.0,7.0,U.S. Cellular Field,Regular Season
+347278,2013-05-11,2013-05-11T23:10:00Z,2013,R,Final,Chicago White Sox,Los Angeles Angels,2.0,3.0,U.S. Cellular Field,Regular Season
+347293,2013-05-12,2013-05-13T00:05:00Z,2013,R,Final,Chicago White Sox,Los Angeles Angels,3.0,0.0,U.S. Cellular Field,Regular Season
+347402,2013-05-20,2013-05-21T00:10:00Z,2013,R,Final,Chicago White Sox,Boston Red Sox,6.0,4.0,U.S. Cellular Field,Regular Season
+347415,2013-05-21,2013-05-22T00:10:00Z,2013,R,Final,Chicago White Sox,Boston Red Sox,3.0,1.0,U.S. Cellular Field,Regular Season
+347430,2013-05-22,2013-05-23T00:10:00Z,2013,R,Final,Chicago White Sox,Boston Red Sox,2.0,6.0,U.S. Cellular Field,Regular Season
+347454,2013-05-24,2013-05-25T00:10:00Z,2013,R,Final,Chicago White Sox,Miami Marlins,4.0,3.0,U.S. Cellular Field,Regular Season
+347469,2013-05-25,2013-05-25T23:15:00Z,2013,R,Final,Chicago White Sox,Miami Marlins,2.0,1.0,U.S. Cellular Field,Regular Season
+347484,2013-05-26,2013-05-26T18:10:00Z,2013,R,Final,Chicago White Sox,Miami Marlins,5.0,3.0,U.S. Cellular Field,Regular Season
+347495,2013-05-27,2013-05-27T23:10:00Z,2013,R,Final,Chicago White Sox,Chicago Cubs,0.0,7.0,U.S. Cellular Field,Regular Season
+347511,2013-05-28,2013-05-29T00:10:00Z,2013,R,Postponed,Chicago White Sox,Chicago Cubs,,,U.S. Cellular Field,Regular Season
+347641,2013-06-06,2013-06-07T00:10:00Z,2013,R,Final,Chicago White Sox,Oakland Athletics,4.0,5.0,U.S. Cellular Field,Regular Season
+347655,2013-06-07,2013-06-08T00:10:00Z,2013,R,Final,Chicago White Sox,Oakland Athletics,3.0,4.0,U.S. Cellular Field,Regular Season
+347672,2013-06-08,2013-06-08T20:10:00Z,2013,R,Final,Chicago White Sox,Oakland Athletics,4.0,1.0,U.S. Cellular Field,Regular Season
+347686,2013-06-09,2013-06-09T18:10:00Z,2013,R,Final,Chicago White Sox,Oakland Athletics,4.0,2.0,U.S. Cellular Field,Regular Season
+347700,2013-06-10,2013-06-11T00:10:00Z,2013,R,Final,Chicago White Sox,Toronto Blue Jays,10.0,6.0,U.S. Cellular Field,Regular Season
+347714,2013-06-11,2013-06-12T00:10:00Z,2013,R,Final,Chicago White Sox,Toronto Blue Jays,5.0,7.0,U.S. Cellular Field,Regular Season
+347729,2013-06-12,2013-06-13T00:10:00Z,2013,R,Postponed,Chicago White Sox,Toronto Blue Jays,,,U.S. Cellular Field,Regular Season
+347897,2013-06-25,2013-06-26T00:10:00Z,2013,R,Final,Chicago White Sox,New York Mets,5.0,4.0,U.S. Cellular Field,Regular Season
+347912,2013-06-26,2013-06-27T00:10:00Z,2013,R,Final,Chicago White Sox,New York Mets,0.0,3.0,U.S. Cellular Field,Regular Season
+347932,2013-06-28,2013-06-28T21:10:00Z,2013,R,Final,Chicago White Sox,Cleveland Indians,10.0,19.0,U.S. Cellular Field,Regular Season
+347038,2013-06-28,2013-06-28T21:15:00Z,2013,R,Final,Chicago White Sox,Cleveland Indians,8.0,9.0,U.S. Cellular Field,Regular Season
+347948,2013-06-29,2013-06-29T20:10:00Z,2013,R,Final,Chicago White Sox,Cleveland Indians,3.0,4.0,U.S. Cellular Field,Regular Season
+347962,2013-06-30,2013-06-30T18:10:00Z,2013,R,Final,Chicago White Sox,Cleveland Indians,0.0,4.0,U.S. Cellular Field,Regular Season
+347982,2013-07-02,2013-07-03T00:10:00Z,2013,R,Final,Chicago White Sox,Baltimore Orioles,5.0,2.0,U.S. Cellular Field,Regular Season
+347997,2013-07-03,2013-07-03T23:10:00Z,2013,R,Final,Chicago White Sox,Baltimore Orioles,2.0,4.0,U.S. Cellular Field,Regular Season
+348012,2013-07-04,2013-07-04T18:10:00Z,2013,R,Final,Chicago White Sox,Baltimore Orioles,3.0,2.0,U.S. Cellular Field,Regular Season
+347511,2013-07-08,2013-07-09T00:10:00Z,2013,R,Final,Chicago White Sox,Chicago Cubs,2.0,8.0,U.S. Cellular Field,Regular Season
+348172,2013-07-19,2013-07-20T00:10:00Z,2013,R,Final,Chicago White Sox,Atlanta Braves,4.0,6.0,U.S. Cellular Field,Regular Season
+348187,2013-07-20,2013-07-20T20:05:00Z,2013,R,Final,Chicago White Sox,Atlanta Braves,10.0,6.0,U.S. Cellular Field,Regular Season
+348202,2013-07-21,2013-07-21T18:10:00Z,2013,R,Final,Chicago White Sox,Atlanta Braves,3.0,1.0,U.S. Cellular Field,Regular Season
+348220,2013-07-22,2013-07-23T00:10:00Z,2013,R,Final,Chicago White Sox,Detroit Tigers,3.0,7.0,U.S. Cellular Field,Regular Season
+348234,2013-07-23,2013-07-24T00:10:00Z,2013,R,Final,Chicago White Sox,Detroit Tigers,2.0,6.0,U.S. Cellular Field,Regular Season
+348249,2013-07-24,2013-07-25T00:10:00Z,2013,R,Final,Chicago White Sox,Detroit Tigers,2.0,6.0,U.S. Cellular Field,Regular Season
+348264,2013-07-25,2013-07-25T18:10:00Z,2013,R,Final,Chicago White Sox,Detroit Tigers,7.0,4.0,U.S. Cellular Field,Regular Season
+348277,2013-07-26,2013-07-27T00:10:00Z,2013,R,Final,Chicago White Sox,Kansas City Royals,1.0,5.0,U.S. Cellular Field,Regular Season
+348293,2013-07-27,2013-07-27T23:10:00Z,2013,R,Final,Chicago White Sox,Kansas City Royals,0.0,1.0,U.S. Cellular Field,Regular Season
+348308,2013-07-28,2013-07-28T18:10:00Z,2013,R,Final,Chicago White Sox,Kansas City Royals,2.0,4.0,U.S. Cellular Field,Regular Season
+348417,2013-08-05,2013-08-06T00:10:00Z,2013,R,Final,Chicago White Sox,New York Yankees,8.0,1.0,U.S. Cellular Field,Regular Season
+348429,2013-08-06,2013-08-07T00:10:00Z,2013,R,Final,Chicago White Sox,New York Yankees,3.0,2.0,U.S. Cellular Field,Regular Season
+348444,2013-08-07,2013-08-08T00:10:00Z,2013,R,Final,Chicago White Sox,New York Yankees,6.0,5.0,U.S. Cellular Field,Regular Season
+346984,2013-08-09,2013-08-09T18:10:00Z,2013,R,Final,Chicago White Sox,Minnesota Twins,5.0,7.0,U.S. Cellular Field,Regular Season
+348463,2013-08-09,2013-08-10T00:10:00Z,2013,R,Final,Chicago White Sox,Minnesota Twins,2.0,3.0,U.S. Cellular Field,Regular Season
+348480,2013-08-10,2013-08-10T20:05:00Z,2013,R,Final,Chicago White Sox,Minnesota Twins,5.0,4.0,U.S. Cellular Field,Regular Season
+348493,2013-08-11,2013-08-11T18:10:00Z,2013,R,Final,Chicago White Sox,Minnesota Twins,2.0,5.0,U.S. Cellular Field,Regular Season
+348507,2013-08-12,2013-08-13T00:10:00Z,2013,R,Final,Chicago White Sox,Detroit Tigers,6.0,2.0,U.S. Cellular Field,Regular Season
+348518,2013-08-13,2013-08-14T00:10:00Z,2013,R,Final,Chicago White Sox,Detroit Tigers,4.0,3.0,U.S. Cellular Field,Regular Season
+348533,2013-08-14,2013-08-14T18:10:00Z,2013,R,Final,Chicago White Sox,Detroit Tigers,4.0,6.0,U.S. Cellular Field,Regular Season
+348656,2013-08-23,2013-08-24T00:10:00Z,2013,R,Final,Chicago White Sox,Texas Rangers,5.0,11.0,U.S. Cellular Field,Regular Season
+348674,2013-08-24,2013-08-24T23:10:00Z,2013,R,Final,Chicago White Sox,Texas Rangers,3.0,2.0,U.S. Cellular Field,Regular Season
+348687,2013-08-25,2013-08-25T18:10:00Z,2013,R,Final,Chicago White Sox,Texas Rangers,5.0,2.0,U.S. Cellular Field,Regular Season
+348694,2013-08-26,2013-08-27T00:10:00Z,2013,R,Final,Chicago White Sox,Houston Astros,8.0,10.0,U.S. Cellular Field,Regular Season
+348705,2013-08-27,2013-08-28T00:10:00Z,2013,R,Final,Chicago White Sox,Houston Astros,4.0,3.0,U.S. Cellular Field,Regular Season
+348720,2013-08-28,2013-08-29T00:10:00Z,2013,R,Final,Chicago White Sox,Houston Astros,6.0,1.0,U.S. Cellular Field,Regular Season
+348886,2013-09-09,2013-09-10T00:10:00Z,2013,R,Final,Chicago White Sox,Detroit Tigers,5.0,1.0,U.S. Cellular Field,Regular Season
+348897,2013-09-10,2013-09-11T00:10:00Z,2013,R,Final,Chicago White Sox,Detroit Tigers,1.0,9.0,U.S. Cellular Field,Regular Season
+348912,2013-09-11,2013-09-12T00:10:00Z,2013,R,Final,Chicago White Sox,Detroit Tigers,0.0,1.0,U.S. Cellular Field,Regular Season
+348926,2013-09-12,2013-09-13T00:10:00Z,2013,R,Final,Chicago White Sox,Cleveland Indians,3.0,14.0,U.S. Cellular Field,Regular Season
+348937,2013-09-13,2013-09-13T18:10:00Z,2013,R,Final,Chicago White Sox,Cleveland Indians,1.0,3.0,U.S. Cellular Field,Regular Season
+348953,2013-09-14,2013-09-14T23:10:00Z,2013,R,Final,Chicago White Sox,Cleveland Indians,1.0,8.0,U.S. Cellular Field,Regular Season
+348967,2013-09-15,2013-09-15T18:10:00Z,2013,R,Final,Chicago White Sox,Cleveland Indians,1.0,7.0,U.S. Cellular Field,Regular Season
+348985,2013-09-16,2013-09-17T00:10:00Z,2013,R,Final,Chicago White Sox,Minnesota Twins,12.0,1.0,U.S. Cellular Field,Regular Season
+348998,2013-09-17,2013-09-18T00:10:00Z,2013,R,Final,Chicago White Sox,Minnesota Twins,4.0,3.0,U.S. Cellular Field,Regular Season
+349013,2013-09-18,2013-09-18T18:10:00Z,2013,R,Final,Chicago White Sox,Minnesota Twins,3.0,4.0,U.S. Cellular Field,Regular Season
+347729,2013-09-23,2013-09-24T00:10:00Z,2013,R,Final,Chicago White Sox,Toronto Blue Jays,3.0,2.0,U.S. Cellular Field,Regular Season
+349123,2013-09-26,2013-09-27T00:10:00Z,2013,R,Final,Chicago White Sox,Kansas City Royals,2.0,3.0,U.S. Cellular Field,Regular Season
+349132,2013-09-27,2013-09-28T00:10:00Z,2013,R,Final,Chicago White Sox,Kansas City Royals,1.0,6.0,U.S. Cellular Field,Regular Season
+349149,2013-09-28,2013-09-28T23:10:00Z,2013,R,Final,Chicago White Sox,Kansas City Royals,6.0,5.0,U.S. Cellular Field,Regular Season
+349163,2013-09-29,2013-09-29T18:10:00Z,2013,R,Final,Chicago White Sox,Kansas City Royals,1.0,4.0,U.S. Cellular Field,Regular Season
+380547,2014-03-31,2014-03-31T20:10:00Z,2014,R,Final,Chicago White Sox,Minnesota Twins,5.0,3.0,U.S. Cellular Field,Regular Season
+380570,2014-04-02,2014-04-02T18:10:00Z,2014,R,Final,Chicago White Sox,Minnesota Twins,7.0,6.0,U.S. Cellular Field,Regular Season
+380582,2014-04-03,2014-04-03T18:10:00Z,2014,R,Final,Chicago White Sox,Minnesota Twins,9.0,10.0,U.S. Cellular Field,Regular Season
+380673,2014-04-10,2014-04-11T00:10:00Z,2014,R,Final,Chicago White Sox,Cleveland Indians,7.0,3.0,U.S. Cellular Field,Regular Season
+380682,2014-04-11,2014-04-12T00:10:00Z,2014,R,Final,Chicago White Sox,Cleveland Indians,9.0,6.0,U.S. Cellular Field,Regular Season
+380697,2014-04-12,2014-04-12T18:10:00Z,2014,R,Final,Chicago White Sox,Cleveland Indians,6.0,12.0,U.S. Cellular Field,Regular Season
+380712,2014-04-13,2014-04-13T18:10:00Z,2014,R,Final,Chicago White Sox,Cleveland Indians,4.0,3.0,U.S. Cellular Field,Regular Season
+380735,2014-04-15,2014-04-16T00:10:00Z,2014,R,Final,Chicago White Sox,Boston Red Sox,2.0,1.0,U.S. Cellular Field,Regular Season
+380750,2014-04-16,2014-04-17T00:10:00Z,2014,R,Final,Chicago White Sox,Boston Red Sox,4.0,6.0,U.S. Cellular Field,Regular Season
+380765,2014-04-17,2014-04-18T00:10:00Z,2014,R,Final,Chicago White Sox,Boston Red Sox,1.0,3.0,U.S. Cellular Field,Regular Season
+380887,2014-04-25,2014-04-26T00:10:00Z,2014,R,Final,Chicago White Sox,Tampa Bay Rays,9.0,6.0,U.S. Cellular Field,Regular Season
+380902,2014-04-26,2014-04-26T23:10:00Z,2014,R,Final,Chicago White Sox,Tampa Bay Rays,0.0,4.0,U.S. Cellular Field,Regular Season
+380917,2014-04-27,2014-04-27T18:10:00Z,2014,R,Final,Chicago White Sox,Tampa Bay Rays,9.0,2.0,U.S. Cellular Field,Regular Season
+380925,2014-04-28,2014-04-29T00:10:00Z,2014,R,Final,Chicago White Sox,Tampa Bay Rays,7.0,3.0,U.S. Cellular Field,Regular Season
+380930,2014-04-29,2014-04-30T00:10:00Z,2014,R,Final,Chicago White Sox,Detroit Tigers,3.0,4.0,U.S. Cellular Field,Regular Season
+380945,2014-04-30,2014-04-30T18:10:00Z,2014,R,Final,Chicago White Sox,Detroit Tigers,1.0,5.0,U.S. Cellular Field,Regular Season
+381038,2014-05-07,2014-05-08T00:10:00Z,2014,R,Final,Chicago White Sox,Chicago Cubs,8.0,3.0,U.S. Cellular Field,Regular Season
+381052,2014-05-08,2014-05-09T00:10:00Z,2014,R,Final,Chicago White Sox,Chicago Cubs,5.0,12.0,U.S. Cellular Field,Regular Season
+381061,2014-05-09,2014-05-10T00:10:00Z,2014,R,Final,Chicago White Sox,Arizona Diamondbacks,9.0,3.0,U.S. Cellular Field,Regular Season
+381076,2014-05-10,2014-05-10T23:10:00Z,2014,R,Final,Chicago White Sox,Arizona Diamondbacks,3.0,4.0,U.S. Cellular Field,Regular Season
+381091,2014-05-11,2014-05-11T18:10:00Z,2014,R,Final,Chicago White Sox,Arizona Diamondbacks,1.0,5.0,U.S. Cellular Field,Regular Season
+381240,2014-05-22,2014-05-23T00:10:00Z,2014,R,Final,Chicago White Sox,New York Yankees,3.0,2.0,U.S. Cellular Field,Regular Season
+381257,2014-05-23,2014-05-24T00:10:00Z,2014,R,Final,Chicago White Sox,New York Yankees,6.0,5.0,U.S. Cellular Field,Regular Season
+381272,2014-05-24,2014-05-24T18:10:00Z,2014,R,Final,Chicago White Sox,New York Yankees,3.0,4.0,U.S. Cellular Field,Regular Season
+381287,2014-05-25,2014-05-25T18:10:00Z,2014,R,Final,Chicago White Sox,New York Yankees,1.0,7.0,U.S. Cellular Field,Regular Season
+381297,2014-05-26,2014-05-26T18:10:00Z,2014,R,Final,Chicago White Sox,Cleveland Indians,6.0,2.0,U.S. Cellular Field,Regular Season
+381312,2014-05-27,2014-05-28T00:10:00Z,2014,R,Final,Chicago White Sox,Cleveland Indians,2.0,1.0,U.S. Cellular Field,Regular Season
+381327,2014-05-28,2014-05-29T00:10:00Z,2014,R,Final,Chicago White Sox,Cleveland Indians,3.0,2.0,U.S. Cellular Field,Regular Season
+381358,2014-05-30,2014-05-31T00:10:00Z,2014,R,Final,Chicago White Sox,San Diego Padres,1.0,4.0,U.S. Cellular Field,Regular Season
+381373,2014-05-31,2014-05-31T18:10:00Z,2014,R,Final,Chicago White Sox,San Diego Padres,2.0,4.0,U.S. Cellular Field,Regular Season
+381388,2014-06-01,2014-06-01T18:10:00Z,2014,R,Final,Chicago White Sox,San Diego Padres,4.0,1.0,U.S. Cellular Field,Regular Season
+381488,2014-06-09,2014-06-10T00:10:00Z,2014,R,Final,Chicago White Sox,Detroit Tigers,6.0,5.0,U.S. Cellular Field,Regular Season
+381500,2014-06-10,2014-06-11T00:10:00Z,2014,R,Postponed,Chicago White Sox,Detroit Tigers,,,U.S. Cellular Field,Regular Season
+381516,2014-06-11,2014-06-12T00:10:00Z,2014,R,Final,Chicago White Sox,Detroit Tigers,8.0,2.0,U.S. Cellular Field,Regular Season
+381530,2014-06-12,2014-06-13T00:10:00Z,2014,R,Final,Chicago White Sox,Detroit Tigers,0.0,4.0,U.S. Cellular Field,Regular Season
+381543,2014-06-13,2014-06-14T00:10:00Z,2014,R,Final,Chicago White Sox,Kansas City Royals,2.0,7.0,U.S. Cellular Field,Regular Season
+381558,2014-06-14,2014-06-14T18:10:00Z,2014,R,Final,Chicago White Sox,Kansas City Royals,1.0,9.0,U.S. Cellular Field,Regular Season
+381573,2014-06-15,2014-06-15T18:10:00Z,2014,R,Final,Chicago White Sox,Kansas City Royals,3.0,6.0,U.S. Cellular Field,Regular Season
+381605,2014-06-17,2014-06-18T00:10:00Z,2014,R,Final,Chicago White Sox,San Francisco Giants,8.0,2.0,U.S. Cellular Field,Regular Season
+381620,2014-06-18,2014-06-18T18:10:00Z,2014,R,Final,Chicago White Sox,San Francisco Giants,7.0,6.0,U.S. Cellular Field,Regular Season
+381775,2014-06-30,2014-07-01T00:10:00Z,2014,R,Postponed,Chicago White Sox,Los Angeles Angels,,,U.S. Cellular Field,Regular Season
+381786,2014-07-01,2014-07-01T21:10:00Z,2014,R,Final,Chicago White Sox,Los Angeles Angels,4.0,8.0,U.S. Cellular Field,Regular Season
+381775,2014-07-01,2014-07-01T21:15:00Z,2014,R,Final,Chicago White Sox,Los Angeles Angels,5.0,7.0,U.S. Cellular Field,Regular Season
+381801,2014-07-02,2014-07-03T00:10:00Z,2014,R,Final,Chicago White Sox,Los Angeles Angels,3.0,2.0,U.S. Cellular Field,Regular Season
+381835,2014-07-04,2014-07-04T23:10:00Z,2014,R,Final,Chicago White Sox,Seattle Mariners,7.0,1.0,U.S. Cellular Field,Regular Season
+381850,2014-07-05,2014-07-05T18:10:00Z,2014,R,Final,Chicago White Sox,Seattle Mariners,2.0,3.0,U.S. Cellular Field,Regular Season
+381865,2014-07-06,2014-07-06T18:10:00Z,2014,R,Final,Chicago White Sox,Seattle Mariners,1.0,0.0,U.S. Cellular Field,Regular Season
+381977,2014-07-18,2014-07-19T00:10:00Z,2014,R,Final,Chicago White Sox,Houston Astros,3.0,2.0,U.S. Cellular Field,Regular Season
+381992,2014-07-19,2014-07-19T23:10:00Z,2014,R,Final,Chicago White Sox,Houston Astros,4.0,3.0,U.S. Cellular Field,Regular Season
+382007,2014-07-20,2014-07-20T18:10:00Z,2014,R,Final,Chicago White Sox,Houston Astros,7.0,11.0,U.S. Cellular Field,Regular Season
+382022,2014-07-21,2014-07-22T00:10:00Z,2014,R,Final,Chicago White Sox,Kansas City Royals,3.0,1.0,U.S. Cellular Field,Regular Season
+382035,2014-07-22,2014-07-23T00:10:00Z,2014,R,Final,Chicago White Sox,Kansas City Royals,1.0,7.0,U.S. Cellular Field,Regular Season
+382050,2014-07-23,2014-07-23T18:10:00Z,2014,R,Final,Chicago White Sox,Kansas City Royals,1.0,2.0,U.S. Cellular Field,Regular Season
+382173,2014-08-01,2014-08-02T00:10:00Z,2014,R,Final,Chicago White Sox,Minnesota Twins,10.0,8.0,U.S. Cellular Field,Regular Season
+382188,2014-08-02,2014-08-02T23:10:00Z,2014,R,Final,Chicago White Sox,Minnesota Twins,6.0,8.0,U.S. Cellular Field,Regular Season
+382203,2014-08-03,2014-08-03T18:10:00Z,2014,R,Final,Chicago White Sox,Minnesota Twins,3.0,16.0,U.S. Cellular Field,Regular Season
+382216,2014-08-04,2014-08-05T00:10:00Z,2014,R,Completed Early,Chicago White Sox,Texas Rangers,5.0,3.0,U.S. Cellular Field,Regular Season
+382231,2014-08-05,2014-08-06T00:10:00Z,2014,R,Final,Chicago White Sox,Texas Rangers,0.0,16.0,U.S. Cellular Field,Regular Season
+382246,2014-08-06,2014-08-06T18:10:00Z,2014,R,Final,Chicago White Sox,Texas Rangers,1.0,3.0,U.S. Cellular Field,Regular Season
+382370,2014-08-15,2014-08-16T00:10:00Z,2014,R,Final,Chicago White Sox,Toronto Blue Jays,11.0,5.0,U.S. Cellular Field,Regular Season
+382385,2014-08-16,2014-08-16T23:10:00Z,2014,R,Final,Chicago White Sox,Toronto Blue Jays,3.0,6.0,U.S. Cellular Field,Regular Season
+382400,2014-08-17,2014-08-17T18:10:00Z,2014,R,Final,Chicago White Sox,Toronto Blue Jays,7.0,5.0,U.S. Cellular Field,Regular Season
+382404,2014-08-18,2014-08-19T00:10:00Z,2014,R,Final,Chicago White Sox,Baltimore Orioles,2.0,8.0,U.S. Cellular Field,Regular Season
+382412,2014-08-19,2014-08-20T00:10:00Z,2014,R,Final,Chicago White Sox,Baltimore Orioles,1.0,5.0,U.S. Cellular Field,Regular Season
+382427,2014-08-20,2014-08-21T00:10:00Z,2014,R,Final,Chicago White Sox,Baltimore Orioles,3.0,4.0,U.S. Cellular Field,Regular Season
+382504,2014-08-26,2014-08-27T00:10:00Z,2014,R,Final,Chicago White Sox,Cleveland Indians,6.0,8.0,U.S. Cellular Field,Regular Season
+382519,2014-08-27,2014-08-28T00:10:00Z,2014,R,Final,Chicago White Sox,Cleveland Indians,3.0,2.0,U.S. Cellular Field,Regular Season
+382533,2014-08-28,2014-08-29T00:10:00Z,2014,R,Final,Chicago White Sox,Cleveland Indians,2.0,3.0,U.S. Cellular Field,Regular Season
+382545,2014-08-29,2014-08-30T00:10:00Z,2014,R,Final,Chicago White Sox,Detroit Tigers,1.0,7.0,U.S. Cellular Field,Regular Season
+381500,2014-08-30,2014-08-30T17:10:00Z,2014,R,Final,Chicago White Sox,Detroit Tigers,6.0,3.0,U.S. Cellular Field,Regular Season
+382560,2014-08-30,2014-08-30T23:10:00Z,2014,R,Final,Chicago White Sox,Detroit Tigers,4.0,8.0,U.S. Cellular Field,Regular Season
+382575,2014-08-31,2014-08-31T18:10:00Z,2014,R,Final,Chicago White Sox,Detroit Tigers,6.0,2.0,U.S. Cellular Field,Regular Season
+382686,2014-09-08,2014-09-09T00:10:00Z,2014,R,Final,Chicago White Sox,Oakland Athletics,5.0,4.0,U.S. Cellular Field,Regular Season
+382700,2014-09-09,2014-09-10T00:10:00Z,2014,R,Final,Chicago White Sox,Oakland Athletics,2.0,11.0,U.S. Cellular Field,Regular Season
+382715,2014-09-10,2014-09-11T00:10:00Z,2014,R,Final,Chicago White Sox,Oakland Athletics,2.0,1.0,U.S. Cellular Field,Regular Season
+382725,2014-09-11,2014-09-11T18:10:00Z,2014,R,Final,Chicago White Sox,Oakland Athletics,1.0,0.0,U.S. Cellular Field,Regular Season
+382739,2014-09-12,2014-09-13T00:10:00Z,2014,R,Postponed,Chicago White Sox,Minnesota Twins,,,U.S. Cellular Field,Regular Season
+382739,2014-09-13,2014-09-13T20:15:00Z,2014,R,Final,Chicago White Sox,Minnesota Twins,7.0,6.0,U.S. Cellular Field,Regular Season
+382754,2014-09-13,2014-09-13T20:10:00Z,2014,R,Final,Chicago White Sox,Minnesota Twins,5.0,1.0,U.S. Cellular Field,Regular Season
+382769,2014-09-14,2014-09-14T18:10:00Z,2014,R,Final,Chicago White Sox,Minnesota Twins,4.0,6.0,U.S. Cellular Field,Regular Season
+382914,2014-09-25,2014-09-26T00:10:00Z,2014,R,Final,Chicago White Sox,Kansas City Royals,3.0,6.0,U.S. Cellular Field,Regular Season
+382930,2014-09-26,2014-09-27T00:10:00Z,2014,R,Final,Chicago White Sox,Kansas City Royals,1.0,3.0,U.S. Cellular Field,Regular Season
+382945,2014-09-27,2014-09-27T23:10:00Z,2014,R,Final,Chicago White Sox,Kansas City Royals,5.0,4.0,U.S. Cellular Field,Regular Season
+382960,2014-09-28,2014-09-28T18:10:00Z,2014,R,Final,Chicago White Sox,Kansas City Royals,4.0,6.0,U.S. Cellular Field,Regular Season
+413702,2015-04-10,2015-04-10T20:10:00Z,2015,R,Final,Chicago White Sox,Minnesota Twins,0.0,6.0,U.S. Cellular Field,Regular Season
+413717,2015-04-11,2015-04-11T18:10:00Z,2015,R,Final,Chicago White Sox,Minnesota Twins,5.0,4.0,U.S. Cellular Field,Regular Season
+413732,2015-04-12,2015-04-12T18:10:00Z,2015,R,Final,Chicago White Sox,Minnesota Twins,6.0,2.0,U.S. Cellular Field,Regular Season
+413837,2015-04-20,2015-04-21T00:10:00Z,2015,R,Final,Chicago White Sox,Cleveland Indians,4.0,3.0,U.S. Cellular Field,Regular Season
+413848,2015-04-21,2015-04-22T00:10:00Z,2015,R,Final,Chicago White Sox,Cleveland Indians,2.0,6.0,U.S. Cellular Field,Regular Season
+413863,2015-04-22,2015-04-22T18:10:00Z,2015,R,Final,Chicago White Sox,Cleveland Indians,6.0,0.0,U.S. Cellular Field,Regular Season
+413878,2015-04-23,2015-04-24T00:10:00Z,2015,R,Final,Chicago White Sox,Kansas City Royals,2.0,3.0,U.S. Cellular Field,Regular Season
+413890,2015-04-24,2015-04-25T00:10:00Z,2015,R,Final,Chicago White Sox,Kansas City Royals,3.0,2.0,U.S. Cellular Field,Regular Season
+413905,2015-04-25,2015-04-25T18:10:00Z,2015,R,Postponed,Chicago White Sox,Kansas City Royals,,,U.S. Cellular Field,Regular Season
+413890,2015-04-26,2015-04-26T18:10:00Z,2015,R,Final,Chicago White Sox,Kansas City Royals,3.0,2.0,U.S. Cellular Field,Regular Season
+413920,2015-04-26,2015-04-26T18:10:00Z,2015,R,Final,Chicago White Sox,Kansas City Royals,5.0,3.0,U.S. Cellular Field,Regular Season
+414043,2015-05-05,2015-05-06T00:10:00Z,2015,R,Final,Chicago White Sox,Detroit Tigers,5.0,2.0,U.S. Cellular Field,Regular Season
+414058,2015-05-06,2015-05-07T00:10:00Z,2015,R,Final,Chicago White Sox,Detroit Tigers,7.0,6.0,U.S. Cellular Field,Regular Season
+414072,2015-05-07,2015-05-07T18:10:00Z,2015,R,Final,Chicago White Sox,Detroit Tigers,1.0,4.0,U.S. Cellular Field,Regular Season
+414083,2015-05-08,2015-05-09T00:10:00Z,2015,R,Postponed,Chicago White Sox,Cincinnati Reds,,,U.S. Cellular Field,Regular Season
+414083,2015-05-09,2015-05-09T20:15:00Z,2015,R,Final,Chicago White Sox,Cincinnati Reds,8.0,2.0,U.S. Cellular Field,Regular Season
+414098,2015-05-09,2015-05-09T20:10:00Z,2015,R,Final,Chicago White Sox,Cincinnati Reds,4.0,10.0,U.S. Cellular Field,Regular Season
+414113,2015-05-10,2015-05-10T18:10:00Z,2015,R,Final,Chicago White Sox,Cincinnati Reds,4.0,3.0,U.S. Cellular Field,Regular Season
+414222,2015-05-18,2015-05-19T00:10:00Z,2015,R,Final,Chicago White Sox,Cleveland Indians,2.0,1.0,U.S. Cellular Field,Regular Season
+414231,2015-05-19,2015-05-20T00:10:00Z,2015,R,Final,Chicago White Sox,Cleveland Indians,1.0,3.0,U.S. Cellular Field,Regular Season
+414246,2015-05-20,2015-05-21T00:10:00Z,2015,R,Final,Chicago White Sox,Cleveland Indians,3.0,4.0,U.S. Cellular Field,Regular Season
+414260,2015-05-21,2015-05-22T00:10:00Z,2015,R,Final,Chicago White Sox,Cleveland Indians,2.0,5.0,U.S. Cellular Field,Regular Season
+414275,2015-05-22,2015-05-23T00:10:00Z,2015,R,Final,Chicago White Sox,Minnesota Twins,3.0,2.0,U.S. Cellular Field,Regular Season
+414290,2015-05-23,2015-05-23T20:10:00Z,2015,R,Final,Chicago White Sox,Minnesota Twins,3.0,4.0,U.S. Cellular Field,Regular Season
+414305,2015-05-24,2015-05-24T18:10:00Z,2015,R,Final,Chicago White Sox,Minnesota Twins,1.0,8.0,U.S. Cellular Field,Regular Season
+414464,2015-06-05,2015-06-06T00:10:00Z,2015,R,Final,Chicago White Sox,Detroit Tigers,4.0,3.0,U.S. Cellular Field,Regular Season
+414479,2015-06-06,2015-06-06T23:15:00Z,2015,R,Final,Chicago White Sox,Detroit Tigers,1.0,7.0,U.S. Cellular Field,Regular Season
+414494,2015-06-07,2015-06-07T18:10:00Z,2015,R,Final,Chicago White Sox,Detroit Tigers,4.0,6.0,U.S. Cellular Field,Regular Season
+414507,2015-06-08,2015-06-09T00:10:00Z,2015,R,Final,Chicago White Sox,Houston Astros,3.0,1.0,U.S. Cellular Field,Regular Season
+414518,2015-06-09,2015-06-10T00:10:00Z,2015,R,Final,Chicago White Sox,Houston Astros,4.0,2.0,U.S. Cellular Field,Regular Season
+414533,2015-06-10,2015-06-11T00:10:00Z,2015,R,Final,Chicago White Sox,Houston Astros,4.0,1.0,U.S. Cellular Field,Regular Season
+414637,2015-06-17,2015-06-18T00:10:00Z,2015,R,Final,Chicago White Sox,Pittsburgh Pirates,2.0,3.0,U.S. Cellular Field,Regular Season
+414652,2015-06-18,2015-06-19T00:10:00Z,2015,R,Final,Chicago White Sox,Pittsburgh Pirates,2.0,3.0,U.S. Cellular Field,Regular Season
+414672,2015-06-19,2015-06-20T00:10:00Z,2015,R,Final,Chicago White Sox,Texas Rangers,1.0,2.0,U.S. Cellular Field,Regular Season
+414687,2015-06-20,2015-06-20T18:10:00Z,2015,R,Final,Chicago White Sox,Texas Rangers,3.0,2.0,U.S. Cellular Field,Regular Season
+414702,2015-06-21,2015-06-21T18:10:00Z,2015,R,Final,Chicago White Sox,Texas Rangers,3.0,2.0,U.S. Cellular Field,Regular Season
+414848,2015-07-03,2015-07-04T00:10:00Z,2015,R,Final,Chicago White Sox,Baltimore Orioles,1.0,0.0,U.S. Cellular Field,Regular Season
+414863,2015-07-04,2015-07-04T18:10:00Z,2015,R,Final,Chicago White Sox,Baltimore Orioles,3.0,2.0,U.S. Cellular Field,Regular Season
+414878,2015-07-05,2015-07-05T18:10:00Z,2015,R,Final,Chicago White Sox,Baltimore Orioles,1.0,9.0,U.S. Cellular Field,Regular Season
+414902,2015-07-06,2015-07-07T00:10:00Z,2015,R,Final,Chicago White Sox,Toronto Blue Jays,4.0,2.0,U.S. Cellular Field,Regular Season
+414917,2015-07-07,2015-07-08T00:10:00Z,2015,R,Final,Chicago White Sox,Toronto Blue Jays,1.0,2.0,U.S. Cellular Field,Regular Season
+414932,2015-07-08,2015-07-09T00:10:00Z,2015,R,Final,Chicago White Sox,Toronto Blue Jays,7.0,6.0,U.S. Cellular Field,Regular Season
+414942,2015-07-09,2015-07-09T18:10:00Z,2015,R,Final,Chicago White Sox,Toronto Blue Jays,2.0,0.0,U.S. Cellular Field,Regular Season
+413905,2015-07-17,2015-07-17T18:10:00Z,2015,R,Final,Chicago White Sox,Kansas City Royals,2.0,4.0,U.S. Cellular Field,Regular Season
+414994,2015-07-17,2015-07-18T00:10:00Z,2015,R,Final,Chicago White Sox,Kansas City Royals,2.0,0.0,U.S. Cellular Field,Regular Season
+415009,2015-07-18,2015-07-18T18:10:00Z,2015,R,Final,Chicago White Sox,Kansas City Royals,6.0,7.0,U.S. Cellular Field,Regular Season
+415024,2015-07-19,2015-07-19T18:10:00Z,2015,R,Final,Chicago White Sox,Kansas City Royals,1.0,4.0,U.S. Cellular Field,Regular Season
+415055,2015-07-21,2015-07-22T00:10:00Z,2015,R,Final,Chicago White Sox,St. Louis Cardinals,5.0,8.0,U.S. Cellular Field,Regular Season
+415070,2015-07-22,2015-07-23T00:10:00Z,2015,R,Final,Chicago White Sox,St. Louis Cardinals,2.0,3.0,U.S. Cellular Field,Regular Season
+415189,2015-07-31,2015-08-01T00:10:00Z,2015,R,Final,Chicago White Sox,New York Yankees,6.0,13.0,U.S. Cellular Field,Regular Season
+415204,2015-08-01,2015-08-01T23:10:00Z,2015,R,Final,Chicago White Sox,New York Yankees,8.0,2.0,U.S. Cellular Field,Regular Season
+415219,2015-08-02,2015-08-02T18:10:00Z,2015,R,Final,Chicago White Sox,New York Yankees,3.0,12.0,U.S. Cellular Field,Regular Season
+415236,2015-08-03,2015-08-04T00:10:00Z,2015,R,Final,Chicago White Sox,Tampa Bay Rays,4.0,5.0,U.S. Cellular Field,Regular Season
+415251,2015-08-04,2015-08-05T00:10:00Z,2015,R,Final,Chicago White Sox,Tampa Bay Rays,3.0,11.0,U.S. Cellular Field,Regular Season
+415266,2015-08-05,2015-08-05T18:10:00Z,2015,R,Final,Chicago White Sox,Tampa Bay Rays,6.0,5.0,U.S. Cellular Field,Regular Season
+415322,2015-08-10,2015-08-11T00:10:00Z,2015,R,Final,Chicago White Sox,Los Angeles Angels,8.0,2.0,U.S. Cellular Field,Regular Season
+415329,2015-08-11,2015-08-12T00:10:00Z,2015,R,Final,Chicago White Sox,Los Angeles Angels,3.0,0.0,U.S. Cellular Field,Regular Season
+415344,2015-08-12,2015-08-13T00:10:00Z,2015,R,Final,Chicago White Sox,Los Angeles Angels,3.0,2.0,U.S. Cellular Field,Regular Season
+415370,2015-08-14,2015-08-14T20:10:00Z,2015,R,Final,Chicago White Sox,Chicago Cubs,5.0,6.0,U.S. Cellular Field,Regular Season
+415385,2015-08-15,2015-08-15T23:10:00Z,2015,R,Final,Chicago White Sox,Chicago Cubs,3.0,6.0,U.S. Cellular Field,Regular Season
+415400,2015-08-16,2015-08-16T18:10:00Z,2015,R,Final,Chicago White Sox,Chicago Cubs,3.0,1.0,U.S. Cellular Field,Regular Season
+415510,2015-08-24,2015-08-25T00:10:00Z,2015,R,Final,Chicago White Sox,Boston Red Sox,4.0,5.0,U.S. Cellular Field,Regular Season
+415519,2015-08-25,2015-08-26T00:10:00Z,2015,R,Final,Chicago White Sox,Boston Red Sox,5.0,4.0,U.S. Cellular Field,Regular Season
+415534,2015-08-26,2015-08-27T00:10:00Z,2015,R,Final,Chicago White Sox,Boston Red Sox,0.0,3.0,U.S. Cellular Field,Regular Season
+415555,2015-08-27,2015-08-28T00:10:00Z,2015,R,Final,Chicago White Sox,Seattle Mariners,4.0,2.0,U.S. Cellular Field,Regular Season
+415571,2015-08-28,2015-08-29T00:10:00Z,2015,R,Final,Chicago White Sox,Seattle Mariners,0.0,2.0,U.S. Cellular Field,Regular Season
+415586,2015-08-29,2015-08-29T23:10:00Z,2015,R,Final,Chicago White Sox,Seattle Mariners,6.0,7.0,U.S. Cellular Field,Regular Season
+415601,2015-08-30,2015-08-30T18:10:00Z,2015,R,Final,Chicago White Sox,Seattle Mariners,6.0,5.0,U.S. Cellular Field,Regular Season
+415699,2015-09-07,2015-09-07T18:10:00Z,2015,R,Final,Chicago White Sox,Cleveland Indians,2.0,3.0,U.S. Cellular Field,Regular Season
+415714,2015-09-08,2015-09-09T00:10:00Z,2015,R,Final,Chicago White Sox,Cleveland Indians,7.0,4.0,U.S. Cellular Field,Regular Season
+415729,2015-09-09,2015-09-10T00:10:00Z,2015,R,Final,Chicago White Sox,Cleveland Indians,4.0,6.0,U.S. Cellular Field,Regular Season
+415756,2015-09-11,2015-09-12T00:10:00Z,2015,R,Final,Chicago White Sox,Minnesota Twins,2.0,6.0,U.S. Cellular Field,Regular Season
+415771,2015-09-12,2015-09-12T23:10:00Z,2015,R,Final,Chicago White Sox,Minnesota Twins,8.0,2.0,U.S. Cellular Field,Regular Season
+415786,2015-09-13,2015-09-13T18:10:00Z,2015,R,Final,Chicago White Sox,Minnesota Twins,0.0,7.0,U.S. Cellular Field,Regular Season
+415802,2015-09-14,2015-09-15T00:10:00Z,2015,R,Final,Chicago White Sox,Oakland Athletics,8.0,7.0,U.S. Cellular Field,Regular Season
+415815,2015-09-15,2015-09-16T00:10:00Z,2015,R,Final,Chicago White Sox,Oakland Athletics,6.0,17.0,U.S. Cellular Field,Regular Season
+415830,2015-09-16,2015-09-17T00:10:00Z,2015,R,Final,Chicago White Sox,Oakland Athletics,9.0,4.0,U.S. Cellular Field,Regular Season
+415841,2015-09-17,2015-09-17T18:10:00Z,2015,R,Final,Chicago White Sox,Oakland Athletics,2.0,4.0,U.S. Cellular Field,Regular Season
+415998,2015-09-29,2015-09-30T00:10:00Z,2015,R,Final,Chicago White Sox,Kansas City Royals,4.0,2.0,U.S. Cellular Field,Regular Season
+416013,2015-09-30,2015-10-01T00:10:00Z,2015,R,Final,Chicago White Sox,Kansas City Royals,3.0,5.0,U.S. Cellular Field,Regular Season
+416027,2015-10-01,2015-10-02T00:10:00Z,2015,R,Final,Chicago White Sox,Kansas City Royals,4.0,6.0,U.S. Cellular Field,Regular Season
+416040,2015-10-02,2015-10-03T00:10:00Z,2015,R,Final,Chicago White Sox,Detroit Tigers,2.0,1.0,U.S. Cellular Field,Regular Season
+416055,2015-10-03,2015-10-03T23:10:00Z,2015,R,Final,Chicago White Sox,Detroit Tigers,4.0,3.0,U.S. Cellular Field,Regular Season
+416070,2015-10-04,2015-10-04T19:10:00Z,2015,R,Final,Chicago White Sox,Detroit Tigers,0.0,6.0,U.S. Cellular Field,Regular Season
+446914,2016-04-08,2016-04-08T20:10:00Z,2016,R,Final,Chicago White Sox,Cleveland Indians,1.0,7.0,U.S. Cellular Field,Regular Season
+446929,2016-04-09,2016-04-09T18:10:00Z,2016,R,Final,Chicago White Sox,Cleveland Indians,7.0,3.0,U.S. Cellular Field,Regular Season
+446944,2016-04-10,2016-04-10T18:10:00Z,2016,R,Postponed,Chicago White Sox,Cleveland Indians,,,U.S. Cellular Field,Regular Season
+447055,2016-04-18,2016-04-19T00:10:00Z,2016,R,Final,Chicago White Sox,Los Angeles Angels,0.0,7.0,U.S. Cellular Field,Regular Season
+447064,2016-04-19,2016-04-20T00:10:00Z,2016,R,Final,Chicago White Sox,Los Angeles Angels,5.0,0.0,U.S. Cellular Field,Regular Season
+447079,2016-04-20,2016-04-20T18:10:00Z,2016,R,Final,Chicago White Sox,Los Angeles Angels,2.0,1.0,U.S. Cellular Field,Regular Season
+447093,2016-04-21,2016-04-21T18:10:00Z,2016,R,Final,Chicago White Sox,Los Angeles Angels,2.0,3.0,U.S. Cellular Field,Regular Season
+447117,2016-04-22,2016-04-23T00:10:00Z,2016,R,Final,Chicago White Sox,Texas Rangers,5.0,0.0,U.S. Cellular Field,Regular Season
+447132,2016-04-23,2016-04-23T18:10:00Z,2016,R,Final,Chicago White Sox,Texas Rangers,4.0,3.0,U.S. Cellular Field,Regular Season
+447147,2016-04-24,2016-04-24T18:10:00Z,2016,R,Final,Chicago White Sox,Texas Rangers,4.0,1.0,U.S. Cellular Field,Regular Season
+447256,2016-05-03,2016-05-04T00:10:00Z,2016,R,Final,Chicago White Sox,Boston Red Sox,4.0,1.0,U.S. Cellular Field,Regular Season
+447271,2016-05-04,2016-05-05T00:10:00Z,2016,R,Final,Chicago White Sox,Boston Red Sox,2.0,5.0,U.S. Cellular Field,Regular Season
+447285,2016-05-05,2016-05-06T00:10:00Z,2016,R,Final,Chicago White Sox,Boston Red Sox,3.0,7.0,U.S. Cellular Field,Regular Season
+447301,2016-05-06,2016-05-07T00:10:00Z,2016,R,Final,Chicago White Sox,Minnesota Twins,10.0,4.0,U.S. Cellular Field,Regular Season
+447316,2016-05-07,2016-05-07T23:10:00Z,2016,R,Final,Chicago White Sox,Minnesota Twins,7.0,2.0,U.S. Cellular Field,Regular Season
+447331,2016-05-08,2016-05-08T18:10:00Z,2016,R,Final,Chicago White Sox,Minnesota Twins,3.0,1.0,U.S. Cellular Field,Regular Season
+447449,2016-05-17,2016-05-18T00:10:00Z,2016,R,Final,Chicago White Sox,Houston Astros,5.0,6.0,U.S. Cellular Field,Regular Season
+447464,2016-05-18,2016-05-19T00:10:00Z,2016,R,Final,Chicago White Sox,Houston Astros,3.0,5.0,U.S. Cellular Field,Regular Season
+447478,2016-05-19,2016-05-20T00:10:00Z,2016,R,Final,Chicago White Sox,Houston Astros,2.0,1.0,U.S. Cellular Field,Regular Season
+447492,2016-05-20,2016-05-21T00:10:00Z,2016,R,Final,Chicago White Sox,Kansas City Royals,1.0,4.0,U.S. Cellular Field,Regular Season
+447507,2016-05-21,2016-05-21T18:10:00Z,2016,R,Final,Chicago White Sox,Kansas City Royals,1.0,2.0,U.S. Cellular Field,Regular Season
+447522,2016-05-22,2016-05-22T18:10:00Z,2016,R,Final,Chicago White Sox,Kansas City Royals,3.0,2.0,U.S. Cellular Field,Regular Season
+447533,2016-05-23,2016-05-23T21:10:00Z,2016,R,Final,Chicago White Sox,Cleveland Indians,7.0,6.0,U.S. Cellular Field,Regular Season
+446944,2016-05-23,2016-05-23T21:15:00Z,2016,R,Final,Chicago White Sox,Cleveland Indians,1.0,5.0,U.S. Cellular Field,Regular Season
+447544,2016-05-24,2016-05-25T00:10:00Z,2016,R,Final,Chicago White Sox,Cleveland Indians,2.0,6.0,U.S. Cellular Field,Regular Season
+447559,2016-05-25,2016-05-25T18:10:00Z,2016,R,Final,Chicago White Sox,Cleveland Indians,3.0,4.0,U.S. Cellular Field,Regular Season
+447748,2016-06-07,2016-06-08T00:10:00Z,2016,R,Final,Chicago White Sox,Washington Nationals,5.0,10.0,U.S. Cellular Field,Regular Season
+447763,2016-06-08,2016-06-09T00:10:00Z,2016,R,Final,Chicago White Sox,Washington Nationals,4.0,11.0,U.S. Cellular Field,Regular Season
+447771,2016-06-09,2016-06-10T00:10:00Z,2016,R,Final,Chicago White Sox,Washington Nationals,3.0,1.0,U.S. Cellular Field,Regular Season
+447778,2016-06-10,2016-06-11T00:10:00Z,2016,R,Final,Chicago White Sox,Kansas City Royals,7.0,5.0,U.S. Cellular Field,Regular Season
+447793,2016-06-11,2016-06-11T18:10:00Z,2016,R,Final,Chicago White Sox,Kansas City Royals,1.0,4.0,U.S. Cellular Field,Regular Season
+447808,2016-06-12,2016-06-12T18:10:00Z,2016,R,Final,Chicago White Sox,Kansas City Royals,1.0,3.0,U.S. Cellular Field,Regular Season
+447820,2016-06-13,2016-06-14T00:10:00Z,2016,R,Final,Chicago White Sox,Detroit Tigers,10.0,9.0,U.S. Cellular Field,Regular Season
+447831,2016-06-14,2016-06-15T00:10:00Z,2016,R,Final,Chicago White Sox,Detroit Tigers,8.0,11.0,U.S. Cellular Field,Regular Season
+447846,2016-06-15,2016-06-16T00:10:00Z,2016,R,Final,Chicago White Sox,Detroit Tigers,5.0,3.0,U.S. Cellular Field,Regular Season
+447973,2016-06-24,2016-06-25T00:10:00Z,2016,R,Final,Chicago White Sox,Toronto Blue Jays,3.0,2.0,U.S. Cellular Field,Regular Season
+447988,2016-06-25,2016-06-25T18:10:00Z,2016,R,Final,Chicago White Sox,Toronto Blue Jays,8.0,10.0,U.S. Cellular Field,Regular Season
+448003,2016-06-26,2016-06-26T18:10:00Z,2016,R,Final,Chicago White Sox,Toronto Blue Jays,5.0,2.0,U.S. Cellular Field,Regular Season
+448023,2016-06-28,2016-06-29T00:10:00Z,2016,R,Final,Chicago White Sox,Minnesota Twins,0.0,4.0,U.S. Cellular Field,Regular Season
+448039,2016-06-29,2016-06-30T00:10:00Z,2016,R,Final,Chicago White Sox,Minnesota Twins,9.0,6.0,U.S. Cellular Field,Regular Season
+448054,2016-06-30,2016-06-30T18:10:00Z,2016,R,Final,Chicago White Sox,Minnesota Twins,6.0,5.0,U.S. Cellular Field,Regular Season
+448111,2016-07-04,2016-07-04T18:10:00Z,2016,R,Final,Chicago White Sox,New York Yankees,8.0,2.0,U.S. Cellular Field,Regular Season
+448126,2016-07-05,2016-07-06T00:10:00Z,2016,R,Final,Chicago White Sox,New York Yankees,0.0,9.0,U.S. Cellular Field,Regular Season
+448141,2016-07-06,2016-07-07T00:10:00Z,2016,R,Final,Chicago White Sox,New York Yankees,5.0,0.0,U.S. Cellular Field,Regular Season
+448158,2016-07-08,2016-07-09T00:10:00Z,2016,R,Final,Chicago White Sox,Atlanta Braves,8.0,11.0,U.S. Cellular Field,Regular Season
+448173,2016-07-09,2016-07-09T18:10:00Z,2016,R,Final,Chicago White Sox,Atlanta Braves,5.0,4.0,U.S. Cellular Field,Regular Season
+448188,2016-07-10,2016-07-10T18:10:00Z,2016,R,Final,Chicago White Sox,Atlanta Braves,0.0,2.0,U.S. Cellular Field,Regular Season
+448291,2016-07-21,2016-07-22T00:10:00Z,2016,R,Completed Early,Chicago White Sox,Detroit Tigers,1.0,2.0,U.S. Cellular Field,Regular Season
+448303,2016-07-22,2016-07-23T00:10:00Z,2016,R,Final,Chicago White Sox,Detroit Tigers,5.0,7.0,U.S. Cellular Field,Regular Season
+448318,2016-07-23,2016-07-23T23:10:00Z,2016,R,Final,Chicago White Sox,Detroit Tigers,4.0,3.0,U.S. Cellular Field,Regular Season
+448333,2016-07-24,2016-07-24T18:10:00Z,2016,R,Final,Chicago White Sox,Detroit Tigers,5.0,4.0,U.S. Cellular Field,Regular Season
+448318,2016-07-24,2016-07-24T18:10:00Z,2016,R,Final,Chicago White Sox,Detroit Tigers,4.0,3.0,U.S. Cellular Field,Regular Season
+448345,2016-07-25,2016-07-26T00:10:00Z,2016,R,Final,Chicago White Sox,Chicago Cubs,5.0,4.0,U.S. Cellular Field,Regular Season
+448357,2016-07-26,2016-07-26T23:10:00Z,2016,R,Final,Chicago White Sox,Chicago Cubs,3.0,0.0,U.S. Cellular Field,Regular Season
+448489,2016-08-05,2016-08-06T00:10:00Z,2016,R,Final,Chicago White Sox,Baltimore Orioles,5.0,7.0,U.S. Cellular Field,Regular Season
+448504,2016-08-06,2016-08-06T23:10:00Z,2016,R,Final,Chicago White Sox,Baltimore Orioles,4.0,2.0,U.S. Cellular Field,Regular Season
+448519,2016-08-07,2016-08-07T18:10:00Z,2016,R,Final,Chicago White Sox,Baltimore Orioles,2.0,10.0,U.S. Cellular Field,Regular Season
+448687,2016-08-19,2016-08-20T00:10:00Z,2016,R,Final,Chicago White Sox,Oakland Athletics,0.0,9.0,U.S. Cellular Field,Regular Season
+448702,2016-08-20,2016-08-20T23:10:00Z,2016,R,Final,Chicago White Sox,Oakland Athletics,6.0,2.0,U.S. Cellular Field,Regular Season
+448717,2016-08-21,2016-08-21T18:10:00Z,2016,R,Final,Chicago White Sox,Oakland Athletics,4.0,2.0,U.S. Cellular Field,Regular Season
+448742,2016-08-23,2016-08-24T00:10:00Z,2016,R,Final,Chicago White Sox,Philadelphia Phillies,9.0,1.0,U.S. Cellular Field,Regular Season
+448758,2016-08-24,2016-08-25T00:10:00Z,2016,R,Final,Chicago White Sox,Philadelphia Phillies,3.0,5.0,U.S. Cellular Field,Regular Season
+448771,2016-08-25,2016-08-26T00:10:00Z,2016,R,Final,Chicago White Sox,Seattle Mariners,7.0,6.0,U.S. Cellular Field,Regular Season
+448785,2016-08-26,2016-08-27T00:10:00Z,2016,R,Final,Chicago White Sox,Seattle Mariners,1.0,3.0,U.S. Cellular Field,Regular Season
+448800,2016-08-27,2016-08-27T23:10:00Z,2016,R,Final,Chicago White Sox,Seattle Mariners,9.0,3.0,U.S. Cellular Field,Regular Season
+448815,2016-08-28,2016-08-28T18:10:00Z,2016,R,Final,Chicago White Sox,Seattle Mariners,4.0,1.0,U.S. Cellular Field,Regular Season
+448914,2016-09-05,2016-09-05T20:10:00Z,2016,R,Final,Chicago White Sox,Detroit Tigers,3.0,5.0,U.S. Cellular Field,Regular Season
+448929,2016-09-06,2016-09-07T00:10:00Z,2016,R,Final,Chicago White Sox,Detroit Tigers,2.0,0.0,U.S. Cellular Field,Regular Season
+448944,2016-09-07,2016-09-07T18:10:00Z,2016,R,Final,Chicago White Sox,Detroit Tigers,7.0,4.0,U.S. Cellular Field,Regular Season
+448967,2016-09-09,2016-09-10T00:10:00Z,2016,R,Final,Chicago White Sox,Kansas City Royals,7.0,2.0,U.S. Cellular Field,Regular Season
+448982,2016-09-10,2016-09-10T23:10:00Z,2016,R,Final,Chicago White Sox,Kansas City Royals,5.0,6.0,U.S. Cellular Field,Regular Season
+448997,2016-09-11,2016-09-11T18:10:00Z,2016,R,Final,Chicago White Sox,Kansas City Royals,0.0,2.0,U.S. Cellular Field,Regular Season
+449008,2016-09-12,2016-09-13T00:10:00Z,2016,R,Final,Chicago White Sox,Cleveland Indians,11.0,4.0,U.S. Cellular Field,Regular Season
+449023,2016-09-13,2016-09-14T00:10:00Z,2016,R,Final,Chicago White Sox,Cleveland Indians,8.0,1.0,U.S. Cellular Field,Regular Season
+449038,2016-09-14,2016-09-15T00:10:00Z,2016,R,Final,Chicago White Sox,Cleveland Indians,1.0,6.0,U.S. Cellular Field,Regular Season
+449051,2016-09-15,2016-09-15T18:10:00Z,2016,R,Final,Chicago White Sox,Cleveland Indians,2.0,1.0,U.S. Cellular Field,Regular Season
+449210,2016-09-26,2016-09-27T00:10:00Z,2016,R,Final,Chicago White Sox,Tampa Bay Rays,7.0,1.0,U.S. Cellular Field,Regular Season
+449225,2016-09-27,2016-09-28T00:10:00Z,2016,R,Final,Chicago White Sox,Tampa Bay Rays,13.0,6.0,U.S. Cellular Field,Regular Season
+449240,2016-09-28,2016-09-29T00:10:00Z,2016,R,Final,Chicago White Sox,Tampa Bay Rays,1.0,0.0,U.S. Cellular Field,Regular Season
+449252,2016-09-29,2016-09-30T00:10:00Z,2016,R,Final,Chicago White Sox,Tampa Bay Rays,3.0,5.0,U.S. Cellular Field,Regular Season
+449261,2016-09-30,2016-10-01T00:10:00Z,2016,R,Final,Chicago White Sox,Minnesota Twins,7.0,3.0,U.S. Cellular Field,Regular Season
+449276,2016-10-01,2016-10-01T23:10:00Z,2016,R,Final,Chicago White Sox,Minnesota Twins,0.0,6.0,U.S. Cellular Field,Regular Season
+449291,2016-10-02,2016-10-02T19:10:00Z,2016,R,Final,Chicago White Sox,Minnesota Twins,3.0,6.0,U.S. Cellular Field,Regular Season
+490102,2017-04-03,2017-04-03T20:10:00Z,2017,R,Postponed,Chicago White Sox,Detroit Tigers,,,Guaranteed Rate Field,Regular Season
+490102,2017-04-04,2017-04-04T18:10:00Z,2017,R,Final,Chicago White Sox,Detroit Tigers,3.0,6.0,Guaranteed Rate Field,Regular Season
+490124,2017-04-05,2017-04-05T18:10:00Z,2017,R,Postponed,Chicago White Sox,Detroit Tigers,,,Guaranteed Rate Field,Regular Season
+490138,2017-04-06,2017-04-06T18:10:00Z,2017,R,Final,Chicago White Sox,Detroit Tigers,11.0,2.0,Guaranteed Rate Field,Regular Season
+490156,2017-04-07,2017-04-08T00:10:00Z,2017,R,Final,Chicago White Sox,Minnesota Twins,1.0,3.0,Guaranteed Rate Field,Regular Season
+490171,2017-04-08,2017-04-08T18:10:00Z,2017,R,Final,Chicago White Sox,Minnesota Twins,6.0,2.0,Guaranteed Rate Field,Regular Season
+490186,2017-04-09,2017-04-09T18:10:00Z,2017,R,Final,Chicago White Sox,Minnesota Twins,1.0,4.0,Guaranteed Rate Field,Regular Season
+490339,2017-04-21,2017-04-22T00:10:00Z,2017,R,Final,Chicago White Sox,Cleveland Indians,0.0,3.0,Guaranteed Rate Field,Regular Season
+490354,2017-04-22,2017-04-22T23:10:00Z,2017,R,Final,Chicago White Sox,Cleveland Indians,0.0,7.0,Guaranteed Rate Field,Regular Season
+490369,2017-04-23,2017-04-23T18:10:00Z,2017,R,Final,Chicago White Sox,Cleveland Indians,6.0,2.0,Guaranteed Rate Field,Regular Season
+490383,2017-04-24,2017-04-25T00:10:00Z,2017,R,Final,Chicago White Sox,Kansas City Royals,12.0,1.0,Guaranteed Rate Field,Regular Season
+490394,2017-04-25,2017-04-26T00:10:00Z,2017,R,Final,Chicago White Sox,Kansas City Royals,10.0,5.0,Guaranteed Rate Field,Regular Season
+490409,2017-04-26,2017-04-26T18:10:00Z,2017,R,Final,Chicago White Sox,Kansas City Royals,5.0,2.0,Guaranteed Rate Field,Regular Season
+490590,2017-05-09,2017-05-10T00:10:00Z,2017,R,Final,Chicago White Sox,Minnesota Twins,2.0,7.0,Guaranteed Rate Field,Regular Season
+490606,2017-05-10,2017-05-11T00:10:00Z,2017,R,Postponed,Chicago White Sox,Minnesota Twins,,,Guaranteed Rate Field,Regular Season
+490619,2017-05-11,2017-05-12T00:10:00Z,2017,R,Final,Chicago White Sox,Minnesota Twins,6.0,7.0,Guaranteed Rate Field,Regular Season
+490636,2017-05-12,2017-05-13T00:10:00Z,2017,R,Final,Chicago White Sox,San Diego Padres,3.0,6.0,Guaranteed Rate Field,Regular Season
+490651,2017-05-13,2017-05-13T23:10:00Z,2017,R,Final,Chicago White Sox,San Diego Padres,5.0,4.0,Guaranteed Rate Field,Regular Season
+490666,2017-05-14,2017-05-14T18:10:00Z,2017,R,Final,Chicago White Sox,San Diego Padres,9.0,3.0,Guaranteed Rate Field,Regular Season
+490819,2017-05-26,2017-05-27T00:10:00Z,2017,R,Final,Chicago White Sox,Detroit Tigers,8.0,2.0,Guaranteed Rate Field,Regular Season
+490124,2017-05-26,2017-05-27T00:15:00Z,2017,R,Postponed,Chicago White Sox,Detroit Tigers,,,Guaranteed Rate Field,Regular Season
+490124,2017-05-27,2017-05-27T18:15:00Z,2017,R,Final,Chicago White Sox,Detroit Tigers,3.0,4.0,Guaranteed Rate Field,Regular Season
+490834,2017-05-27,2017-05-27T18:10:00Z,2017,R,Final,Chicago White Sox,Detroit Tigers,3.0,0.0,Guaranteed Rate Field,Regular Season
+490849,2017-05-28,2017-05-28T18:10:00Z,2017,R,Final,Chicago White Sox,Detroit Tigers,7.0,3.0,Guaranteed Rate Field,Regular Season
+490861,2017-05-29,2017-05-29T18:10:00Z,2017,R,Final,Chicago White Sox,Boston Red Sox,5.0,4.0,Guaranteed Rate Field,Regular Season
+490876,2017-05-30,2017-05-31T00:10:00Z,2017,R,Final,Chicago White Sox,Boston Red Sox,7.0,13.0,Guaranteed Rate Field,Regular Season
+490891,2017-05-31,2017-06-01T00:10:00Z,2017,R,Final,Chicago White Sox,Boston Red Sox,1.0,4.0,Guaranteed Rate Field,Regular Season
+491052,2017-06-12,2017-06-13T00:10:00Z,2017,R,Final,Chicago White Sox,Baltimore Orioles,10.0,7.0,Guaranteed Rate Field,Regular Season
+491062,2017-06-13,2017-06-14T00:10:00Z,2017,R,Final,Chicago White Sox,Baltimore Orioles,6.0,1.0,Guaranteed Rate Field,Regular Season
+491077,2017-06-14,2017-06-15T00:10:00Z,2017,R,Final,Chicago White Sox,Baltimore Orioles,6.0,10.0,Guaranteed Rate Field,Regular Season
+491090,2017-06-15,2017-06-15T18:10:00Z,2017,R,Final,Chicago White Sox,Baltimore Orioles,5.0,2.0,Guaranteed Rate Field,Regular Season
+491208,2017-06-23,2017-06-24T00:10:00Z,2017,R,Final,Chicago White Sox,Oakland Athletics,0.0,3.0,Guaranteed Rate Field,Regular Season
+491223,2017-06-24,2017-06-24T18:10:00Z,2017,R,Final,Chicago White Sox,Oakland Athletics,2.0,10.0,Guaranteed Rate Field,Regular Season
+491238,2017-06-25,2017-06-25T18:10:00Z,2017,R,Final,Chicago White Sox,Oakland Athletics,3.0,5.0,Guaranteed Rate Field,Regular Season
+491247,2017-06-26,2017-06-27T00:10:00Z,2017,R,Final,Chicago White Sox,New York Yankees,5.0,6.0,Guaranteed Rate Field,Regular Season
+491259,2017-06-27,2017-06-28T00:10:00Z,2017,R,Final,Chicago White Sox,New York Yankees,4.0,3.0,Guaranteed Rate Field,Regular Season
+491274,2017-06-28,2017-06-29T00:10:00Z,2017,R,Final,Chicago White Sox,New York Yankees,3.0,12.0,Guaranteed Rate Field,Regular Season
+491288,2017-06-29,2017-06-30T00:10:00Z,2017,R,Final,Chicago White Sox,New York Yankees,4.0,3.0,Guaranteed Rate Field,Regular Season
+491306,2017-06-30,2017-07-01T00:10:00Z,2017,R,Final,Chicago White Sox,Texas Rangers,8.0,7.0,Guaranteed Rate Field,Regular Season
+491321,2017-07-01,2017-07-01T18:10:00Z,2017,R,Final,Chicago White Sox,Texas Rangers,4.0,10.0,Guaranteed Rate Field,Regular Season
+491336,2017-07-02,2017-07-02T18:10:00Z,2017,R,Final,Chicago White Sox,Texas Rangers,6.0,5.0,Guaranteed Rate Field,Regular Season
+491444,2017-07-14,2017-07-15T00:10:00Z,2017,R,Final,Chicago White Sox,Seattle Mariners,2.0,4.0,Guaranteed Rate Field,Regular Season
+491459,2017-07-15,2017-07-15T23:10:00Z,2017,R,Final,Chicago White Sox,Seattle Mariners,3.0,4.0,Guaranteed Rate Field,Regular Season
+491474,2017-07-16,2017-07-16T18:10:00Z,2017,R,Final,Chicago White Sox,Seattle Mariners,6.0,7.0,Guaranteed Rate Field,Regular Season
+491497,2017-07-18,2017-07-19T00:10:00Z,2017,R,Final,Chicago White Sox,Los Angeles Dodgers,0.0,1.0,Guaranteed Rate Field,Regular Season
+491512,2017-07-19,2017-07-20T00:10:00Z,2017,R,Completed Early,Chicago White Sox,Los Angeles Dodgers,1.0,9.0,Guaranteed Rate Field,Regular Season
+491607,2017-07-26,2017-07-27T00:10:00Z,2017,R,Final,Chicago White Sox,Chicago Cubs,3.0,8.0,Guaranteed Rate Field,Regular Season
+491620,2017-07-27,2017-07-28T00:10:00Z,2017,R,Final,Chicago White Sox,Chicago Cubs,3.0,6.0,Guaranteed Rate Field,Regular Season
+491632,2017-07-28,2017-07-29T00:10:00Z,2017,R,Final,Chicago White Sox,Cleveland Indians,3.0,9.0,Guaranteed Rate Field,Regular Season
+491647,2017-07-29,2017-07-29T23:10:00Z,2017,R,Final,Chicago White Sox,Cleveland Indians,4.0,5.0,Guaranteed Rate Field,Regular Season
+491662,2017-07-30,2017-07-30T18:10:00Z,2017,R,Final,Chicago White Sox,Cleveland Indians,3.0,1.0,Guaranteed Rate Field,Regular Season
+491679,2017-07-31,2017-08-01T00:10:00Z,2017,R,Final,Chicago White Sox,Toronto Blue Jays,7.0,6.0,Guaranteed Rate Field,Regular Season
+491694,2017-08-01,2017-08-02T00:10:00Z,2017,R,Final,Chicago White Sox,Toronto Blue Jays,4.0,8.0,Guaranteed Rate Field,Regular Season
+491709,2017-08-02,2017-08-02T18:10:00Z,2017,R,Final,Chicago White Sox,Toronto Blue Jays,1.0,5.0,Guaranteed Rate Field,Regular Season
+491781,2017-08-08,2017-08-09T00:10:00Z,2017,R,Final,Chicago White Sox,Houston Astros,8.0,5.0,Guaranteed Rate Field,Regular Season
+491795,2017-08-09,2017-08-10T00:10:00Z,2017,R,Final,Chicago White Sox,Houston Astros,7.0,1.0,Guaranteed Rate Field,Regular Season
+491808,2017-08-10,2017-08-11T00:10:00Z,2017,R,Final,Chicago White Sox,Houston Astros,3.0,2.0,Guaranteed Rate Field,Regular Season
+491826,2017-08-11,2017-08-12T00:10:00Z,2017,R,Final,Chicago White Sox,Kansas City Royals,6.0,3.0,Guaranteed Rate Field,Regular Season
+491841,2017-08-12,2017-08-12T23:10:00Z,2017,R,Final,Chicago White Sox,Kansas City Royals,4.0,5.0,Guaranteed Rate Field,Regular Season
+491856,2017-08-13,2017-08-13T18:10:00Z,2017,R,Final,Chicago White Sox,Kansas City Royals,6.0,14.0,Guaranteed Rate Field,Regular Season
+491962,2017-08-21,2017-08-21T21:10:00Z,2017,R,Final,Chicago White Sox,Minnesota Twins,7.0,6.0,Guaranteed Rate Field,Regular Season
+490606,2017-08-21,2017-08-21T21:15:00Z,2017,R,Final,Chicago White Sox,Minnesota Twins,2.0,10.0,Guaranteed Rate Field,Regular Season
+491973,2017-08-22,2017-08-23T00:10:00Z,2017,R,Final,Chicago White Sox,Minnesota Twins,1.0,4.0,Guaranteed Rate Field,Regular Season
+491988,2017-08-23,2017-08-24T00:10:00Z,2017,R,Final,Chicago White Sox,Minnesota Twins,4.0,3.0,Guaranteed Rate Field,Regular Season
+492002,2017-08-24,2017-08-25T00:10:00Z,2017,R,Final,Chicago White Sox,Minnesota Twins,5.0,1.0,Guaranteed Rate Field,Regular Season
+492011,2017-08-25,2017-08-26T00:10:00Z,2017,R,Final,Chicago White Sox,Detroit Tigers,3.0,2.0,Guaranteed Rate Field,Regular Season
+492026,2017-08-26,2017-08-26T23:10:00Z,2017,R,Final,Chicago White Sox,Detroit Tigers,3.0,6.0,Guaranteed Rate Field,Regular Season
+492041,2017-08-27,2017-08-27T18:10:00Z,2017,R,Final,Chicago White Sox,Detroit Tigers,7.0,1.0,Guaranteed Rate Field,Regular Season
+492115,2017-09-01,2017-09-02T00:10:00Z,2017,R,Final,Chicago White Sox,Tampa Bay Rays,1.0,3.0,Guaranteed Rate Field,Regular Season
+492130,2017-09-02,2017-09-02T23:10:00Z,2017,R,Final,Chicago White Sox,Tampa Bay Rays,5.0,4.0,Guaranteed Rate Field,Regular Season
+492145,2017-09-03,2017-09-03T18:10:00Z,2017,R,Final,Chicago White Sox,Tampa Bay Rays,6.0,2.0,Guaranteed Rate Field,Regular Season
+492150,2017-09-04,2017-09-04T18:10:00Z,2017,R,Final,Chicago White Sox,Cleveland Indians,3.0,5.0,Guaranteed Rate Field,Regular Season
+492165,2017-09-05,2017-09-06T00:10:00Z,2017,R,Final,Chicago White Sox,Cleveland Indians,4.0,9.0,Guaranteed Rate Field,Regular Season
+492180,2017-09-06,2017-09-07T00:10:00Z,2017,R,Final,Chicago White Sox,Cleveland Indians,1.0,5.0,Guaranteed Rate Field,Regular Season
+492195,2017-09-07,2017-09-08T00:10:00Z,2017,R,Final,Chicago White Sox,Cleveland Indians,2.0,11.0,Guaranteed Rate Field,Regular Season
+492214,2017-09-08,2017-09-09T00:10:00Z,2017,R,Final,Chicago White Sox,San Francisco Giants,2.0,9.0,Guaranteed Rate Field,Regular Season
+492229,2017-09-09,2017-09-09T23:10:00Z,2017,R,Final,Chicago White Sox,San Francisco Giants,13.0,1.0,Guaranteed Rate Field,Regular Season
+492244,2017-09-10,2017-09-10T18:10:00Z,2017,R,Final,Chicago White Sox,San Francisco Giants,8.0,1.0,Guaranteed Rate Field,Regular Season
+492393,2017-09-22,2017-09-23T00:10:00Z,2017,R,Final,Chicago White Sox,Kansas City Royals,7.0,6.0,Guaranteed Rate Field,Regular Season
+492408,2017-09-23,2017-09-23T23:10:00Z,2017,R,Final,Chicago White Sox,Kansas City Royals,2.0,8.0,Guaranteed Rate Field,Regular Season
+492423,2017-09-24,2017-09-24T18:10:00Z,2017,R,Final,Chicago White Sox,Kansas City Royals,8.0,1.0,Guaranteed Rate Field,Regular Season
+492437,2017-09-25,2017-09-26T00:10:00Z,2017,R,Final,Chicago White Sox,Los Angeles Angels,4.0,2.0,Guaranteed Rate Field,Regular Season
+492450,2017-09-26,2017-09-27T00:10:00Z,2017,R,Final,Chicago White Sox,Los Angeles Angels,3.0,9.0,Guaranteed Rate Field,Regular Season
+492465,2017-09-27,2017-09-28T00:10:00Z,2017,R,Final,Chicago White Sox,Los Angeles Angels,6.0,4.0,Guaranteed Rate Field,Regular Season
+492479,2017-09-28,2017-09-29T00:10:00Z,2017,R,Final,Chicago White Sox,Los Angeles Angels,5.0,4.0,Guaranteed Rate Field,Regular Season
+529502,2018-04-05,2018-04-05T20:10:00Z,2018,R,Final,Chicago White Sox,Detroit Tigers,7.0,9.0,Guaranteed Rate Field,Regular Season
+529522,2018-04-07,2018-04-07T18:10:00Z,2018,R,Final,Chicago White Sox,Detroit Tigers,1.0,6.0,Guaranteed Rate Field,Regular Season
+529537,2018-04-08,2018-04-08T18:10:00Z,2018,R,Final,Chicago White Sox,Detroit Tigers,0.0,1.0,Guaranteed Rate Field,Regular Season
+529558,2018-04-09,2018-04-09T18:10:00Z,2018,R,Final,Chicago White Sox,Tampa Bay Rays,4.0,5.0,Guaranteed Rate Field,Regular Season
+529572,2018-04-10,2018-04-10T18:10:00Z,2018,R,Final,Chicago White Sox,Tampa Bay Rays,5.0,6.0,Guaranteed Rate Field,Regular Season
+529587,2018-04-11,2018-04-11T18:10:00Z,2018,R,Final,Chicago White Sox,Tampa Bay Rays,2.0,1.0,Guaranteed Rate Field,Regular Season
+529695,2018-04-20,2018-04-21T00:10:00Z,2018,R,Final,Chicago White Sox,Houston Astros,0.0,10.0,Guaranteed Rate Field,Regular Season
+529710,2018-04-21,2018-04-21T23:10:00Z,2018,R,Final,Chicago White Sox,Houston Astros,1.0,10.0,Guaranteed Rate Field,Regular Season
+529725,2018-04-22,2018-04-22T18:10:00Z,2018,R,Final,Chicago White Sox,Houston Astros,1.0,7.0,Guaranteed Rate Field,Regular Season
+529743,2018-04-23,2018-04-24T00:10:00Z,2018,R,Final,Chicago White Sox,Seattle Mariners,10.0,4.0,Guaranteed Rate Field,Regular Season
+529757,2018-04-24,2018-04-24T21:10:00Z,2018,R,Final,Chicago White Sox,Seattle Mariners,0.0,1.0,Guaranteed Rate Field,Regular Season
+529772,2018-04-25,2018-04-25T18:10:00Z,2018,R,Final,Chicago White Sox,Seattle Mariners,3.0,4.0,Guaranteed Rate Field,Regular Season
+529876,2018-05-03,2018-05-04T00:10:00Z,2018,R,Final,Chicago White Sox,Minnesota Twins,6.0,5.0,Guaranteed Rate Field,Regular Season
+529890,2018-05-04,2018-05-05T00:10:00Z,2018,R,Final,Chicago White Sox,Minnesota Twins,4.0,6.0,Guaranteed Rate Field,Regular Season
+529905,2018-05-05,2018-05-05T23:10:00Z,2018,R,Final,Chicago White Sox,Minnesota Twins,4.0,8.0,Guaranteed Rate Field,Regular Season
+529921,2018-05-06,2018-05-06T18:10:00Z,2018,R,Final,Chicago White Sox,Minnesota Twins,3.0,5.0,Guaranteed Rate Field,Regular Season
+529944,2018-05-08,2018-05-09T00:10:00Z,2018,R,Final,Chicago White Sox,Pittsburgh Pirates,6.0,10.0,Guaranteed Rate Field,Regular Season
+529958,2018-05-09,2018-05-09T18:10:00Z,2018,R,Final,Chicago White Sox,Pittsburgh Pirates,5.0,6.0,Guaranteed Rate Field,Regular Season
+530061,2018-05-17,2018-05-18T00:10:00Z,2018,R,Final,Chicago White Sox,Texas Rangers,4.0,2.0,Guaranteed Rate Field,Regular Season
+530076,2018-05-18,2018-05-19T00:10:00Z,2018,R,Final,Chicago White Sox,Texas Rangers,5.0,12.0,Guaranteed Rate Field,Regular Season
+530091,2018-05-19,2018-05-19T23:10:00Z,2018,R,Final,Chicago White Sox,Texas Rangers,5.0,3.0,Guaranteed Rate Field,Regular Season
+530106,2018-05-20,2018-05-20T18:10:00Z,2018,R,Final,Chicago White Sox,Texas Rangers,3.0,0.0,Guaranteed Rate Field,Regular Season
+530109,2018-05-21,2018-05-22T00:10:00Z,2018,R,Final,Chicago White Sox,Baltimore Orioles,2.0,3.0,Guaranteed Rate Field,Regular Season
+530118,2018-05-22,2018-05-23T00:10:00Z,2018,R,Final,Chicago White Sox,Baltimore Orioles,3.0,2.0,Guaranteed Rate Field,Regular Season
+530133,2018-05-23,2018-05-24T00:10:00Z,2018,R,Final,Chicago White Sox,Baltimore Orioles,11.0,1.0,Guaranteed Rate Field,Regular Season
+530146,2018-05-24,2018-05-24T18:10:00Z,2018,R,Final,Chicago White Sox,Baltimore Orioles,3.0,9.0,Guaranteed Rate Field,Regular Season
+530261,2018-06-01,2018-06-02T00:10:00Z,2018,R,Final,Chicago White Sox,Milwaukee Brewers,8.0,3.0,Guaranteed Rate Field,Regular Season
+530276,2018-06-02,2018-06-02T18:10:00Z,2018,R,Final,Chicago White Sox,Milwaukee Brewers,0.0,5.0,Guaranteed Rate Field,Regular Season
+530291,2018-06-03,2018-06-03T18:10:00Z,2018,R,Final,Chicago White Sox,Milwaukee Brewers,6.0,1.0,Guaranteed Rate Field,Regular Season
+530390,2018-06-11,2018-06-12T00:10:00Z,2018,R,Final,Chicago White Sox,Cleveland Indians,0.0,4.0,Guaranteed Rate Field,Regular Season
+530399,2018-06-12,2018-06-13T00:10:00Z,2018,R,Final,Chicago White Sox,Cleveland Indians,5.0,1.0,Guaranteed Rate Field,Regular Season
+530414,2018-06-13,2018-06-14T00:10:00Z,2018,R,Final,Chicago White Sox,Cleveland Indians,3.0,2.0,Guaranteed Rate Field,Regular Season
+530427,2018-06-14,2018-06-14T18:10:00Z,2018,R,Final,Chicago White Sox,Cleveland Indians,2.0,5.0,Guaranteed Rate Field,Regular Season
+530439,2018-06-15,2018-06-16T00:10:00Z,2018,R,Final,Chicago White Sox,Detroit Tigers,3.0,4.0,Guaranteed Rate Field,Regular Season
+530454,2018-06-16,2018-06-16T18:10:00Z,2018,R,Final,Chicago White Sox,Detroit Tigers,5.0,7.0,Guaranteed Rate Field,Regular Season
+530469,2018-06-17,2018-06-17T18:10:00Z,2018,R,Final,Chicago White Sox,Detroit Tigers,1.0,3.0,Guaranteed Rate Field,Regular Season
+530523,2018-06-21,2018-06-22T00:10:00Z,2018,R,Postponed,Chicago White Sox,Oakland Athletics,,,Guaranteed Rate Field,Regular Season
+530536,2018-06-22,2018-06-22T20:10:00Z,2018,R,Final,Chicago White Sox,Oakland Athletics,2.0,11.0,Guaranteed Rate Field,Regular Season
+530523,2018-06-22,2018-06-22T20:15:00Z,2018,R,Final,Chicago White Sox,Oakland Athletics,6.0,4.0,Guaranteed Rate Field,Regular Season
+530551,2018-06-23,2018-06-23T18:10:00Z,2018,R,Final,Chicago White Sox,Oakland Athletics,6.0,7.0,Guaranteed Rate Field,Regular Season
+530566,2018-06-24,2018-06-24T18:10:00Z,2018,R,Final,Chicago White Sox,Oakland Athletics,10.0,3.0,Guaranteed Rate Field,Regular Season
+530591,2018-06-26,2018-06-27T00:10:00Z,2018,R,Final,Chicago White Sox,Minnesota Twins,8.0,4.0,Guaranteed Rate Field,Regular Season
+530606,2018-06-27,2018-06-28T00:10:00Z,2018,R,Final,Chicago White Sox,Minnesota Twins,6.0,1.0,Guaranteed Rate Field,Regular Season
+530619,2018-06-28,2018-06-28T18:10:00Z,2018,R,Final,Chicago White Sox,Minnesota Twins,1.0,2.0,Guaranteed Rate Field,Regular Season
+530783,2018-07-10,2018-07-11T00:10:00Z,2018,R,Final,Chicago White Sox,St. Louis Cardinals,2.0,14.0,Guaranteed Rate Field,Regular Season
+530798,2018-07-11,2018-07-12T00:10:00Z,2018,R,Final,Chicago White Sox,St. Louis Cardinals,4.0,0.0,Guaranteed Rate Field,Regular Season
+530815,2018-07-13,2018-07-14T00:10:00Z,2018,R,Final,Chicago White Sox,Kansas City Royals,9.0,6.0,Guaranteed Rate Field,Regular Season
+530830,2018-07-14,2018-07-14T18:10:00Z,2018,R,Final,Chicago White Sox,Kansas City Royals,0.0,5.0,Guaranteed Rate Field,Regular Season
+530845,2018-07-15,2018-07-15T18:10:00Z,2018,R,Final,Chicago White Sox,Kansas City Royals,10.0,1.0,Guaranteed Rate Field,Regular Season
+530969,2018-07-27,2018-07-28T00:10:00Z,2018,R,Final,Chicago White Sox,Toronto Blue Jays,5.0,10.0,Guaranteed Rate Field,Regular Season
+530984,2018-07-28,2018-07-28T23:10:00Z,2018,R,Final,Chicago White Sox,Toronto Blue Jays,9.0,5.0,Guaranteed Rate Field,Regular Season
+530999,2018-07-29,2018-07-29T18:10:00Z,2018,R,Final,Chicago White Sox,Toronto Blue Jays,4.0,7.0,Guaranteed Rate Field,Regular Season
+531016,2018-07-31,2018-08-01T00:10:00Z,2018,R,Final,Chicago White Sox,Kansas City Royals,2.0,4.0,Guaranteed Rate Field,Regular Season
+531031,2018-08-01,2018-08-02T00:10:00Z,2018,R,Final,Chicago White Sox,Kansas City Royals,5.0,10.0,Guaranteed Rate Field,Regular Season
+531041,2018-08-02,2018-08-02T18:10:00Z,2018,R,Final,Chicago White Sox,Kansas City Royals,6.0,4.0,Guaranteed Rate Field,Regular Season
+531099,2018-08-06,2018-08-07T00:10:00Z,2018,R,Final,Chicago White Sox,New York Yankees,0.0,7.0,Guaranteed Rate Field,Regular Season
+531113,2018-08-07,2018-08-08T00:10:00Z,2018,R,Final,Chicago White Sox,New York Yankees,3.0,4.0,Guaranteed Rate Field,Regular Season
+531127,2018-08-08,2018-08-09T00:10:00Z,2018,R,Final,Chicago White Sox,New York Yankees,3.0,7.0,Guaranteed Rate Field,Regular Season
+531144,2018-08-10,2018-08-11T00:10:00Z,2018,R,Final,Chicago White Sox,Cleveland Indians,1.0,0.0,Guaranteed Rate Field,Regular Season
+531159,2018-08-11,2018-08-11T23:10:00Z,2018,R,Final,Chicago White Sox,Cleveland Indians,1.0,3.0,Guaranteed Rate Field,Regular Season
+531174,2018-08-12,2018-08-12T18:10:00Z,2018,R,Final,Chicago White Sox,Cleveland Indians,7.0,9.0,Guaranteed Rate Field,Regular Season
+531240,2018-08-17,2018-08-18T00:10:00Z,2018,R,Final,Chicago White Sox,Kansas City Royals,9.0,3.0,Guaranteed Rate Field,Regular Season
+531255,2018-08-18,2018-08-18T23:10:00Z,2018,R,Final,Chicago White Sox,Kansas City Royals,1.0,3.0,Guaranteed Rate Field,Regular Season
+531270,2018-08-19,2018-08-19T18:10:00Z,2018,R,Final,Chicago White Sox,Kansas City Royals,7.0,6.0,Guaranteed Rate Field,Regular Season
+531296,2018-08-21,2018-08-22T00:10:00Z,2018,R,Final,Chicago White Sox,Minnesota Twins,2.0,5.0,Guaranteed Rate Field,Regular Season
+531311,2018-08-22,2018-08-22T18:10:00Z,2018,R,Final,Chicago White Sox,Minnesota Twins,7.0,3.0,Guaranteed Rate Field,Regular Season
+531409,2018-08-30,2018-08-31T00:10:00Z,2018,R,Final,Chicago White Sox,Boston Red Sox,4.0,9.0,Guaranteed Rate Field,Regular Season
+531419,2018-08-31,2018-09-01T00:10:00Z,2018,R,Final,Chicago White Sox,Boston Red Sox,6.0,1.0,Guaranteed Rate Field,Regular Season
+531434,2018-09-01,2018-09-01T23:10:00Z,2018,R,Final,Chicago White Sox,Boston Red Sox,1.0,6.0,Guaranteed Rate Field,Regular Season
+531449,2018-09-02,2018-09-02T18:10:00Z,2018,R,Final,Chicago White Sox,Boston Red Sox,8.0,0.0,Guaranteed Rate Field,Regular Season
+531466,2018-09-03,2018-09-03T18:10:00Z,2018,R,Final,Chicago White Sox,Detroit Tigers,4.0,2.0,Guaranteed Rate Field,Regular Season
+531481,2018-09-04,2018-09-05T00:10:00Z,2018,R,Final,Chicago White Sox,Detroit Tigers,3.0,8.0,Guaranteed Rate Field,Regular Season
+531496,2018-09-05,2018-09-06T00:10:00Z,2018,R,Final,Chicago White Sox,Detroit Tigers,2.0,10.0,Guaranteed Rate Field,Regular Season
+531516,2018-09-07,2018-09-08T00:10:00Z,2018,R,Final,Chicago White Sox,Los Angeles Angels,2.0,5.0,Guaranteed Rate Field,Regular Season
+531531,2018-09-08,2018-09-08T23:10:00Z,2018,R,Final,Chicago White Sox,Los Angeles Angels,3.0,12.0,Guaranteed Rate Field,Regular Season
+531546,2018-09-09,2018-09-09T18:10:00Z,2018,R,Final,Chicago White Sox,Los Angeles Angels,0.0,1.0,Guaranteed Rate Field,Regular Season
+531700,2018-09-21,2018-09-21T20:10:00Z,2018,R,Final,Chicago White Sox,Chicago Cubs,10.0,4.0,Guaranteed Rate Field,Regular Season
+531715,2018-09-22,2018-09-22T23:10:00Z,2018,R,Final,Chicago White Sox,Chicago Cubs,3.0,8.0,Guaranteed Rate Field,Regular Season
+531730,2018-09-23,2018-09-23T18:10:00Z,2018,R,Final,Chicago White Sox,Chicago Cubs,1.0,6.0,Guaranteed Rate Field,Regular Season
+531744,2018-09-24,2018-09-25T00:10:00Z,2018,R,Final,Chicago White Sox,Cleveland Indians,0.0,4.0,Guaranteed Rate Field,Regular Season
+531757,2018-09-25,2018-09-26T00:10:00Z,2018,R,Final,Chicago White Sox,Cleveland Indians,5.0,4.0,Guaranteed Rate Field,Regular Season
+531772,2018-09-26,2018-09-27T00:10:00Z,2018,R,Final,Chicago White Sox,Cleveland Indians,2.0,10.0,Guaranteed Rate Field,Regular Season
+567263,2019-04-04,2019-04-04T18:10:00Z,2019,R,Postponed,Chicago White Sox,Seattle Mariners,,,Guaranteed Rate Field,Regular Season
+567263,2019-04-05,2019-04-05T18:10:00Z,2019,R,Final,Chicago White Sox,Seattle Mariners,10.0,8.0,Guaranteed Rate Field,Regular Season
+567264,2019-04-06,2019-04-06T18:10:00Z,2019,R,Final,Chicago White Sox,Seattle Mariners,2.0,9.0,Guaranteed Rate Field,Regular Season
+567265,2019-04-07,2019-04-07T18:10:00Z,2019,R,Final,Chicago White Sox,Seattle Mariners,5.0,12.0,Guaranteed Rate Field,Regular Season
+567266,2019-04-08,2019-04-08T18:10:00Z,2019,R,Final,Chicago White Sox,Tampa Bay Rays,1.0,5.0,Guaranteed Rate Field,Regular Season
+567267,2019-04-09,2019-04-09T18:10:00Z,2019,R,Final,Chicago White Sox,Tampa Bay Rays,5.0,10.0,Guaranteed Rate Field,Regular Season
+567268,2019-04-10,2019-04-10T18:10:00Z,2019,R,Final,Chicago White Sox,Tampa Bay Rays,1.0,9.0,Guaranteed Rate Field,Regular Season
+567269,2019-04-15,2019-04-16T00:10:00Z,2019,R,Final,Chicago White Sox,Kansas City Royals,5.0,4.0,Guaranteed Rate Field,Regular Season
+567270,2019-04-16,2019-04-17T00:10:00Z,2019,R,Final,Chicago White Sox,Kansas City Royals,5.0,1.0,Guaranteed Rate Field,Regular Season
+567271,2019-04-17,2019-04-17T18:10:00Z,2019,R,Final,Chicago White Sox,Kansas City Royals,3.0,4.0,Guaranteed Rate Field,Regular Season
+567272,2019-04-26,2019-04-27T00:10:00Z,2019,R,Final,Chicago White Sox,Detroit Tigers,12.0,11.0,Guaranteed Rate Field,Regular Season
+567273,2019-04-27,2019-04-27T23:10:00Z,2019,R,Postponed,Chicago White Sox,Detroit Tigers,,,Guaranteed Rate Field,Regular Season
+567274,2019-04-28,2019-04-28T18:10:00Z,2019,R,Final,Chicago White Sox,Detroit Tigers,4.0,1.0,Guaranteed Rate Field,Regular Season
+567275,2019-04-29,2019-04-30T00:10:00Z,2019,R,Final,Chicago White Sox,Baltimore Orioles,5.0,3.0,Guaranteed Rate Field,Regular Season
+567276,2019-04-30,2019-05-01T00:10:00Z,2019,R,Postponed,Chicago White Sox,Baltimore Orioles,,,Guaranteed Rate Field,Regular Season
+567276,2019-05-01,2019-05-01T20:15:00Z,2019,R,Final,Chicago White Sox,Baltimore Orioles,7.0,6.0,Guaranteed Rate Field,Regular Season
+567277,2019-05-01,2019-05-01T20:10:00Z,2019,R,Final,Chicago White Sox,Baltimore Orioles,4.0,5.0,Guaranteed Rate Field,Regular Season
+567278,2019-05-02,2019-05-03T00:10:00Z,2019,R,Final,Chicago White Sox,Boston Red Sox,6.0,4.0,Guaranteed Rate Field,Regular Season
+567279,2019-05-03,2019-05-04T00:10:00Z,2019,R,Final,Chicago White Sox,Boston Red Sox,1.0,6.0,Guaranteed Rate Field,Regular Season
+567280,2019-05-04,2019-05-04T23:10:00Z,2019,R,Final,Chicago White Sox,Boston Red Sox,2.0,15.0,Guaranteed Rate Field,Regular Season
+567281,2019-05-05,2019-05-05T18:10:00Z,2019,R,Final,Chicago White Sox,Boston Red Sox,2.0,9.0,Guaranteed Rate Field,Regular Season
+567282,2019-05-13,2019-05-14T00:10:00Z,2019,R,Final,Chicago White Sox,Cleveland Indians,5.0,2.0,Guaranteed Rate Field,Regular Season
+567283,2019-05-14,2019-05-14T18:10:00Z,2019,R,Final,Chicago White Sox,Cleveland Indians,0.0,9.0,Guaranteed Rate Field,Regular Season
+567284,2019-05-16,2019-05-17T00:10:00Z,2019,R,Final,Chicago White Sox,Toronto Blue Jays,4.0,2.0,Guaranteed Rate Field,Regular Season
+567285,2019-05-17,2019-05-18T00:10:00Z,2019,R,Final,Chicago White Sox,Toronto Blue Jays,2.0,10.0,Guaranteed Rate Field,Regular Season
+567286,2019-05-18,2019-05-18T18:10:00Z,2019,R,Completed Early,Chicago White Sox,Toronto Blue Jays,4.0,1.0,Guaranteed Rate Field,Regular Season
+567287,2019-05-19,2019-05-19T18:10:00Z,2019,R,Final,Chicago White Sox,Toronto Blue Jays,2.0,5.0,Guaranteed Rate Field,Regular Season
+567288,2019-05-27,2019-05-27T18:10:00Z,2019,R,Final,Chicago White Sox,Kansas City Royals,2.0,1.0,Guaranteed Rate Field,Regular Season
+567288,2019-05-28,2019-05-28T21:40:00Z,2019,R,Final,Chicago White Sox,Kansas City Royals,2.0,1.0,Guaranteed Rate Field,Regular Season
+567289,2019-05-28,2019-05-29T00:10:00Z,2019,R,Final,Chicago White Sox,Kansas City Royals,4.0,3.0,Guaranteed Rate Field,Regular Season
+567290,2019-05-29,2019-05-30T00:10:00Z,2019,R,Final,Chicago White Sox,Kansas City Royals,8.0,7.0,Guaranteed Rate Field,Regular Season
+567291,2019-05-30,2019-05-31T00:10:00Z,2019,R,Final,Chicago White Sox,Cleveland Indians,10.0,4.0,Guaranteed Rate Field,Regular Season
+567292,2019-05-31,2019-06-01T00:10:00Z,2019,R,Final,Chicago White Sox,Cleveland Indians,6.0,1.0,Guaranteed Rate Field,Regular Season
+567293,2019-06-01,2019-06-01T18:10:00Z,2019,R,Final,Chicago White Sox,Cleveland Indians,2.0,5.0,Guaranteed Rate Field,Regular Season
+567294,2019-06-02,2019-06-02T18:10:00Z,2019,R,Final,Chicago White Sox,Cleveland Indians,2.0,0.0,Guaranteed Rate Field,Regular Season
+567295,2019-06-10,2019-06-11T00:10:00Z,2019,R,Final,Chicago White Sox,Washington Nationals,1.0,12.0,Guaranteed Rate Field,Regular Season
+567296,2019-06-11,2019-06-12T00:10:00Z,2019,R,Final,Chicago White Sox,Washington Nationals,7.0,5.0,Guaranteed Rate Field,Regular Season
+567297,2019-06-13,2019-06-14T00:10:00Z,2019,R,Final,Chicago White Sox,New York Yankees,5.0,4.0,Guaranteed Rate Field,Regular Season
+567298,2019-06-14,2019-06-15T00:10:00Z,2019,R,Final,Chicago White Sox,New York Yankees,10.0,2.0,Guaranteed Rate Field,Regular Season
+567299,2019-06-15,2019-06-15T23:10:00Z,2019,R,Final,Chicago White Sox,New York Yankees,4.0,8.0,Guaranteed Rate Field,Regular Season
+567300,2019-06-16,2019-06-16T18:10:00Z,2019,R,Final,Chicago White Sox,New York Yankees,3.0,10.0,Guaranteed Rate Field,Regular Season
+567301,2019-06-28,2019-06-29T00:10:00Z,2019,R,Final,Chicago White Sox,Minnesota Twins,6.0,4.0,Guaranteed Rate Field,Regular Season
+567302,2019-06-29,2019-06-29T20:12:00Z,2019,R,Final,Chicago White Sox,Minnesota Twins,3.0,10.0,Guaranteed Rate Field,Regular Season
+567303,2019-06-30,2019-06-30T18:10:00Z,2019,R,Final,Chicago White Sox,Minnesota Twins,4.0,3.0,Guaranteed Rate Field,Regular Season
+567304,2019-07-02,2019-07-03T00:10:00Z,2019,R,Postponed,Chicago White Sox,Detroit Tigers,,,Guaranteed Rate Field,Regular Season
+567273,2019-07-03,2019-07-03T18:10:00Z,2019,R,Final,Chicago White Sox,Detroit Tigers,7.0,5.0,Guaranteed Rate Field,Regular Season
+567305,2019-07-03,2019-07-04T00:10:00Z,2019,R,Final,Chicago White Sox,Detroit Tigers,9.0,6.0,Guaranteed Rate Field,Regular Season
+567306,2019-07-04,2019-07-04T18:10:00Z,2019,R,Final,Chicago White Sox,Detroit Tigers,5.0,11.0,Guaranteed Rate Field,Regular Season
+567307,2019-07-06,2019-07-06T23:15:00Z,2019,R,Final,Chicago White Sox,Chicago Cubs,3.0,6.0,Guaranteed Rate Field,Regular Season
+567308,2019-07-07,2019-07-07T18:10:00Z,2019,R,Final,Chicago White Sox,Chicago Cubs,3.0,1.0,Guaranteed Rate Field,Regular Season
+567309,2019-07-22,2019-07-23T00:10:00Z,2019,R,Final,Chicago White Sox,Miami Marlins,9.0,1.0,Guaranteed Rate Field,Regular Season
+567310,2019-07-23,2019-07-24T00:10:00Z,2019,R,Final,Chicago White Sox,Miami Marlins,1.0,5.0,Guaranteed Rate Field,Regular Season
+567311,2019-07-24,2019-07-25T00:10:00Z,2019,R,Final,Chicago White Sox,Miami Marlins,0.0,2.0,Guaranteed Rate Field,Regular Season
+567312,2019-07-25,2019-07-26T00:10:00Z,2019,R,Final,Chicago White Sox,Minnesota Twins,3.0,10.0,Guaranteed Rate Field,Regular Season
+567313,2019-07-26,2019-07-27T00:10:00Z,2019,R,Final,Chicago White Sox,Minnesota Twins,2.0,6.0,Guaranteed Rate Field,Regular Season
+567314,2019-07-27,2019-07-27T23:10:00Z,2019,R,Final,Chicago White Sox,Minnesota Twins,5.0,1.0,Guaranteed Rate Field,Regular Season
+567315,2019-07-28,2019-07-28T18:10:00Z,2019,R,Final,Chicago White Sox,Minnesota Twins,1.0,11.0,Guaranteed Rate Field,Regular Season
+567316,2019-07-30,2019-07-31T00:10:00Z,2019,R,Final,Chicago White Sox,New York Mets,2.0,5.0,Guaranteed Rate Field,Regular Season
+567317,2019-07-31,2019-08-01T00:10:00Z,2019,R,Final,Chicago White Sox,New York Mets,2.0,4.0,Guaranteed Rate Field,Regular Season
+567318,2019-08-01,2019-08-01T18:10:00Z,2019,R,Final,Chicago White Sox,New York Mets,0.0,4.0,Guaranteed Rate Field,Regular Season
+567319,2019-08-09,2019-08-09T19:10:00Z,2019,R,Final,Chicago White Sox,Oakland Athletics,0.0,7.0,Guaranteed Rate Field,Regular Season
+567320,2019-08-10,2019-08-10T23:10:00Z,2019,R,Final,Chicago White Sox,Oakland Athletics,3.0,2.0,Guaranteed Rate Field,Regular Season
+567321,2019-08-11,2019-08-11T18:10:00Z,2019,R,Final,Chicago White Sox,Oakland Athletics,0.0,2.0,Guaranteed Rate Field,Regular Season
+567322,2019-08-12,2019-08-13T00:10:00Z,2019,R,Postponed,Chicago White Sox,Houston Astros,,,Guaranteed Rate Field,Regular Season
+567323,2019-08-13,2019-08-13T20:40:00Z,2019,R,Final,Chicago White Sox,Houston Astros,2.0,6.0,Guaranteed Rate Field,Regular Season
+567322,2019-08-13,2019-08-13T20:45:00Z,2019,R,Final,Chicago White Sox,Houston Astros,4.0,1.0,Guaranteed Rate Field,Regular Season
+567324,2019-08-14,2019-08-14T18:10:00Z,2019,R,Final,Chicago White Sox,Houston Astros,13.0,9.0,Guaranteed Rate Field,Regular Season
+567325,2019-08-22,2019-08-23T00:10:00Z,2019,R,Final,Chicago White Sox,Texas Rangers,6.0,1.0,Guaranteed Rate Field,Regular Season
+567326,2019-08-23,2019-08-24T00:10:00Z,2019,R,Final,Chicago White Sox,Texas Rangers,8.0,3.0,Guaranteed Rate Field,Regular Season
+567327,2019-08-24,2019-08-24T23:10:00Z,2019,R,Final,Chicago White Sox,Texas Rangers,0.0,4.0,Guaranteed Rate Field,Regular Season
+567328,2019-08-25,2019-08-25T18:10:00Z,2019,R,Final,Chicago White Sox,Texas Rangers,2.0,0.0,Guaranteed Rate Field,Regular Season
+567329,2019-08-27,2019-08-28T00:10:00Z,2019,R,Final,Chicago White Sox,Minnesota Twins,1.0,3.0,Guaranteed Rate Field,Regular Season
+567330,2019-08-28,2019-08-29T00:10:00Z,2019,R,Final,Chicago White Sox,Minnesota Twins,2.0,8.0,Guaranteed Rate Field,Regular Season
+567331,2019-08-29,2019-08-29T18:10:00Z,2019,R,Final,Chicago White Sox,Minnesota Twins,5.0,10.0,Guaranteed Rate Field,Regular Season
+567332,2019-09-06,2019-09-07T00:10:00Z,2019,R,Final,Chicago White Sox,Los Angeles Angels,4.0,5.0,Guaranteed Rate Field,Regular Season
+567333,2019-09-07,2019-09-07T23:10:00Z,2019,R,Final,Chicago White Sox,Los Angeles Angels,7.0,8.0,Guaranteed Rate Field,Regular Season
+567334,2019-09-08,2019-09-08T18:10:00Z,2019,R,Final,Chicago White Sox,Los Angeles Angels,5.0,1.0,Guaranteed Rate Field,Regular Season
+567335,2019-09-10,2019-09-11T00:10:00Z,2019,R,Final,Chicago White Sox,Kansas City Royals,7.0,3.0,Guaranteed Rate Field,Regular Season
+567336,2019-09-11,2019-09-12T00:10:00Z,2019,R,Final,Chicago White Sox,Kansas City Royals,6.0,8.0,Guaranteed Rate Field,Regular Season
+567337,2019-09-12,2019-09-12T18:10:00Z,2019,R,Final,Chicago White Sox,Kansas City Royals,3.0,6.0,Guaranteed Rate Field,Regular Season
+567338,2019-09-24,2019-09-25T00:10:00Z,2019,R,Final,Chicago White Sox,Cleveland Indians,0.0,11.0,Guaranteed Rate Field,Regular Season
+567339,2019-09-25,2019-09-26T00:10:00Z,2019,R,Final,Chicago White Sox,Cleveland Indians,8.0,3.0,Guaranteed Rate Field,Regular Season
+567340,2019-09-26,2019-09-27T00:10:00Z,2019,R,Final,Chicago White Sox,Cleveland Indians,8.0,0.0,Guaranteed Rate Field,Regular Season
+567341,2019-09-27,2019-09-27T20:10:00Z,2019,R,Postponed,Chicago White Sox,Detroit Tigers,,,Guaranteed Rate Field,Regular Season
+567304,2019-09-27,2019-09-27T08:33:00Z,2019,R,Cancelled,Chicago White Sox,Detroit Tigers,,,Guaranteed Rate Field,Regular Season
+567342,2019-09-28,2019-09-28T19:40:00Z,2019,R,Final,Chicago White Sox,Detroit Tigers,7.0,1.0,Guaranteed Rate Field,Regular Season
+567341,2019-09-28,2019-09-28T19:45:00Z,2019,R,Final,Chicago White Sox,Detroit Tigers,3.0,4.0,Guaranteed Rate Field,Regular Season
+567343,2019-09-29,2019-09-29T19:10:00Z,2019,R,Final,Chicago White Sox,Detroit Tigers,5.0,3.0,Guaranteed Rate Field,Regular Season
+632099,2020-07-20,2020-07-21T00:10:00Z,2020,S,Final,Chicago White Sox,Chicago Cubs,5.0,3.0,Guaranteed Rate Field,Spring Training
+632093,2020-07-22,2020-07-23T00:10:00Z,2020,S,Completed Early,Chicago White Sox,Milwaukee Brewers,3.0,5.0,Guaranteed Rate Field,Spring Training
+631514,2020-07-24,2020-07-25T00:10:00Z,2020,R,Final,Chicago White Sox,Minnesota Twins,5.0,10.0,Guaranteed Rate Field,Regular Season
+631515,2020-07-25,2020-07-25T18:10:00Z,2020,R,Final,Chicago White Sox,Minnesota Twins,10.0,3.0,Guaranteed Rate Field,Regular Season
+631517,2020-07-26,2020-07-26T18:10:00Z,2020,R,Final,Chicago White Sox,Minnesota Twins,2.0,14.0,Guaranteed Rate Field,Regular Season
+631518,2020-08-05,2020-08-06T00:10:00Z,2020,R,Final,Chicago White Sox,Milwaukee Brewers,0.0,1.0,Guaranteed Rate Field,Regular Season
+631513,2020-08-06,2020-08-07T00:10:00Z,2020,R,Final,Chicago White Sox,Milwaukee Brewers,3.0,8.0,Guaranteed Rate Field,Regular Season
+631504,2020-08-07,2020-08-08T00:10:00Z,2020,R,Final,Chicago White Sox,Cleveland Indians,2.0,0.0,Guaranteed Rate Field,Regular Season
+631503,2020-08-08,2020-08-08T18:10:00Z,2020,R,Final,Chicago White Sox,Cleveland Indians,1.0,7.0,Guaranteed Rate Field,Regular Season
+631506,2020-08-09,2020-08-09T23:08:00Z,2020,R,Final,Chicago White Sox,Cleveland Indians,4.0,5.0,Guaranteed Rate Field,Regular Season
+631507,2020-08-14,2020-08-15T00:10:00Z,2020,R,Postponed,Chicago White Sox,St. Louis Cardinals,,,Guaranteed Rate Field,Regular Season
+631508,2020-08-15,2020-08-15T17:10:00Z,2020,R,Final,Chicago White Sox,St. Louis Cardinals,1.0,5.0,Guaranteed Rate Field,Regular Season
+631507,2020-08-15,2020-08-15T17:15:00Z,2020,R,Final,Chicago White Sox,St. Louis Cardinals,3.0,6.0,Guaranteed Rate Field,Regular Season
+631491,2020-08-16,2020-08-16T18:10:00Z,2020,R,Final,Chicago White Sox,St. Louis Cardinals,7.0,2.0,Guaranteed Rate Field,Regular Season
+631493,2020-08-17,2020-08-18T00:10:00Z,2020,R,Final,Chicago White Sox,Detroit Tigers,7.0,2.0,Guaranteed Rate Field,Regular Season
+631496,2020-08-18,2020-08-19T00:10:00Z,2020,R,Final,Chicago White Sox,Detroit Tigers,10.0,4.0,Guaranteed Rate Field,Regular Season
+631497,2020-08-19,2020-08-20T00:10:00Z,2020,R,Final,Chicago White Sox,Detroit Tigers,5.0,3.0,Guaranteed Rate Field,Regular Season
+631498,2020-08-20,2020-08-20T18:10:00Z,2020,R,Final,Chicago White Sox,Detroit Tigers,9.0,0.0,Guaranteed Rate Field,Regular Season
+631499,2020-08-25,2020-08-26T00:10:00Z,2020,R,Final,Chicago White Sox,Pittsburgh Pirates,4.0,0.0,Guaranteed Rate Field,Regular Season
+631500,2020-08-26,2020-08-26T18:10:00Z,2020,R,Final,Chicago White Sox,Pittsburgh Pirates,10.0,3.0,Guaranteed Rate Field,Regular Season
+631501,2020-08-28,2020-08-28T23:10:00Z,2020,R,Final,Chicago White Sox,Kansas City Royals,6.0,5.0,Guaranteed Rate Field,Regular Season
+631502,2020-08-29,2020-08-29T18:10:00Z,2020,R,Final,Chicago White Sox,Kansas City Royals,6.0,9.0,Guaranteed Rate Field,Regular Season
+631505,2020-08-30,2020-08-30T18:10:00Z,2020,R,Final,Chicago White Sox,Kansas City Royals,5.0,2.0,Guaranteed Rate Field,Regular Season
+631478,2020-09-11,2020-09-12T00:10:00Z,2020,R,Final,Chicago White Sox,Detroit Tigers,4.0,3.0,Guaranteed Rate Field,Regular Season
+631495,2020-09-12,2020-09-12T23:10:00Z,2020,R,Final,Chicago White Sox,Detroit Tigers,14.0,0.0,Guaranteed Rate Field,Regular Season
+631481,2020-09-13,2020-09-13T18:10:00Z,2020,R,Final,Chicago White Sox,Detroit Tigers,5.0,2.0,Guaranteed Rate Field,Regular Season
+631482,2020-09-14,2020-09-15T00:10:00Z,2020,R,Final,Chicago White Sox,Minnesota Twins,3.0,1.0,Guaranteed Rate Field,Regular Season
+631483,2020-09-15,2020-09-16T00:10:00Z,2020,R,Final,Chicago White Sox,Minnesota Twins,6.0,2.0,Guaranteed Rate Field,Regular Season
+631484,2020-09-16,2020-09-17T00:10:00Z,2020,R,Final,Chicago White Sox,Minnesota Twins,1.0,5.0,Guaranteed Rate Field,Regular Season
+631485,2020-09-17,2020-09-17T18:10:00Z,2020,R,Final,Chicago White Sox,Minnesota Twins,4.0,3.0,Guaranteed Rate Field,Regular Season
+631486,2020-09-25,2020-09-26T00:10:00Z,2020,R,Final,Chicago White Sox,Chicago Cubs,0.0,10.0,Guaranteed Rate Field,Regular Season
+631487,2020-09-26,2020-09-26T23:10:00Z,2020,R,Final,Chicago White Sox,Chicago Cubs,9.0,5.0,Guaranteed Rate Field,Regular Season
+631488,2020-09-27,2020-09-27T19:10:00Z,2020,R,Final,Chicago White Sox,Chicago Cubs,8.0,10.0,Guaranteed Rate Field,Regular Season
+634565,2021-04-08,2021-04-08T20:10:00Z,2021,R,Final,Chicago White Sox,Kansas City Royals,6.0,0.0,Guaranteed Rate Field,Regular Season
+634656,2021-04-10,2021-04-10T18:10:00Z,2021,R,Postponed,Chicago White Sox,Kansas City Royals,,,Guaranteed Rate Field,Regular Season
+632170,2021-04-11,2021-04-11T18:10:00Z,2021,R,Final,Chicago White Sox,Kansas City Royals,3.0,4.0,Guaranteed Rate Field,Regular Season
+632216,2021-04-12,2021-04-13T00:10:00Z,2021,R,Final,Chicago White Sox,Cleveland Indians,4.0,3.0,Guaranteed Rate Field,Regular Season
+632199,2021-04-13,2021-04-14T00:10:00Z,2021,R,Final,Chicago White Sox,Cleveland Indians,0.0,2.0,Guaranteed Rate Field,Regular Season
+634516,2021-04-14,2021-04-15T00:10:00Z,2021,R,Final,Chicago White Sox,Cleveland Indians,8.0,0.0,Guaranteed Rate Field,Regular Season
+634501,2021-04-15,2021-04-15T18:10:00Z,2021,R,Final,Chicago White Sox,Cleveland Indians,2.0,4.0,Guaranteed Rate Field,Regular Season
+634435,2021-04-23,2021-04-24T00:10:00Z,2021,R,Final,Chicago White Sox,Texas Rangers,9.0,7.0,Guaranteed Rate Field,Regular Season
+634384,2021-04-24,2021-04-24T23:10:00Z,2021,R,Final,Chicago White Sox,Texas Rangers,2.0,1.0,Guaranteed Rate Field,Regular Season
+634393,2021-04-25,2021-04-25T18:10:00Z,2021,R,Final,Chicago White Sox,Texas Rangers,8.0,4.0,Guaranteed Rate Field,Regular Season
+634332,2021-04-27,2021-04-28T00:10:00Z,2021,R,Final,Chicago White Sox,Detroit Tigers,2.0,5.0,Guaranteed Rate Field,Regular Season
+634357,2021-04-28,2021-04-29T00:10:00Z,2021,R,Postponed,Chicago White Sox,Detroit Tigers,,,Guaranteed Rate Field,Regular Season
+634357,2021-04-29,2021-04-29T21:15:00Z,2021,R,Final,Chicago White Sox,Detroit Tigers,11.0,0.0,Guaranteed Rate Field,Regular Season
+634330,2021-04-29,2021-04-29T21:10:00Z,2021,R,Final,Chicago White Sox,Detroit Tigers,3.0,1.0,Guaranteed Rate Field,Regular Season
+634288,2021-04-30,2021-05-01T00:10:00Z,2021,R,Final,Chicago White Sox,Cleveland Indians,3.0,5.0,Guaranteed Rate Field,Regular Season
+634326,2021-05-01,2021-05-01T20:05:00Z,2021,R,Final,Chicago White Sox,Cleveland Indians,7.0,3.0,Guaranteed Rate Field,Regular Season
+634302,2021-05-02,2021-05-02T18:10:00Z,2021,R,Final,Chicago White Sox,Cleveland Indians,0.0,5.0,Guaranteed Rate Field,Regular Season
+634147,2021-05-11,2021-05-12T00:10:00Z,2021,R,Final,Chicago White Sox,Minnesota Twins,9.0,3.0,Guaranteed Rate Field,Regular Season
+634160,2021-05-12,2021-05-13T00:10:00Z,2021,R,Final,Chicago White Sox,Minnesota Twins,13.0,8.0,Guaranteed Rate Field,Regular Season
+634125,2021-05-13,2021-05-13T18:10:00Z,2021,R,Final,Chicago White Sox,Minnesota Twins,4.0,2.0,Guaranteed Rate Field,Regular Season
+634656,2021-05-14,2021-05-14T19:10:00Z,2021,R,Final,Chicago White Sox,Kansas City Royals,2.0,6.0,Guaranteed Rate Field,Regular Season
+634166,2021-05-14,2021-05-15T00:10:00Z,2021,R,Final,Chicago White Sox,Kansas City Royals,3.0,1.0,Guaranteed Rate Field,Regular Season
+634127,2021-05-15,2021-05-15T23:10:00Z,2021,R,Final,Chicago White Sox,Kansas City Royals,1.0,5.0,Guaranteed Rate Field,Regular Season
+634124,2021-05-16,2021-05-16T18:10:00Z,2021,R,Final,Chicago White Sox,Kansas City Royals,4.0,3.0,Guaranteed Rate Field,Regular Season
+633994,2021-05-24,2021-05-25T00:10:00Z,2021,R,Final,Chicago White Sox,St. Louis Cardinals,5.0,1.0,Guaranteed Rate Field,Regular Season
+633951,2021-05-25,2021-05-26T00:10:00Z,2021,R,Final,Chicago White Sox,St. Louis Cardinals,8.0,3.0,Guaranteed Rate Field,Regular Season
+633971,2021-05-26,2021-05-26T18:10:00Z,2021,R,Final,Chicago White Sox,St. Louis Cardinals,0.0,4.0,Guaranteed Rate Field,Regular Season
+633924,2021-05-27,2021-05-28T00:10:00Z,2021,R,Final,Chicago White Sox,Baltimore Orioles,5.0,1.0,Guaranteed Rate Field,Regular Season
+633887,2021-05-28,2021-05-29T00:10:00Z,2021,R,Postponed,Chicago White Sox,Baltimore Orioles,,,Guaranteed Rate Field,Regular Season
+633960,2021-05-29,2021-05-29T18:10:00Z,2021,R,Final,Chicago White Sox,Baltimore Orioles,7.0,4.0,Guaranteed Rate Field,Regular Season
+633887,2021-05-29,2021-05-29T18:15:00Z,2021,R,Final,Chicago White Sox,Baltimore Orioles,3.0,1.0,Guaranteed Rate Field,Regular Season
+633872,2021-05-30,2021-05-30T18:10:00Z,2021,R,Final,Chicago White Sox,Baltimore Orioles,3.0,1.0,Guaranteed Rate Field,Regular Season
+633859,2021-06-03,2021-06-04T00:10:00Z,2021,R,Final,Chicago White Sox,Detroit Tigers,4.0,1.0,Guaranteed Rate Field,Regular Season
+633840,2021-06-04,2021-06-05T00:10:00Z,2021,R,Final,Chicago White Sox,Detroit Tigers,9.0,8.0,Guaranteed Rate Field,Regular Season
+633920,2021-06-05,2021-06-05T18:10:00Z,2021,R,Final,Chicago White Sox,Detroit Tigers,3.0,4.0,Guaranteed Rate Field,Regular Season
+633774,2021-06-06,2021-06-06T18:10:00Z,2021,R,Final,Chicago White Sox,Detroit Tigers,3.0,0.0,Guaranteed Rate Field,Regular Season
+633788,2021-06-08,2021-06-09T00:10:00Z,2021,R,Final,Chicago White Sox,Toronto Blue Jays,6.0,1.0,Guaranteed Rate Field,Regular Season
+633783,2021-06-09,2021-06-10T00:10:00Z,2021,R,Final,Chicago White Sox,Toronto Blue Jays,2.0,6.0,Guaranteed Rate Field,Regular Season
+633733,2021-06-10,2021-06-11T00:10:00Z,2021,R,Final,Chicago White Sox,Toronto Blue Jays,5.0,2.0,Guaranteed Rate Field,Regular Season
+633673,2021-06-14,2021-06-15T00:10:00Z,2021,R,Final,Chicago White Sox,Tampa Bay Rays,2.0,5.0,Guaranteed Rate Field,Regular Season
+633676,2021-06-15,2021-06-16T00:10:00Z,2021,R,Final,Chicago White Sox,Tampa Bay Rays,3.0,0.0,Guaranteed Rate Field,Regular Season
+633634,2021-06-16,2021-06-16T18:10:00Z,2021,R,Final,Chicago White Sox,Tampa Bay Rays,8.0,7.0,Guaranteed Rate Field,Regular Season
+633620,2021-06-25,2021-06-26T00:10:00Z,2021,R,Final,Chicago White Sox,Seattle Mariners,3.0,9.0,Guaranteed Rate Field,Regular Season
+633501,2021-06-26,2021-06-26T18:10:00Z,2021,R,Final,Chicago White Sox,Seattle Mariners,2.0,3.0,Guaranteed Rate Field,Regular Season
+633499,2021-06-27,2021-06-27T21:15:00Z,2021,R,Final,Chicago White Sox,Seattle Mariners,7.0,5.0,Guaranteed Rate Field,Regular Season
+633501,2021-06-27,2021-06-27T18:10:00Z,2021,R,Final,Chicago White Sox,Seattle Mariners,2.0,3.0,Guaranteed Rate Field,Regular Season
+633476,2021-06-28,2021-06-29T00:10:00Z,2021,R,Postponed,Chicago White Sox,Minnesota Twins,,,Guaranteed Rate Field,Regular Season
+633478,2021-06-29,2021-06-30T00:10:00Z,2021,R,Final,Chicago White Sox,Minnesota Twins,7.0,6.0,Guaranteed Rate Field,Regular Season
+633479,2021-06-30,2021-07-01T00:10:00Z,2021,R,Final,Chicago White Sox,Minnesota Twins,13.0,3.0,Guaranteed Rate Field,Regular Season
+633529,2021-07-01,2021-07-01T18:10:00Z,2021,R,Final,Chicago White Sox,Minnesota Twins,8.0,5.0,Guaranteed Rate Field,Regular Season
+633309,2021-07-16,2021-07-17T00:10:00Z,2021,R,Final,Chicago White Sox,Houston Astros,1.0,7.0,Guaranteed Rate Field,Regular Season
+633262,2021-07-17,2021-07-17T23:15:00Z,2021,R,Final,Chicago White Sox,Houston Astros,10.0,1.0,Guaranteed Rate Field,Regular Season
+633247,2021-07-18,2021-07-18T18:10:00Z,2021,R,Final,Chicago White Sox,Houston Astros,4.0,0.0,Guaranteed Rate Field,Regular Season
+633476,2021-07-19,2021-07-19T21:15:00Z,2021,R,Final,Chicago White Sox,Minnesota Twins,5.0,3.0,Guaranteed Rate Field,Regular Season
+633278,2021-07-19,2021-07-19T21:10:00Z,2021,R,Final,Chicago White Sox,Minnesota Twins,2.0,3.0,Guaranteed Rate Field,Regular Season
+633268,2021-07-20,2021-07-21T00:10:00Z,2021,R,Final,Chicago White Sox,Minnesota Twins,9.0,5.0,Guaranteed Rate Field,Regular Season
+633205,2021-07-21,2021-07-22T00:10:00Z,2021,R,Final,Chicago White Sox,Minnesota Twins,2.0,7.0,Guaranteed Rate Field,Regular Season
+633128,2021-07-30,2021-07-31T00:10:00Z,2021,R,Final,Chicago White Sox,Cleveland Indians,6.0,4.0,Guaranteed Rate Field,Regular Season
+633058,2021-07-31,2021-07-31T23:10:00Z,2021,R,Final,Chicago White Sox,Cleveland Indians,11.0,12.0,Guaranteed Rate Field,Regular Season
+633047,2021-08-01,2021-08-01T18:10:00Z,2021,R,Final,Chicago White Sox,Cleveland Indians,2.0,1.0,Guaranteed Rate Field,Regular Season
+633030,2021-08-03,2021-08-04T00:10:00Z,2021,R,Final,Chicago White Sox,Kansas City Royals,7.0,1.0,Guaranteed Rate Field,Regular Season
+633053,2021-08-04,2021-08-05T00:10:00Z,2021,R,Final,Chicago White Sox,Kansas City Royals,1.0,9.0,Guaranteed Rate Field,Regular Season
+633015,2021-08-05,2021-08-06T00:10:00Z,2021,R,Final,Chicago White Sox,Kansas City Royals,2.0,3.0,Guaranteed Rate Field,Regular Season
+632898,2021-08-14,2021-08-14T23:10:00Z,2021,R,Final,Chicago White Sox,New York Yankees,5.0,7.0,Guaranteed Rate Field,Regular Season
+632899,2021-08-15,2021-08-15T18:10:00Z,2021,R,Final,Chicago White Sox,New York Yankees,3.0,5.0,Guaranteed Rate Field,Regular Season
+632892,2021-08-16,2021-08-17T00:10:00Z,2021,R,Final,Chicago White Sox,Oakland Athletics,5.0,2.0,Guaranteed Rate Field,Regular Season
+632908,2021-08-17,2021-08-18T00:10:00Z,2021,R,Final,Chicago White Sox,Oakland Athletics,9.0,0.0,Guaranteed Rate Field,Regular Season
+632854,2021-08-18,2021-08-19T00:10:00Z,2021,R,Final,Chicago White Sox,Oakland Athletics,3.0,2.0,Guaranteed Rate Field,Regular Season
+632823,2021-08-19,2021-08-19T18:10:00Z,2021,R,Final,Chicago White Sox,Oakland Athletics,4.0,5.0,Guaranteed Rate Field,Regular Season
+632718,2021-08-27,2021-08-28T00:10:00Z,2021,R,Final,Chicago White Sox,Chicago Cubs,17.0,13.0,Guaranteed Rate Field,Regular Season
+632722,2021-08-28,2021-08-28T23:10:00Z,2021,R,Final,Chicago White Sox,Chicago Cubs,0.0,7.0,Guaranteed Rate Field,Regular Season
+632765,2021-08-29,2021-08-29T18:10:00Z,2021,R,Final,Chicago White Sox,Chicago Cubs,13.0,1.0,Guaranteed Rate Field,Regular Season
+632683,2021-08-31,2021-09-01T00:10:00Z,2021,R,Final,Chicago White Sox,Pittsburgh Pirates,4.0,2.0,Guaranteed Rate Field,Regular Season
+632671,2021-09-01,2021-09-02T00:10:00Z,2021,R,Final,Chicago White Sox,Pittsburgh Pirates,6.0,3.0,Guaranteed Rate Field,Regular Season
+632559,2021-09-10,2021-09-11T00:10:00Z,2021,R,Final,Chicago White Sox,Boston Red Sox,4.0,3.0,Guaranteed Rate Field,Regular Season
+632531,2021-09-11,2021-09-11T23:10:00Z,2021,R,Final,Chicago White Sox,Boston Red Sox,8.0,9.0,Guaranteed Rate Field,Regular Season
+632513,2021-09-12,2021-09-12T18:10:00Z,2021,R,Final,Chicago White Sox,Boston Red Sox,2.0,1.0,Guaranteed Rate Field,Regular Season
+632506,2021-09-14,2021-09-15T00:10:00Z,2021,R,Final,Chicago White Sox,Los Angeles Angels,9.0,3.0,Guaranteed Rate Field,Regular Season
+632490,2021-09-15,2021-09-16T00:10:00Z,2021,R,Final,Chicago White Sox,Los Angeles Angels,2.0,3.0,Guaranteed Rate Field,Regular Season
+632476,2021-09-16,2021-09-16T18:10:00Z,2021,R,Final,Chicago White Sox,Los Angeles Angels,3.0,9.0,Guaranteed Rate Field,Regular Season
+632321,2021-09-28,2021-09-29T00:10:00Z,2021,R,Final,Chicago White Sox,Cincinnati Reds,7.0,1.0,Guaranteed Rate Field,Regular Season
+632304,2021-09-29,2021-09-30T00:10:00Z,2021,R,Final,Chicago White Sox,Cincinnati Reds,6.0,1.0,Guaranteed Rate Field,Regular Season
+632274,2021-10-01,2021-10-02T00:10:00Z,2021,R,Final,Chicago White Sox,Detroit Tigers,8.0,1.0,Guaranteed Rate Field,Regular Season
+632265,2021-10-02,2021-10-02T23:10:00Z,2021,R,Final,Chicago White Sox,Detroit Tigers,5.0,4.0,Guaranteed Rate Field,Regular Season
+632252,2021-10-03,2021-10-03T19:10:00Z,2021,R,Final,Chicago White Sox,Detroit Tigers,2.0,5.0,Guaranteed Rate Field,Regular Season
+660931,2021-10-10,2021-10-11T00:07:00Z,2021,D,Final,Chicago White Sox,Houston Astros,12.0,6.0,Guaranteed Rate Field,AL Division Series
+660926,2021-10-11,2021-10-11T19:37:00Z,2021,D,Postponed,Chicago White Sox,Houston Astros,,,Guaranteed Rate Field,AL Division Series
+660926,2021-10-12,2021-10-12T18:07:00Z,2021,D,Final,Chicago White Sox,Houston Astros,1.0,10.0,Guaranteed Rate Field,AL Division Series
+661538,2022-04-12,2022-04-12T20:10:00Z,2022,R,Final,Chicago White Sox,Seattle Mariners,3.0,2.0,Guaranteed Rate Field,Regular Season
+661530,2022-04-13,2022-04-13T23:10:00Z,2022,R,Final,Chicago White Sox,Seattle Mariners,6.0,4.0,Guaranteed Rate Field,Regular Season
+661529,2022-04-14,2022-04-14T18:10:00Z,2022,R,Final,Chicago White Sox,Seattle Mariners,1.0,5.0,Guaranteed Rate Field,Regular Season
+661528,2022-04-15,2022-04-15T23:10:00Z,2022,R,Final,Chicago White Sox,Tampa Bay Rays,3.0,2.0,Guaranteed Rate Field,Regular Season
+661527,2022-04-16,2022-04-16T18:10:00Z,2022,R,Final,Chicago White Sox,Tampa Bay Rays,3.0,2.0,Guaranteed Rate Field,Regular Season
+661462,2022-04-17,2022-04-17T18:10:00Z,2022,R,Final,Chicago White Sox,Tampa Bay Rays,3.0,9.0,Guaranteed Rate Field,Regular Season
+661536,2022-04-26,2022-04-26T23:10:00Z,2022,R,Final,Chicago White Sox,Kansas City Royals,0.0,6.0,Guaranteed Rate Field,Regular Season
+661533,2022-04-27,2022-04-27T18:10:00Z,2022,R,Final,Chicago White Sox,Kansas City Royals,7.0,3.0,Guaranteed Rate Field,Regular Season
+661532,2022-04-28,2022-04-28T18:10:00Z,2022,R,Final,Chicago White Sox,Kansas City Royals,2.0,5.0,Guaranteed Rate Field,Regular Season
+661535,2022-04-29,2022-04-29T23:10:00Z,2022,R,Final,Chicago White Sox,Los Angeles Angels,1.0,5.0,Guaranteed Rate Field,Regular Season
+661534,2022-04-30,2022-04-30T20:05:00Z,2022,R,Final,Chicago White Sox,Los Angeles Angels,4.0,0.0,Guaranteed Rate Field,Regular Season
+661531,2022-05-01,2022-05-01T18:10:00Z,2022,R,Final,Chicago White Sox,Los Angeles Angels,5.0,6.0,Guaranteed Rate Field,Regular Season
+661526,2022-05-02,2022-05-02T18:10:00Z,2022,R,Final,Chicago White Sox,Los Angeles Angels,3.0,0.0,Guaranteed Rate Field,Regular Season
+661525,2022-05-09,2022-05-10T00:10:00Z,2022,R,Final,Chicago White Sox,Cleveland Guardians,9.0,12.0,Guaranteed Rate Field,Regular Season
+661524,2022-05-10,2022-05-11T00:10:00Z,2022,R,Final,Chicago White Sox,Cleveland Guardians,4.0,1.0,Guaranteed Rate Field,Regular Season
+661523,2022-05-11,2022-05-11T18:10:00Z,2022,R,Postponed,Chicago White Sox,Cleveland Guardians,,,Guaranteed Rate Field,Regular Season
+661519,2022-05-12,2022-05-13T00:10:00Z,2022,R,Final,Chicago White Sox,New York Yankees,7.0,15.0,Guaranteed Rate Field,Regular Season
+661491,2022-05-13,2022-05-14T00:10:00Z,2022,R,Final,Chicago White Sox,New York Yankees,4.0,10.0,Guaranteed Rate Field,Regular Season
+661490,2022-05-14,2022-05-14T23:10:00Z,2022,R,Final,Chicago White Sox,New York Yankees,3.0,2.0,Guaranteed Rate Field,Regular Season
+661489,2022-05-15,2022-05-15T18:10:00Z,2022,R,Final,Chicago White Sox,New York Yankees,1.0,5.0,Guaranteed Rate Field,Regular Season
+661488,2022-05-24,2022-05-25T00:10:00Z,2022,R,Final,Chicago White Sox,Boston Red Sox,3.0,16.0,Guaranteed Rate Field,Regular Season
+661487,2022-05-25,2022-05-26T00:10:00Z,2022,R,Final,Chicago White Sox,Boston Red Sox,3.0,1.0,Guaranteed Rate Field,Regular Season
+661486,2022-05-26,2022-05-27T00:10:00Z,2022,R,Final,Chicago White Sox,Boston Red Sox,7.0,16.0,Guaranteed Rate Field,Regular Season
+661518,2022-05-28,2022-05-28T23:15:00Z,2022,R,Final,Chicago White Sox,Chicago Cubs,1.0,5.0,Guaranteed Rate Field,Regular Season
+661461,2022-05-29,2022-05-29T18:10:00Z,2022,R,Final,Chicago White Sox,Chicago Cubs,5.0,4.0,Guaranteed Rate Field,Regular Season
+661460,2022-06-07,2022-06-08T00:10:00Z,2022,R,Final,Chicago White Sox,Los Angeles Dodgers,4.0,0.0,Guaranteed Rate Field,Regular Season
+661459,2022-06-08,2022-06-09T00:10:00Z,2022,R,Final,Chicago White Sox,Los Angeles Dodgers,1.0,4.0,Guaranteed Rate Field,Regular Season
+661458,2022-06-09,2022-06-09T18:10:00Z,2022,R,Final,Chicago White Sox,Los Angeles Dodgers,9.0,11.0,Guaranteed Rate Field,Regular Season
+661485,2022-06-10,2022-06-11T00:10:00Z,2022,R,Final,Chicago White Sox,Texas Rangers,8.0,3.0,Guaranteed Rate Field,Regular Season
+661484,2022-06-11,2022-06-11T18:10:00Z,2022,R,Final,Chicago White Sox,Texas Rangers,9.0,11.0,Guaranteed Rate Field,Regular Season
+661483,2022-06-12,2022-06-12T18:10:00Z,2022,R,Final,Chicago White Sox,Texas Rangers,6.0,8.0,Guaranteed Rate Field,Regular Season
+661482,2022-06-20,2022-06-21T00:10:00Z,2022,R,Final,Chicago White Sox,Toronto Blue Jays,8.0,7.0,Guaranteed Rate Field,Regular Season
+661481,2022-06-21,2022-06-22T00:10:00Z,2022,R,Final,Chicago White Sox,Toronto Blue Jays,7.0,6.0,Guaranteed Rate Field,Regular Season
+661457,2022-06-22,2022-06-22T18:10:00Z,2022,R,Final,Chicago White Sox,Toronto Blue Jays,5.0,9.0,Guaranteed Rate Field,Regular Season
+661456,2022-06-23,2022-06-24T00:10:00Z,2022,R,Final,Chicago White Sox,Baltimore Orioles,0.0,4.0,Guaranteed Rate Field,Regular Season
+661455,2022-06-24,2022-06-25T00:10:00Z,2022,R,Final,Chicago White Sox,Baltimore Orioles,1.0,4.0,Guaranteed Rate Field,Regular Season
+661454,2022-06-25,2022-06-25T18:10:00Z,2022,R,Final,Chicago White Sox,Baltimore Orioles,2.0,6.0,Guaranteed Rate Field,Regular Season
+661453,2022-06-26,2022-06-26T18:10:00Z,2022,R,Final,Chicago White Sox,Baltimore Orioles,4.0,3.0,Guaranteed Rate Field,Regular Season
+661452,2022-07-04,2022-07-05T00:10:00Z,2022,R,Final,Chicago White Sox,Minnesota Twins,3.0,6.0,Guaranteed Rate Field,Regular Season
+661426,2022-07-05,2022-07-06T00:10:00Z,2022,R,Final,Chicago White Sox,Minnesota Twins,2.0,8.0,Guaranteed Rate Field,Regular Season
+661413,2022-07-06,2022-07-06T18:10:00Z,2022,R,Final,Chicago White Sox,Minnesota Twins,9.0,8.0,Guaranteed Rate Field,Regular Season
+661425,2022-07-07,2022-07-08T00:10:00Z,2022,R,Final,Chicago White Sox,Detroit Tigers,1.0,2.0,Guaranteed Rate Field,Regular Season
+661412,2022-07-08,2022-07-09T00:10:00Z,2022,R,Final,Chicago White Sox,Detroit Tigers,5.0,7.0,Guaranteed Rate Field,Regular Season
+661411,2022-07-09,2022-07-09T18:10:00Z,2022,R,Final,Chicago White Sox,Detroit Tigers,8.0,0.0,Guaranteed Rate Field,Regular Season
+661410,2022-07-10,2022-07-10T18:10:00Z,2022,R,Final,Chicago White Sox,Detroit Tigers,4.0,2.0,Guaranteed Rate Field,Regular Season
+661409,2022-07-22,2022-07-23T00:10:00Z,2022,R,Final,Chicago White Sox,Cleveland Guardians,2.0,8.0,Guaranteed Rate Field,Regular Season
+661523,2022-07-23,2022-07-23T17:10:00Z,2022,R,Final,Chicago White Sox,Cleveland Guardians,4.0,7.0,Guaranteed Rate Field,Regular Season
+661408,2022-07-23,2022-07-23T23:15:00Z,2022,R,Final,Chicago White Sox,Cleveland Guardians,5.0,4.0,Guaranteed Rate Field,Regular Season
+661407,2022-07-24,2022-07-24T18:10:00Z,2022,R,Final,Chicago White Sox,Cleveland Guardians,6.0,3.0,Guaranteed Rate Field,Regular Season
+661406,2022-07-29,2022-07-30T00:10:00Z,2022,R,Final,Chicago White Sox,Oakland Athletics,3.0,7.0,Guaranteed Rate Field,Regular Season
+661451,2022-07-30,2022-07-30T23:15:00Z,2022,R,Final,Chicago White Sox,Oakland Athletics,3.0,2.0,Guaranteed Rate Field,Regular Season
+661388,2022-07-31,2022-07-31T18:10:00Z,2022,R,Final,Chicago White Sox,Oakland Athletics,4.0,1.0,Guaranteed Rate Field,Regular Season
+661387,2022-08-01,2022-08-02T00:10:00Z,2022,R,Final,Chicago White Sox,Kansas City Royals,1.0,2.0,Guaranteed Rate Field,Regular Season
+661386,2022-08-02,2022-08-03T00:10:00Z,2022,R,Final,Chicago White Sox,Kansas City Royals,9.0,2.0,Guaranteed Rate Field,Regular Season
+661385,2022-08-03,2022-08-03T18:10:00Z,2022,R,Final,Chicago White Sox,Kansas City Royals,4.0,1.0,Guaranteed Rate Field,Regular Season
+661384,2022-08-12,2022-08-12T23:10:00Z,2022,R,Final,Chicago White Sox,Detroit Tigers,2.0,0.0,Guaranteed Rate Field,Regular Season
+661383,2022-08-13,2022-08-13T23:10:00Z,2022,R,Final,Chicago White Sox,Detroit Tigers,6.0,4.0,Guaranteed Rate Field,Regular Season
+661450,2022-08-14,2022-08-14T18:10:00Z,2022,R,Final,Chicago White Sox,Detroit Tigers,5.0,3.0,Guaranteed Rate Field,Regular Season
+661449,2022-08-15,2022-08-16T00:10:00Z,2022,R,Final,Chicago White Sox,Houston Astros,4.0,2.0,Guaranteed Rate Field,Regular Season
+661448,2022-08-16,2022-08-17T00:10:00Z,2022,R,Final,Chicago White Sox,Houston Astros,4.0,3.0,Guaranteed Rate Field,Regular Season
+661447,2022-08-17,2022-08-18T00:10:00Z,2022,R,Final,Chicago White Sox,Houston Astros,2.0,3.0,Guaranteed Rate Field,Regular Season
+661446,2022-08-18,2022-08-18T18:10:00Z,2022,R,Final,Chicago White Sox,Houston Astros,5.0,21.0,Guaranteed Rate Field,Regular Season
+661445,2022-08-26,2022-08-27T00:10:00Z,2022,R,Final,Chicago White Sox,Arizona Diamondbacks,2.0,7.0,Guaranteed Rate Field,Regular Season
+661444,2022-08-27,2022-08-27T23:10:00Z,2022,R,Final,Chicago White Sox,Arizona Diamondbacks,5.0,10.0,Guaranteed Rate Field,Regular Season
+661443,2022-08-28,2022-08-28T18:10:00Z,2022,R,Final,Chicago White Sox,Arizona Diamondbacks,2.0,3.0,Guaranteed Rate Field,Regular Season
+661442,2022-08-30,2022-08-31T00:10:00Z,2022,R,Final,Chicago White Sox,Kansas City Royals,7.0,9.0,Guaranteed Rate Field,Regular Season
+661441,2022-08-31,2022-09-01T00:10:00Z,2022,R,Final,Chicago White Sox,Kansas City Royals,4.0,2.0,Guaranteed Rate Field,Regular Season
+661440,2022-09-01,2022-09-01T18:10:00Z,2022,R,Final,Chicago White Sox,Kansas City Royals,7.0,1.0,Guaranteed Rate Field,Regular Season
+661439,2022-09-02,2022-09-03T00:10:00Z,2022,R,Final,Chicago White Sox,Minnesota Twins,4.0,3.0,Guaranteed Rate Field,Regular Season
+661438,2022-09-03,2022-09-03T23:15:00Z,2022,R,Final,Chicago White Sox,Minnesota Twins,13.0,0.0,Guaranteed Rate Field,Regular Season
+661437,2022-09-04,2022-09-04T18:10:00Z,2022,R,Final,Chicago White Sox,Minnesota Twins,1.0,5.0,Guaranteed Rate Field,Regular Season
+661436,2022-09-13,2022-09-14T00:10:00Z,2022,R,Final,Chicago White Sox,Colorado Rockies,4.0,2.0,Guaranteed Rate Field,Regular Season
+661435,2022-09-14,2022-09-14T18:10:00Z,2022,R,Final,Chicago White Sox,Colorado Rockies,0.0,3.0,Guaranteed Rate Field,Regular Season
+661434,2022-09-20,2022-09-21T00:10:00Z,2022,R,Final,Chicago White Sox,Cleveland Guardians,7.0,10.0,Guaranteed Rate Field,Regular Season
+661433,2022-09-21,2022-09-22T00:10:00Z,2022,R,Final,Chicago White Sox,Cleveland Guardians,2.0,8.0,Guaranteed Rate Field,Regular Season
+661432,2022-09-22,2022-09-23T00:10:00Z,2022,R,Final,Chicago White Sox,Cleveland Guardians,2.0,4.0,Guaranteed Rate Field,Regular Season
+661431,2022-09-23,2022-09-24T00:10:00Z,2022,R,Final,Chicago White Sox,Detroit Tigers,3.0,5.0,Guaranteed Rate Field,Regular Season
+661430,2022-09-24,2022-09-24T23:10:00Z,2022,R,Final,Chicago White Sox,Detroit Tigers,2.0,7.0,Guaranteed Rate Field,Regular Season
+661429,2022-09-25,2022-09-25T18:10:00Z,2022,R,Final,Chicago White Sox,Detroit Tigers,1.0,4.0,Guaranteed Rate Field,Regular Season
+661464,2022-10-03,2022-10-04T00:10:00Z,2022,R,Final,Chicago White Sox,Minnesota Twins,3.0,2.0,Guaranteed Rate Field,Regular Season
+661463,2022-10-04,2022-10-05T00:10:00Z,2022,R,Final,Chicago White Sox,Minnesota Twins,8.0,3.0,Guaranteed Rate Field,Regular Season
+661427,2022-10-05,2022-10-05T20:10:00Z,2022,R,Final,Chicago White Sox,Minnesota Twins,1.0,10.0,Guaranteed Rate Field,Regular Season
+718730,2023-04-03,2023-04-03T19:10:00Z,2023,R,Final,Chicago White Sox,San Francisco Giants,3.0,12.0,Guaranteed Rate Field,Regular Season
+718695,2023-04-05,2023-04-05T18:10:00Z,2023,R,Final,Chicago White Sox,San Francisco Giants,7.0,3.0,Guaranteed Rate Field,Regular Season
+718687,2023-04-06,2023-04-06T18:10:00Z,2023,R,Final,Chicago White Sox,San Francisco Giants,6.0,16.0,Guaranteed Rate Field,Regular Season
+718583,2023-04-14,2023-04-14T23:10:00Z,2023,R,Final,Chicago White Sox,Baltimore Orioles,3.0,6.0,Guaranteed Rate Field,Regular Season
+718570,2023-04-15,2023-04-15T18:10:00Z,2023,R,Final,Chicago White Sox,Baltimore Orioles,7.0,6.0,Guaranteed Rate Field,Regular Season
+718553,2023-04-16,2023-04-16T18:10:00Z,2023,R,Final,Chicago White Sox,Baltimore Orioles,4.0,8.0,Guaranteed Rate Field,Regular Season
+718543,2023-04-17,2023-04-17T23:10:00Z,2023,R,Postponed,Chicago White Sox,Philadelphia Phillies,,,Guaranteed Rate Field,Regular Season
+718525,2023-04-18,2023-04-18T20:10:00Z,2023,R,Final,Chicago White Sox,Philadelphia Phillies,4.0,7.0,Guaranteed Rate Field,Regular Season
+718543,2023-04-18,2023-04-18T20:15:00Z,2023,R,Final,Chicago White Sox,Philadelphia Phillies,3.0,0.0,Guaranteed Rate Field,Regular Season
+718510,2023-04-19,2023-04-19T18:10:00Z,2023,R,Final,Chicago White Sox,Philadelphia Phillies,2.0,5.0,Guaranteed Rate Field,Regular Season
+718396,2023-04-27,2023-04-27T23:10:00Z,2023,R,Final,Chicago White Sox,Tampa Bay Rays,5.0,14.0,Guaranteed Rate Field,Regular Season
+718393,2023-04-28,2023-04-28T23:10:00Z,2023,R,Final,Chicago White Sox,Tampa Bay Rays,2.0,3.0,Guaranteed Rate Field,Regular Season
+718373,2023-04-29,2023-04-29T23:10:00Z,2023,R,Final,Chicago White Sox,Tampa Bay Rays,3.0,12.0,Guaranteed Rate Field,Regular Season
+718355,2023-04-30,2023-04-30T18:10:00Z,2023,R,Final,Chicago White Sox,Tampa Bay Rays,12.0,9.0,Guaranteed Rate Field,Regular Season
+718340,2023-05-02,2023-05-02T23:10:00Z,2023,R,Final,Chicago White Sox,Minnesota Twins,3.0,2.0,Guaranteed Rate Field,Regular Season
+718322,2023-05-03,2023-05-03T23:10:00Z,2023,R,Final,Chicago White Sox,Minnesota Twins,6.0,4.0,Guaranteed Rate Field,Regular Season
+718310,2023-05-04,2023-05-04T18:10:00Z,2023,R,Final,Chicago White Sox,Minnesota Twins,3.0,7.0,Guaranteed Rate Field,Regular Season
+718207,2023-05-12,2023-05-13T00:10:00Z,2023,R,Final,Chicago White Sox,Houston Astros,1.0,5.0,Guaranteed Rate Field,Regular Season
+718189,2023-05-13,2023-05-13T23:15:00Z,2023,R,Final,Chicago White Sox,Houston Astros,3.0,1.0,Guaranteed Rate Field,Regular Season
+718176,2023-05-14,2023-05-14T18:10:00Z,2023,R,Final,Chicago White Sox,Houston Astros,3.0,4.0,Guaranteed Rate Field,Regular Season
+718147,2023-05-16,2023-05-17T00:10:00Z,2023,R,Final,Chicago White Sox,Cleveland Guardians,8.0,3.0,Guaranteed Rate Field,Regular Season
+718129,2023-05-17,2023-05-18T00:10:00Z,2023,R,Final,Chicago White Sox,Cleveland Guardians,7.0,2.0,Guaranteed Rate Field,Regular Season
+718125,2023-05-18,2023-05-18T18:10:00Z,2023,R,Final,Chicago White Sox,Cleveland Guardians,1.0,3.0,Guaranteed Rate Field,Regular Season
+718111,2023-05-19,2023-05-20T00:10:00Z,2023,R,Final,Chicago White Sox,Kansas City Royals,2.0,0.0,Guaranteed Rate Field,Regular Season
+718104,2023-05-20,2023-05-20T18:10:00Z,2023,R,Final,Chicago White Sox,Kansas City Royals,5.0,1.0,Guaranteed Rate Field,Regular Season
+718084,2023-05-21,2023-05-21T18:10:00Z,2023,R,Final,Chicago White Sox,Kansas City Royals,5.0,2.0,Guaranteed Rate Field,Regular Season
+717971,2023-05-29,2023-05-30T00:10:00Z,2023,R,Final,Chicago White Sox,Los Angeles Angels,4.0,6.0,Guaranteed Rate Field,Regular Season
+717959,2023-05-30,2023-05-31T00:10:00Z,2023,R,Final,Chicago White Sox,Los Angeles Angels,7.0,3.0,Guaranteed Rate Field,Regular Season
+717943,2023-05-31,2023-05-31T18:10:00Z,2023,R,Final,Chicago White Sox,Los Angeles Angels,5.0,12.0,Guaranteed Rate Field,Regular Season
+717925,2023-06-02,2023-06-03T00:10:00Z,2023,R,Final,Chicago White Sox,Detroit Tigers,3.0,0.0,Guaranteed Rate Field,Regular Season
+717915,2023-06-03,2023-06-03T18:10:00Z,2023,R,Final,Chicago White Sox,Detroit Tigers,2.0,1.0,Guaranteed Rate Field,Regular Season
+717891,2023-06-04,2023-06-04T18:10:00Z,2023,R,Final,Chicago White Sox,Detroit Tigers,6.0,2.0,Guaranteed Rate Field,Regular Season
+717828,2023-06-09,2023-06-10T00:10:00Z,2023,R,Final,Chicago White Sox,Miami Marlins,2.0,1.0,Guaranteed Rate Field,Regular Season
+717820,2023-06-10,2023-06-10T18:10:00Z,2023,R,Final,Chicago White Sox,Miami Marlins,1.0,5.0,Guaranteed Rate Field,Regular Season
+717795,2023-06-11,2023-06-11T18:10:00Z,2023,R,Final,Chicago White Sox,Miami Marlins,5.0,6.0,Guaranteed Rate Field,Regular Season
+717695,2023-06-19,2023-06-20T00:10:00Z,2023,R,Final,Chicago White Sox,Texas Rangers,2.0,5.0,Guaranteed Rate Field,Regular Season
+717675,2023-06-20,2023-06-21T00:10:00Z,2023,R,Final,Chicago White Sox,Texas Rangers,7.0,6.0,Guaranteed Rate Field,Regular Season
+717667,2023-06-21,2023-06-22T00:10:00Z,2023,R,Final,Chicago White Sox,Texas Rangers,3.0,6.0,Guaranteed Rate Field,Regular Season
+717645,2023-06-23,2023-06-24T00:10:00Z,2023,R,Final,Chicago White Sox,Boston Red Sox,1.0,3.0,Guaranteed Rate Field,Regular Season
+717629,2023-06-24,2023-06-24T20:10:00Z,2023,R,Final,Chicago White Sox,Boston Red Sox,5.0,4.0,Guaranteed Rate Field,Regular Season
+717614,2023-06-25,2023-06-25T18:10:00Z,2023,R,Final,Chicago White Sox,Boston Red Sox,4.0,1.0,Guaranteed Rate Field,Regular Season
+717496,2023-07-04,2023-07-05T00:10:00Z,2023,R,Final,Chicago White Sox,Toronto Blue Jays,3.0,4.0,Guaranteed Rate Field,Regular Season
+717480,2023-07-05,2023-07-06T00:10:00Z,2023,R,Postponed,Chicago White Sox,Toronto Blue Jays,,,Guaranteed Rate Field,Regular Season
+717468,2023-07-06,2023-07-06T21:10:00Z,2023,R,Final,Chicago White Sox,Toronto Blue Jays,2.0,6.0,Guaranteed Rate Field,Regular Season
+717480,2023-07-06,2023-07-06T21:15:00Z,2023,R,Final,Chicago White Sox,Toronto Blue Jays,4.0,5.0,Guaranteed Rate Field,Regular Season
+717455,2023-07-07,2023-07-08T00:10:00Z,2023,R,Final,Chicago White Sox,St. Louis Cardinals,8.0,7.0,Guaranteed Rate Field,Regular Season
+717445,2023-07-08,2023-07-08T18:10:00Z,2023,R,Final,Chicago White Sox,St. Louis Cardinals,0.0,3.0,Guaranteed Rate Field,Regular Season
+717424,2023-07-09,2023-07-09T18:10:00Z,2023,R,Final,Chicago White Sox,St. Louis Cardinals,3.0,4.0,Guaranteed Rate Field,Regular Season
+717263,2023-07-25,2023-07-26T00:10:00Z,2023,R,Final,Chicago White Sox,Chicago Cubs,3.0,7.0,Guaranteed Rate Field,Regular Season
+717240,2023-07-26,2023-07-27T00:10:00Z,2023,R,Final,Chicago White Sox,Chicago Cubs,7.0,10.0,Guaranteed Rate Field,Regular Season
+717233,2023-07-27,2023-07-28T00:10:00Z,2023,R,Final,Chicago White Sox,Cleveland Guardians,3.0,6.0,Guaranteed Rate Field,Regular Season
+717228,2023-07-28,2023-07-28T23:10:00Z,2023,R,Final,Chicago White Sox,Cleveland Guardians,3.0,0.0,Guaranteed Rate Field,Regular Season
+717217,2023-07-29,2023-07-29T23:10:00Z,2023,R,Final,Chicago White Sox,Cleveland Guardians,7.0,2.0,Guaranteed Rate Field,Regular Season
+717204,2023-07-30,2023-07-30T18:10:00Z,2023,R,Final,Chicago White Sox,Cleveland Guardians,0.0,5.0,Guaranteed Rate Field,Regular Season
+717088,2023-08-07,2023-08-08T00:10:00Z,2023,R,Final,Chicago White Sox,New York Yankees,5.0,1.0,Guaranteed Rate Field,Regular Season
+717075,2023-08-08,2023-08-09T00:10:00Z,2023,R,Final,Chicago White Sox,New York Yankees,1.0,7.0,Guaranteed Rate Field,Regular Season
+717054,2023-08-09,2023-08-10T00:10:00Z,2023,R,Final,Chicago White Sox,New York Yankees,9.0,2.0,Guaranteed Rate Field,Regular Season
+717036,2023-08-11,2023-08-12T00:10:00Z,2023,R,Final,Chicago White Sox,Milwaukee Brewers,6.0,7.0,Guaranteed Rate Field,Regular Season
+717023,2023-08-12,2023-08-12T23:15:00Z,2023,R,Final,Chicago White Sox,Milwaukee Brewers,2.0,3.0,Guaranteed Rate Field,Regular Season
+717006,2023-08-13,2023-08-13T18:10:00Z,2023,R,Final,Chicago White Sox,Milwaukee Brewers,3.0,7.0,Guaranteed Rate Field,Regular Season
+716905,2023-08-21,2023-08-22T00:10:00Z,2023,R,Final,Chicago White Sox,Seattle Mariners,2.0,14.0,Guaranteed Rate Field,Regular Season
+716893,2023-08-22,2023-08-23T00:10:00Z,2023,R,Final,Chicago White Sox,Seattle Mariners,3.0,6.0,Guaranteed Rate Field,Regular Season
+716881,2023-08-23,2023-08-23T18:10:00Z,2023,R,Final,Chicago White Sox,Seattle Mariners,5.0,4.0,Guaranteed Rate Field,Regular Season
+716864,2023-08-24,2023-08-25T00:10:00Z,2023,R,Final,Chicago White Sox,Oakland Athletics,5.0,8.0,Guaranteed Rate Field,Regular Season
+716856,2023-08-25,2023-08-25T23:10:00Z,2023,R,Final,Chicago White Sox,Oakland Athletics,4.0,12.0,Guaranteed Rate Field,Regular Season
+716841,2023-08-26,2023-08-26T23:10:00Z,2023,R,Final,Chicago White Sox,Oakland Athletics,6.0,2.0,Guaranteed Rate Field,Regular Season
+716826,2023-08-27,2023-08-27T18:10:00Z,2023,R,Final,Chicago White Sox,Oakland Athletics,6.0,1.0,Guaranteed Rate Field,Regular Season
+716762,2023-09-01,2023-09-02T00:10:00Z,2023,R,Final,Chicago White Sox,Detroit Tigers,2.0,4.0,Guaranteed Rate Field,Regular Season
+716749,2023-09-02,2023-09-02T23:10:00Z,2023,R,Final,Chicago White Sox,Detroit Tigers,0.0,10.0,Guaranteed Rate Field,Regular Season
+716734,2023-09-03,2023-09-03T18:10:00Z,2023,R,Final,Chicago White Sox,Detroit Tigers,2.0,3.0,Guaranteed Rate Field,Regular Season
+716631,2023-09-11,2023-09-11T23:40:00Z,2023,R,Postponed,Chicago White Sox,Kansas City Royals,,,Guaranteed Rate Field,Regular Season
+716611,2023-09-12,2023-09-12T20:40:00Z,2023,R,Final,Chicago White Sox,Kansas City Royals,6.0,2.0,Guaranteed Rate Field,Regular Season
+716631,2023-09-12,2023-09-12T20:45:00Z,2023,R,Final,Chicago White Sox,Kansas City Royals,10.0,11.0,Guaranteed Rate Field,Regular Season
+716598,2023-09-13,2023-09-13T23:40:00Z,2023,R,Final,Chicago White Sox,Kansas City Royals,1.0,7.0,Guaranteed Rate Field,Regular Season
+716580,2023-09-14,2023-09-14T23:40:00Z,2023,R,Final,Chicago White Sox,Minnesota Twins,2.0,10.0,Guaranteed Rate Field,Regular Season
+716573,2023-09-15,2023-09-15T23:40:00Z,2023,R,Final,Chicago White Sox,Minnesota Twins,2.0,10.0,Guaranteed Rate Field,Regular Season
+716556,2023-09-16,2023-09-16T23:10:00Z,2023,R,Final,Chicago White Sox,Minnesota Twins,7.0,6.0,Guaranteed Rate Field,Regular Season
+716542,2023-09-17,2023-09-17T18:10:00Z,2023,R,Final,Chicago White Sox,Minnesota Twins,0.0,4.0,Guaranteed Rate Field,Regular Season
+716443,2023-09-25,2023-09-25T23:40:00Z,2023,R,Postponed,Chicago White Sox,Arizona Diamondbacks,,,Guaranteed Rate Field,Regular Season
+716427,2023-09-26,2023-09-26T23:40:00Z,2023,R,Final,Chicago White Sox,Arizona Diamondbacks,4.0,15.0,Guaranteed Rate Field,Regular Season
+716417,2023-09-27,2023-09-27T18:10:00Z,2023,R,Final,Chicago White Sox,Arizona Diamondbacks,0.0,3.0,Guaranteed Rate Field,Regular Season
+716443,2023-09-28,2023-09-28T18:10:00Z,2023,R,Final,Chicago White Sox,Arizona Diamondbacks,3.0,1.0,Guaranteed Rate Field,Regular Season
+716391,2023-09-29,2023-09-29T23:40:00Z,2023,R,Final,Chicago White Sox,San Diego Padres,2.0,3.0,Guaranteed Rate Field,Regular Season
+716374,2023-09-30,2023-09-30T23:10:00Z,2023,R,Final,Chicago White Sox,San Diego Padres,1.0,6.0,Guaranteed Rate Field,Regular Season
+716356,2023-10-01,2023-10-01T19:10:00Z,2023,R,Final,Chicago White Sox,San Diego Padres,1.0,2.0,Guaranteed Rate Field,Regular Season
+746821,2024-03-28,2024-03-28T20:10:00Z,2024,R,Final,Chicago White Sox,Detroit Tigers,0.0,1.0,Guaranteed Rate Field,Regular Season
+746818,2024-03-30,2024-03-30T18:10:00Z,2024,R,Final,Chicago White Sox,Detroit Tigers,6.0,7.0,Guaranteed Rate Field,Regular Season
+746815,2024-03-31,2024-03-31T18:10:00Z,2024,R,Final,Chicago White Sox,Detroit Tigers,2.0,3.0,Guaranteed Rate Field,Regular Season
+746817,2024-04-01,2024-04-01T18:10:00Z,2024,R,Completed Early,Chicago White Sox,Atlanta Braves,0.0,9.0,Guaranteed Rate Field,Regular Season
+746814,2024-04-02,2024-04-02T23:40:00Z,2024,R,Final,Chicago White Sox,Atlanta Braves,3.0,2.0,Guaranteed Rate Field,Regular Season
+746816,2024-04-03,2024-04-03T18:10:00Z,2024,R,Postponed,Chicago White Sox,Atlanta Braves,,,Guaranteed Rate Field,Regular Season
+746812,2024-04-12,2024-04-12T23:40:00Z,2024,R,Final,Chicago White Sox,Cincinnati Reds,1.0,11.0,Guaranteed Rate Field,Regular Season
+746811,2024-04-13,2024-04-13T18:10:00Z,2024,R,Final,Chicago White Sox,Cincinnati Reds,0.0,5.0,Guaranteed Rate Field,Regular Season
+746810,2024-04-14,2024-04-14T18:10:00Z,2024,R,Final,Chicago White Sox,Cincinnati Reds,4.0,11.0,Guaranteed Rate Field,Regular Season
+746813,2024-04-15,2024-04-15T23:40:00Z,2024,R,Final,Chicago White Sox,Kansas City Royals,0.0,2.0,Guaranteed Rate Field,Regular Season
+746809,2024-04-16,2024-04-16T23:40:00Z,2024,R,Postponed,Chicago White Sox,Kansas City Royals,,,Guaranteed Rate Field,Regular Season
+746807,2024-04-17,2024-04-17T18:10:00Z,2024,R,Final,Chicago White Sox,Kansas City Royals,2.0,4.0,Guaranteed Rate Field,Regular Season
+746809,2024-04-17,2024-04-17T18:15:00Z,2024,R,Final,Chicago White Sox,Kansas City Royals,2.0,1.0,Guaranteed Rate Field,Regular Season
+746808,2024-04-26,2024-04-26T23:40:00Z,2024,R,Final,Chicago White Sox,Tampa Bay Rays,9.0,4.0,Guaranteed Rate Field,Regular Season
+746803,2024-04-27,2024-04-27T23:10:00Z,2024,R,Final,Chicago White Sox,Tampa Bay Rays,8.0,7.0,Guaranteed Rate Field,Regular Season
+746805,2024-04-28,2024-04-28T18:10:00Z,2024,R,Final,Chicago White Sox,Tampa Bay Rays,4.0,2.0,Guaranteed Rate Field,Regular Season
+746804,2024-04-29,2024-04-29T23:40:00Z,2024,R,Final,Chicago White Sox,Minnesota Twins,2.0,3.0,Guaranteed Rate Field,Regular Season
+746806,2024-04-30,2024-04-30T23:40:00Z,2024,R,Final,Chicago White Sox,Minnesota Twins,5.0,6.0,Guaranteed Rate Field,Regular Season
+746800,2024-05-01,2024-05-01T18:10:00Z,2024,R,Final,Chicago White Sox,Minnesota Twins,5.0,10.0,Guaranteed Rate Field,Regular Season
+746802,2024-05-09,2024-05-09T23:40:00Z,2024,R,Final,Chicago White Sox,Cleveland Guardians,3.0,2.0,Guaranteed Rate Field,Regular Season
+746801,2024-05-10,2024-05-10T23:40:00Z,2024,R,Final,Chicago White Sox,Cleveland Guardians,6.0,3.0,Guaranteed Rate Field,Regular Season
+746797,2024-05-11,2024-05-11T23:10:00Z,2024,R,Final,Chicago White Sox,Cleveland Guardians,3.0,1.0,Guaranteed Rate Field,Regular Season
+746798,2024-05-12,2024-05-12T18:10:00Z,2024,R,Final,Chicago White Sox,Cleveland Guardians,0.0,7.0,Guaranteed Rate Field,Regular Season
+746799,2024-05-13,2024-05-13T23:40:00Z,2024,R,Postponed,Chicago White Sox,Washington Nationals,,,Guaranteed Rate Field,Regular Season
+746796,2024-05-14,2024-05-14T20:40:00Z,2024,R,Final,Chicago White Sox,Washington Nationals,3.0,6.0,Guaranteed Rate Field,Regular Season
+746799,2024-05-14,2024-05-14T20:45:00Z,2024,R,Final,Chicago White Sox,Washington Nationals,4.0,0.0,Guaranteed Rate Field,Regular Season
+746795,2024-05-15,2024-05-15T18:10:00Z,2024,R,Final,Chicago White Sox,Washington Nationals,2.0,0.0,Guaranteed Rate Field,Regular Season
+746792,2024-05-23,2024-05-23T23:40:00Z,2024,R,Final,Chicago White Sox,Baltimore Orioles,6.0,8.0,Guaranteed Rate Field,Regular Season
+746793,2024-05-24,2024-05-24T23:40:00Z,2024,R,Final,Chicago White Sox,Baltimore Orioles,4.0,6.0,Guaranteed Rate Field,Regular Season
+746794,2024-05-25,2024-05-25T18:10:00Z,2024,R,Final,Chicago White Sox,Baltimore Orioles,3.0,5.0,Guaranteed Rate Field,Regular Season
+746789,2024-05-26,2024-05-26T18:10:00Z,2024,R,Final,Chicago White Sox,Baltimore Orioles,1.0,4.0,Guaranteed Rate Field,Regular Season
+746788,2024-05-27,2024-05-27T18:10:00Z,2024,R,Final,Chicago White Sox,Toronto Blue Jays,1.0,5.0,Guaranteed Rate Field,Regular Season
+746791,2024-05-28,2024-05-28T23:40:00Z,2024,R,Final,Chicago White Sox,Toronto Blue Jays,2.0,7.0,Guaranteed Rate Field,Regular Season
+746790,2024-05-29,2024-05-29T23:40:00Z,2024,R,Final,Chicago White Sox,Toronto Blue Jays,1.0,3.0,Guaranteed Rate Field,Regular Season
+746784,2024-06-06,2024-06-07T00:10:00Z,2024,R,Final,Chicago White Sox,Boston Red Sox,2.0,14.0,Guaranteed Rate Field,Regular Season
+746785,2024-06-07,2024-06-08T00:10:00Z,2024,R,Final,Chicago White Sox,Boston Red Sox,7.0,2.0,Guaranteed Rate Field,Regular Season
+746786,2024-06-08,2024-06-08T20:10:00Z,2024,R,Final,Chicago White Sox,Boston Red Sox,6.0,1.0,Guaranteed Rate Field,Regular Season
+746787,2024-06-09,2024-06-09T18:10:00Z,2024,R,Final,Chicago White Sox,Boston Red Sox,4.0,6.0,Guaranteed Rate Field,Regular Season
+746783,2024-06-18,2024-06-19T00:10:00Z,2024,R,Final,Chicago White Sox,Houston Astros,2.0,0.0,Guaranteed Rate Field,Regular Season
+746781,2024-06-19,2024-06-20T00:10:00Z,2024,R,Final,Chicago White Sox,Houston Astros,1.0,4.0,Guaranteed Rate Field,Regular Season
+746782,2024-06-20,2024-06-20T18:10:00Z,2024,R,Final,Chicago White Sox,Houston Astros,3.0,5.0,Guaranteed Rate Field,Regular Season
+746780,2024-06-24,2024-06-25T00:10:00Z,2024,R,Final,Chicago White Sox,Los Angeles Dodgers,0.0,3.0,Guaranteed Rate Field,Regular Season
+746775,2024-06-25,2024-06-26T00:10:00Z,2024,R,Final,Chicago White Sox,Los Angeles Dodgers,3.0,4.0,Guaranteed Rate Field,Regular Season
+746777,2024-06-26,2024-06-27T00:10:00Z,2024,R,Final,Chicago White Sox,Los Angeles Dodgers,0.0,4.0,Guaranteed Rate Field,Regular Season
+746816,2024-06-27,2024-06-27T20:10:00Z,2024,R,Final,Chicago White Sox,Atlanta Braves,1.0,0.0,Guaranteed Rate Field,Regular Season
+746776,2024-06-28,2024-06-28T23:10:00Z,2024,R,Final,Chicago White Sox,Colorado Rockies,5.0,3.0,Guaranteed Rate Field,Regular Season
+746778,2024-06-29,2024-06-29T18:10:00Z,2024,R,Final,Chicago White Sox,Colorado Rockies,11.0,3.0,Guaranteed Rate Field,Regular Season
+746779,2024-06-30,2024-06-30T18:10:00Z,2024,R,Final,Chicago White Sox,Colorado Rockies,4.0,5.0,Guaranteed Rate Field,Regular Season
+746771,2024-07-08,2024-07-09T00:10:00Z,2024,R,Final,Chicago White Sox,Minnesota Twins,6.0,8.0,Guaranteed Rate Field,Regular Season
+746773,2024-07-09,2024-07-10T00:10:00Z,2024,R,Postponed,Chicago White Sox,Minnesota Twins,,,Guaranteed Rate Field,Regular Season
+746772,2024-07-10,2024-07-10T18:10:00Z,2024,R,Final,Chicago White Sox,Minnesota Twins,3.0,1.0,Guaranteed Rate Field,Regular Season
+746773,2024-07-10,2024-07-10T18:15:00Z,2024,R,Final,Chicago White Sox,Minnesota Twins,2.0,3.0,Guaranteed Rate Field,Regular Season
+746774,2024-07-12,2024-07-13T00:10:00Z,2024,R,Final,Chicago White Sox,Pittsburgh Pirates,1.0,4.0,Guaranteed Rate Field,Regular Season
+746766,2024-07-13,2024-07-13T18:10:00Z,2024,R,Final,Chicago White Sox,Pittsburgh Pirates,2.0,6.0,Guaranteed Rate Field,Regular Season
+746769,2024-07-14,2024-07-14T18:10:00Z,2024,R,Final,Chicago White Sox,Pittsburgh Pirates,4.0,9.0,Guaranteed Rate Field,Regular Season
+746767,2024-07-26,2024-07-27T00:10:00Z,2024,R,Final,Chicago White Sox,Seattle Mariners,0.0,10.0,Guaranteed Rate Field,Regular Season
+746768,2024-07-27,2024-07-27T23:15:00Z,2024,R,Final,Chicago White Sox,Seattle Mariners,3.0,6.0,Guaranteed Rate Field,Regular Season
+746770,2024-07-28,2024-07-28T18:10:00Z,2024,R,Final,Chicago White Sox,Seattle Mariners,3.0,6.0,Guaranteed Rate Field,Regular Season
+746765,2024-07-29,2024-07-30T00:10:00Z,2024,R,Final,Chicago White Sox,Kansas City Royals,5.0,8.0,Guaranteed Rate Field,Regular Season
+746763,2024-07-30,2024-07-31T00:10:00Z,2024,R,Final,Chicago White Sox,Kansas City Royals,3.0,4.0,Guaranteed Rate Field,Regular Season
+746764,2024-07-31,2024-07-31T18:10:00Z,2024,R,Final,Chicago White Sox,Kansas City Royals,3.0,10.0,Guaranteed Rate Field,Regular Season
+746760,2024-08-09,2024-08-10T00:10:00Z,2024,R,Final,Chicago White Sox,Chicago Cubs,6.0,7.0,Guaranteed Rate Field,Regular Season
+746761,2024-08-10,2024-08-10T23:15:00Z,2024,R,Final,Chicago White Sox,Chicago Cubs,1.0,3.0,Guaranteed Rate Field,Regular Season
+746762,2024-08-12,2024-08-13T00:10:00Z,2024,R,Final,Chicago White Sox,New York Yankees,12.0,2.0,Guaranteed Rate Field,Regular Season
+746757,2024-08-13,2024-08-14T00:10:00Z,2024,R,Final,Chicago White Sox,New York Yankees,1.0,4.0,Guaranteed Rate Field,Regular Season
+746759,2024-08-14,2024-08-15T00:10:00Z,2024,R,Final,Chicago White Sox,New York Yankees,2.0,10.0,Guaranteed Rate Field,Regular Season
+746758,2024-08-23,2024-08-24T00:10:00Z,2024,R,Final,Chicago White Sox,Detroit Tigers,2.0,5.0,Guaranteed Rate Field,Regular Season
+746756,2024-08-24,2024-08-24T23:10:00Z,2024,R,Final,Chicago White Sox,Detroit Tigers,4.0,13.0,Guaranteed Rate Field,Regular Season
+746754,2024-08-25,2024-08-25T18:10:00Z,2024,R,Final,Chicago White Sox,Detroit Tigers,4.0,9.0,Guaranteed Rate Field,Regular Season
+746753,2024-08-26,2024-08-27T00:10:00Z,2024,R,Final,Chicago White Sox,Detroit Tigers,3.0,6.0,Guaranteed Rate Field,Regular Season
+746755,2024-08-27,2024-08-28T00:10:00Z,2024,R,Final,Chicago White Sox,Texas Rangers,1.0,3.0,Guaranteed Rate Field,Regular Season
+746755,2024-08-28,2024-08-28T21:10:00Z,2024,R,Final,Chicago White Sox,Texas Rangers,1.0,3.0,Guaranteed Rate Field,Regular Season
+746752,2024-08-28,2024-08-29T00:10:00Z,2024,R,Final,Chicago White Sox,Texas Rangers,3.0,4.0,Guaranteed Rate Field,Regular Season
+746748,2024-08-29,2024-08-29T18:10:00Z,2024,R,Final,Chicago White Sox,Texas Rangers,1.0,2.0,Guaranteed Rate Field,Regular Season
+746749,2024-08-30,2024-08-31T00:10:00Z,2024,R,Final,Chicago White Sox,New York Mets,1.0,5.0,Guaranteed Rate Field,Regular Season
+746751,2024-08-31,2024-08-31T23:10:00Z,2024,R,Final,Chicago White Sox,New York Mets,3.0,5.0,Guaranteed Rate Field,Regular Season
+746750,2024-09-01,2024-09-01T18:10:00Z,2024,R,Final,Chicago White Sox,New York Mets,0.0,2.0,Guaranteed Rate Field,Regular Season
+746746,2024-09-09,2024-09-09T23:40:00Z,2024,R,Final,Chicago White Sox,Cleveland Guardians,3.0,5.0,Guaranteed Rate Field,Regular Season
+746747,2024-09-10,2024-09-10T23:40:00Z,2024,R,Final,Chicago White Sox,Cleveland Guardians,0.0,5.0,Guaranteed Rate Field,Regular Season
+746745,2024-09-11,2024-09-11T18:10:00Z,2024,R,Final,Chicago White Sox,Cleveland Guardians,4.0,6.0,Guaranteed Rate Field,Regular Season
+746744,2024-09-13,2024-09-13T23:40:00Z,2024,R,Final,Chicago White Sox,Oakland Athletics,0.0,2.0,Guaranteed Rate Field,Regular Season
+746740,2024-09-14,2024-09-14T23:10:00Z,2024,R,Final,Chicago White Sox,Oakland Athletics,7.0,6.0,Guaranteed Rate Field,Regular Season
+746741,2024-09-15,2024-09-15T18:10:00Z,2024,R,Final,Chicago White Sox,Oakland Athletics,4.0,3.0,Guaranteed Rate Field,Regular Season
+746743,2024-09-24,2024-09-24T23:40:00Z,2024,R,Final,Chicago White Sox,Los Angeles Angels,3.0,2.0,Guaranteed Rate Field,Regular Season
+746742,2024-09-25,2024-09-25T23:40:00Z,2024,R,Final,Chicago White Sox,Los Angeles Angels,4.0,3.0,Guaranteed Rate Field,Regular Season
+746738,2024-09-26,2024-09-26T18:10:00Z,2024,R,Final,Chicago White Sox,Los Angeles Angels,7.0,0.0,Guaranteed Rate Field,Regular Season
+778554,2025-03-27,2025-03-27T20:10:00Z,2025,R,Final,Chicago White Sox,Los Angeles Angels,8.0,1.0,Rate Field,Regular Season
+778534,2025-03-29,2025-03-29T18:10:00Z,2025,R,Final,Chicago White Sox,Los Angeles Angels,0.0,1.0,Rate Field,Regular Season
+778527,2025-03-30,2025-03-30T18:10:00Z,2025,R,Final,Chicago White Sox,Los Angeles Angels,2.0,3.0,Rate Field,Regular Season
+778506,2025-03-31,2025-03-31T18:10:00Z,2025,R,Final,Chicago White Sox,Minnesota Twins,9.0,0.0,Rate Field,Regular Season
+778490,2025-04-01,2025-04-01T23:40:00Z,2025,R,Final,Chicago White Sox,Minnesota Twins,3.0,8.0,Rate Field,Regular Season
+778474,2025-04-02,2025-04-02T18:10:00Z,2025,R,Final,Chicago White Sox,Minnesota Twins,1.0,6.0,Rate Field,Regular Season
+778366,2025-04-11,2025-04-11T23:40:00Z,2025,R,Final,Chicago White Sox,Boston Red Sox,11.0,1.0,Rate Field,Regular Season
+778349,2025-04-12,2025-04-12T20:10:00Z,2025,R,Final,Chicago White Sox,Boston Red Sox,3.0,2.0,Rate Field,Regular Season
+778338,2025-04-13,2025-04-13T18:10:00Z,2025,R,Final,Chicago White Sox,Boston Red Sox,1.0,3.0,Rate Field,Regular Season
+778309,2025-04-15,2025-04-15T23:40:00Z,2025,R,Final,Chicago White Sox,Athletics,3.0,12.0,Rate Field,Regular Season
+778294,2025-04-16,2025-04-16T23:40:00Z,2025,R,Final,Chicago White Sox,Athletics,1.0,3.0,Rate Field,Regular Season
+778283,2025-04-17,2025-04-17T18:10:00Z,2025,R,Final,Chicago White Sox,Athletics,0.0,8.0,Rate Field,Regular Season
+778125,2025-04-29,2025-04-29T23:40:00Z,2025,R,Final,Chicago White Sox,Milwaukee Brewers,2.0,7.0,Rate Field,Regular Season
+778111,2025-04-30,2025-04-30T23:40:00Z,2025,R,Final,Chicago White Sox,Milwaukee Brewers,4.0,6.0,Rate Field,Regular Season
+778094,2025-05-01,2025-05-01T18:10:00Z,2025,R,Final,Chicago White Sox,Milwaukee Brewers,8.0,0.0,Rate Field,Regular Season
+778079,2025-05-02,2025-05-02T23:40:00Z,2025,R,Final,Chicago White Sox,Houston Astros,7.0,3.0,Rate Field,Regular Season
+778066,2025-05-03,2025-05-03T18:10:00Z,2025,R,Final,Chicago White Sox,Houston Astros,3.0,8.0,Rate Field,Regular Season
+778055,2025-05-04,2025-05-04T18:10:00Z,2025,R,Completed Early,Chicago White Sox,Houston Astros,5.0,4.0,Rate Field,Regular Season
+777991,2025-05-09,2025-05-09T23:40:00Z,2025,R,Final,Chicago White Sox,Miami Marlins,6.0,2.0,Rate Field,Regular Season
+777978,2025-05-10,2025-05-10T23:10:00Z,2025,R,Final,Chicago White Sox,Miami Marlins,1.0,3.0,Rate Field,Regular Season
+777966,2025-05-11,2025-05-11T18:10:00Z,2025,R,Final,Chicago White Sox,Miami Marlins,4.0,2.0,Rate Field,Regular Season
+777857,2025-05-19,2025-05-19T23:40:00Z,2025,R,Final,Chicago White Sox,Seattle Mariners,1.0,5.0,Rate Field,Regular Season
+777846,2025-05-20,2025-05-20T23:40:00Z,2025,R,Final,Chicago White Sox,Seattle Mariners,1.0,0.0,Rate Field,Regular Season
+777830,2025-05-21,2025-05-21T18:10:00Z,2025,R,Final,Chicago White Sox,Seattle Mariners,5.0,6.0,Rate Field,Regular Season
+777805,2025-05-23,2025-05-23T23:40:00Z,2025,R,Final,Chicago White Sox,Texas Rangers,4.0,1.0,Rate Field,Regular Season
+777792,2025-05-24,2025-05-24T20:10:00Z,2025,R,Final,Chicago White Sox,Texas Rangers,10.0,5.0,Rate Field,Regular Season
+777777,2025-05-25,2025-05-25T18:10:00Z,2025,R,Final,Chicago White Sox,Texas Rangers,4.0,5.0,Rate Field,Regular Season
+777674,2025-06-02,2025-06-02T23:40:00Z,2025,R,Final,Chicago White Sox,Detroit Tigers,1.0,13.0,Rate Field,Regular Season
+777661,2025-06-03,2025-06-03T23:40:00Z,2025,R,Final,Chicago White Sox,Detroit Tigers,8.0,1.0,Rate Field,Regular Season
+777639,2025-06-04,2025-06-04T23:40:00Z,2025,R,Final,Chicago White Sox,Detroit Tigers,4.0,5.0,Rate Field,Regular Season
+777634,2025-06-05,2025-06-05T18:10:00Z,2025,R,Final,Chicago White Sox,Detroit Tigers,3.0,2.0,Rate Field,Regular Season
+777618,2025-06-06,2025-06-06T23:40:00Z,2025,R,Final,Chicago White Sox,Kansas City Royals,7.0,2.0,Rate Field,Regular Season
+777606,2025-06-07,2025-06-07T20:10:00Z,2025,R,Final,Chicago White Sox,Kansas City Royals,4.0,1.0,Rate Field,Regular Season
+777590,2025-06-08,2025-06-08T18:10:00Z,2025,R,Final,Chicago White Sox,Kansas City Royals,5.0,7.0,Rate Field,Regular Season
+777467,2025-06-17,2025-06-17T23:40:00Z,2025,R,Final,Chicago White Sox,St. Louis Cardinals,2.0,12.0,Rate Field,Regular Season
+777458,2025-06-18,2025-06-18T23:40:00Z,2025,R,Postponed,Chicago White Sox,St. Louis Cardinals,,,Rate Field,Regular Season
+777447,2025-06-19,2025-06-19T18:10:00Z,2025,R,Final,Chicago White Sox,St. Louis Cardinals,4.0,5.0,Rate Field,Regular Season
+777458,2025-06-19,2025-06-19T18:15:00Z,2025,R,Final,Chicago White Sox,St. Louis Cardinals,6.0,8.0,Rate Field,Regular Season
+777393,2025-06-23,2025-06-23T23:40:00Z,2025,R,Final,Chicago White Sox,Arizona Diamondbacks,0.0,10.0,Rate Field,Regular Season
+777383,2025-06-24,2025-06-24T23:40:00Z,2025,R,Final,Chicago White Sox,Arizona Diamondbacks,1.0,4.0,Rate Field,Regular Season
+777370,2025-06-25,2025-06-25T18:10:00Z,2025,R,Final,Chicago White Sox,Arizona Diamondbacks,7.0,3.0,Rate Field,Regular Season
+777338,2025-06-27,2025-06-27T23:40:00Z,2025,R,Final,Chicago White Sox,San Francisco Giants,1.0,3.0,Rate Field,Regular Season
+777327,2025-06-28,2025-06-28T20:10:00Z,2025,R,Final,Chicago White Sox,San Francisco Giants,1.0,0.0,Rate Field,Regular Season
+777311,2025-06-29,2025-06-29T18:10:00Z,2025,R,Final,Chicago White Sox,San Francisco Giants,5.0,2.0,Rate Field,Regular Season
+777212,2025-07-07,2025-07-07T23:40:00Z,2025,R,Final,Chicago White Sox,Toronto Blue Jays,4.0,8.0,Rate Field,Regular Season
+777188,2025-07-08,2025-07-08T23:40:00Z,2025,R,Completed Early,Chicago White Sox,Toronto Blue Jays,1.0,6.0,Rate Field,Regular Season
+777172,2025-07-09,2025-07-09T18:10:00Z,2025,R,Final,Chicago White Sox,Toronto Blue Jays,2.0,1.0,Rate Field,Regular Season
+777164,2025-07-10,2025-07-10T23:40:00Z,2025,R,Postponed,Chicago White Sox,Cleveland Guardians,,,Rate Field,Regular Season
+777146,2025-07-11,2025-07-12T00:10:00Z,2025,R,Final,Chicago White Sox,Cleveland Guardians,5.0,4.0,Rate Field,Regular Season
+777164,2025-07-11,2025-07-11T19:10:00Z,2025,R,Final,Chicago White Sox,Cleveland Guardians,2.0,4.0,Rate Field,Regular Season
+777138,2025-07-12,2025-07-12T20:10:00Z,2025,R,Final,Chicago White Sox,Cleveland Guardians,2.0,6.0,Rate Field,Regular Season
+777120,2025-07-13,2025-07-13T18:10:00Z,2025,R,Final,Chicago White Sox,Cleveland Guardians,5.0,6.0,Rate Field,Regular Season
+777017,2025-07-25,2025-07-25T23:40:00Z,2025,R,Final,Chicago White Sox,Chicago Cubs,12.0,5.0,Rate Field,Regular Season
+776994,2025-07-26,2025-07-26T23:10:00Z,2025,R,Final,Chicago White Sox,Chicago Cubs,1.0,6.0,Rate Field,Regular Season
+776989,2025-07-27,2025-07-27T18:10:00Z,2025,R,Final,Chicago White Sox,Chicago Cubs,4.0,5.0,Rate Field,Regular Season
+776972,2025-07-28,2025-07-28T23:40:00Z,2025,R,Final,Chicago White Sox,Philadelphia Phillies,6.0,2.0,Rate Field,Regular Season
+776952,2025-07-29,2025-07-29T23:40:00Z,2025,R,Final,Chicago White Sox,Philadelphia Phillies,3.0,6.0,Rate Field,Regular Season
+776939,2025-07-30,2025-07-30T18:10:00Z,2025,R,Final,Chicago White Sox,Philadelphia Phillies,9.0,3.0,Rate Field,Regular Season
+776833,2025-08-08,2025-08-08T23:40:00Z,2025,R,Final,Chicago White Sox,Cleveland Guardians,5.0,9.0,Rate Field,Regular Season
+776814,2025-08-09,2025-08-09T23:10:00Z,2025,R,Final,Chicago White Sox,Cleveland Guardians,1.0,3.0,Rate Field,Regular Season
+776798,2025-08-10,2025-08-10T18:10:00Z,2025,R,Final,Chicago White Sox,Cleveland Guardians,6.0,4.0,Rate Field,Regular Season
+776781,2025-08-11,2025-08-11T23:40:00Z,2025,R,Final,Chicago White Sox,Detroit Tigers,1.0,2.0,Rate Field,Regular Season
+776773,2025-08-12,2025-08-12T23:40:00Z,2025,R,Final,Chicago White Sox,Detroit Tigers,9.0,6.0,Rate Field,Regular Season
+776754,2025-08-13,2025-08-13T18:10:00Z,2025,R,Final,Chicago White Sox,Detroit Tigers,0.0,1.0,Rate Field,Regular Season
+776639,2025-08-22,2025-08-22T23:40:00Z,2025,R,Final,Chicago White Sox,Minnesota Twins,7.0,9.0,Rate Field,Regular Season
+776619,2025-08-23,2025-08-23T23:10:00Z,2025,R,Final,Chicago White Sox,Minnesota Twins,7.0,3.0,Rate Field,Regular Season
+776607,2025-08-24,2025-08-24T18:10:00Z,2025,R,Final,Chicago White Sox,Minnesota Twins,8.0,0.0,Rate Field,Regular Season
+776599,2025-08-25,2025-08-25T23:40:00Z,2025,R,Final,Chicago White Sox,Kansas City Royals,7.0,0.0,Rate Field,Regular Season
+776583,2025-08-26,2025-08-26T23:40:00Z,2025,R,Final,Chicago White Sox,Kansas City Royals,4.0,5.0,Rate Field,Regular Season
+776569,2025-08-27,2025-08-27T23:40:00Z,2025,R,Final,Chicago White Sox,Kansas City Royals,1.0,12.0,Rate Field,Regular Season
+776556,2025-08-28,2025-08-28T23:40:00Z,2025,R,Final,Chicago White Sox,New York Yankees,4.0,10.0,Rate Field,Regular Season
+776544,2025-08-29,2025-08-29T23:40:00Z,2025,R,Final,Chicago White Sox,New York Yankees,2.0,10.0,Rate Field,Regular Season
+776529,2025-08-30,2025-08-30T23:10:00Z,2025,R,Final,Chicago White Sox,New York Yankees,3.0,5.0,Rate Field,Regular Season
+776514,2025-08-31,2025-08-31T18:10:00Z,2025,R,Final,Chicago White Sox,New York Yankees,3.0,2.0,Rate Field,Regular Season
+776388,2025-09-09,2025-09-09T23:40:00Z,2025,R,Final,Chicago White Sox,Tampa Bay Rays,4.0,5.0,Rate Field,Regular Season
+776378,2025-09-10,2025-09-10T23:40:00Z,2025,R,Final,Chicago White Sox,Tampa Bay Rays,6.0,5.0,Rate Field,Regular Season
+776364,2025-09-11,2025-09-11T18:10:00Z,2025,R,Final,Chicago White Sox,Tampa Bay Rays,5.0,1.0,Rate Field,Regular Season
+776314,2025-09-15,2025-09-15T23:40:00Z,2025,R,Final,Chicago White Sox,Baltimore Orioles,1.0,4.0,Rate Field,Regular Season
+776306,2025-09-16,2025-09-16T23:40:00Z,2025,R,Final,Chicago White Sox,Baltimore Orioles,7.0,8.0,Rate Field,Regular Season
+776285,2025-09-17,2025-09-17T18:10:00Z,2025,R,Final,Chicago White Sox,Baltimore Orioles,1.0,3.0,Rate Field,Regular Season
+776264,2025-09-19,2025-09-19T23:40:00Z,2025,R,Final,Chicago White Sox,San Diego Padres,4.0,3.0,Rate Field,Regular Season
+776250,2025-09-20,2025-09-20T23:10:00Z,2025,R,Final,Chicago White Sox,San Diego Padres,3.0,7.0,Rate Field,Regular Season
+776235,2025-09-21,2025-09-21T18:10:00Z,2025,R,Final,Chicago White Sox,San Diego Padres,2.0,3.0,Rate Field,Regular Season
+824621,2026-04-02,2026-04-02T20:10:00Z,2026,R,Postponed,Chicago White Sox,Toronto Blue Jays,,,Rate Field,Regular Season
+824621,2026-04-03,2026-04-03T18:10:00Z,2026,R,Final,Chicago White Sox,Toronto Blue Jays,5.0,4.0,Rate Field,Regular Season
+824622,2026-04-04,2026-04-04T18:10:00Z,2026,R,Final,Chicago White Sox,Toronto Blue Jays,6.0,3.0,Rate Field,Regular Season
+824620,2026-04-05,2026-04-05T18:10:00Z,2026,R,Final,Chicago White Sox,Toronto Blue Jays,3.0,0.0,Rate Field,Regular Season
+824619,2026-04-06,2026-04-06T23:40:00Z,2026,R,Final,Chicago White Sox,Baltimore Orioles,1.0,2.0,Rate Field,Regular Season
+824618,2026-04-07,2026-04-07T19:10:00Z,2026,R,Final,Chicago White Sox,Baltimore Orioles,2.0,4.0,Rate Field,Regular Season
+824617,2026-04-08,2026-04-08T18:10:00Z,2026,R,Final,Chicago White Sox,Baltimore Orioles,3.0,5.0,Rate Field,Regular Season
+824616,2026-04-14,2026-04-14T23:40:00Z,2026,R,Final,Chicago White Sox,Tampa Bay Rays,5.0,8.0,Rate Field,Regular Season
+824615,2026-04-15,2026-04-15T23:40:00Z,2026,R,Final,Chicago White Sox,Tampa Bay Rays,3.0,8.0,Rate Field,Regular Season
+824614,2026-04-16,2026-04-16T18:10:00Z,2026,R,Final,Chicago White Sox,Tampa Bay Rays,3.0,5.0,Rate Field,Regular Season
+824611,2026-04-24,2026-04-24T23:40:00Z,2026,R,Final,Chicago White Sox,Washington Nationals,5.0,4.0,Rate Field,Regular Season
+824613,2026-04-25,2026-04-25T20:10:00Z,2026,R,Final,Chicago White Sox,Washington Nationals,3.0,6.0,Rate Field,Regular Season
+824612,2026-04-26,2026-04-26T18:10:00Z,2026,R,Final,Chicago White Sox,Washington Nationals,1.0,2.0,Rate Field,Regular Season
+824609,2026-04-27,2026-04-27T23:40:00Z,2026,R,Final,Chicago White Sox,Los Angeles Angels,8.0,7.0,Rate Field,Regular Season
+824610,2026-04-28,2026-04-28T23:40:00Z,2026,R,Final,Chicago White Sox,Los Angeles Angels,5.0,2.0,Rate Field,Regular Season
+824608,2026-04-29,2026-04-29T17:10:00Z,2026,R,Final,Chicago White Sox,Los Angeles Angels,3.0,2.0,Rate Field,Regular Season
+824607,2026-05-08,2026-05-08T23:40:00Z,2026,R,Final,Chicago White Sox,Seattle Mariners,8.0,12.0,Rate Field,Regular Season
+824606,2026-05-09,2026-05-09T23:10:00Z,2026,R,Final,Chicago White Sox,Seattle Mariners,6.0,1.0,Rate Field,Regular Season
+824605,2026-05-10,2026-05-10T18:10:00Z,2026,R,Final,Chicago White Sox,Seattle Mariners,2.0,1.0,Rate Field,Regular Season
+824604,2026-05-12,2026-05-12T23:40:00Z,2026,R,Final,Chicago White Sox,Kansas City Royals,6.0,5.0,Rate Field,Regular Season
+824603,2026-05-13,2026-05-13T23:40:00Z,2026,R,Final,Chicago White Sox,Kansas City Royals,6.0,5.0,Rate Field,Regular Season
+824602,2026-05-14,2026-05-14T23:40:00Z,2026,R,Final,Chicago White Sox,Kansas City Royals,6.0,2.0,Rate Field,Regular Season
+824601,2026-05-15,2026-05-15T23:40:00Z,2026,R,Final,Chicago White Sox,Chicago Cubs,5.0,10.0,Rate Field,Regular Season
+824600,2026-05-16,2026-05-16T23:10:00Z,2026,R,Final,Chicago White Sox,Chicago Cubs,8.0,3.0,Rate Field,Regular Season
+824599,2026-05-17,2026-05-17T18:10:00Z,2026,R,Final,Chicago White Sox,Chicago Cubs,9.0,8.0,Rate Field,Regular Season
+824598,2026-05-25,2026-05-25T18:10:00Z,2026,R,Final,Chicago White Sox,Minnesota Twins,3.0,1.0,Rate Field,Regular Season
+824597,2026-05-26,2026-05-26T23:40:00Z,2026,R,Final,Chicago White Sox,Minnesota Twins,3.0,5.0,Rate Field,Regular Season
+824596,2026-05-27,2026-05-27T23:40:00Z,2026,R,Final,Chicago White Sox,Minnesota Twins,15.0,2.0,Rate Field,Regular Season
+824595,2026-05-28,2026-05-28T18:10:00Z,2026,R,Final,Chicago White Sox,Minnesota Twins,6.0,2.0,Rate Field,Regular Season
+824594,2026-05-29,2026-05-29T23:40:00Z,2026,R,Final,Chicago White Sox,Detroit Tigers,4.0,3.0,Rate Field,Regular Season
+824593,2026-05-30,2026-05-30T18:10:00Z,2026,R,Final,Chicago White Sox,Detroit Tigers,7.0,1.0,Rate Field,Regular Season
+824592,2026-05-31,2026-05-31T18:10:00Z,2026,R,Final,Chicago White Sox,Detroit Tigers,2.0,1.0,Rate Field,Regular Season
+824591,2026-06-09,2026-06-09T23:40:00Z,2026,R,Final,Chicago White Sox,Atlanta Braves,6.0,5.0,Rate Field,Regular Season
+824590,2026-06-10,2026-06-10T23:40:00Z,2026,R,Final,Chicago White Sox,Atlanta Braves,2.0,1.0,Rate Field,Regular Season
+824589,2026-06-11,2026-06-11T23:40:00Z,2026,R,Postponed,Chicago White Sox,Atlanta Braves,,,Rate Field,Regular Season
+824588,2026-06-12,2026-06-12T23:40:00Z,2026,R,Final,Chicago White Sox,Los Angeles Dodgers,8.0,2.0,Rate Field,Regular Season
+824587,2026-06-13,2026-06-13T20:10:00Z,2026,R,Final,Chicago White Sox,Los Angeles Dodgers,1.0,7.0,Rate Field,Regular Season
+824586,2026-06-14,2026-06-14T18:10:00Z,2026,R,Final,Chicago White Sox,Los Angeles Dodgers,6.0,4.0,Rate Field,Regular Season
+824585,2026-06-22,2026-06-22T23:40:00Z,2026,R,Final,Chicago White Sox,Cleveland Guardians,6.0,5.0,Rate Field,Regular Season
+824584,2026-06-23,2026-06-23T23:40:00Z,2026,R,Final,Chicago White Sox,Cleveland Guardians,2.0,1.0,Rate Field,Regular Season
+824583,2026-06-24,2026-06-24T18:10:00Z,2026,R,Final,Chicago White Sox,Cleveland Guardians,3.0,4.0,Rate Field,Regular Season
+824582,2026-06-26,2026-06-26T23:40:00Z,2026,R,Final,Chicago White Sox,Kansas City Royals,22.0,1.0,Rate Field,Regular Season
+824581,2026-06-27,2026-06-27T20:10:00Z,2026,R,Final,Chicago White Sox,Kansas City Royals,2.0,1.0,Rate Field,Regular Season
+824580,2026-06-28,2026-06-28T18:10:00Z,2026,R,Final,Chicago White Sox,Kansas City Royals,4.0,5.0,Rate Field,Regular Season
+824579,2026-07-07,2026-07-07T23:40:00Z,2026,R,Final,Chicago White Sox,Boston Red Sox,1.0,8.0,Rate Field,Regular Season
+824578,2026-07-08,2026-07-08T23:40:00Z,2026,R,Final,Chicago White Sox,Boston Red Sox,0.0,5.0,Rate Field,Regular Season
+824577,2026-07-09,2026-07-09T18:10:00Z,2026,R,Final,Chicago White Sox,Boston Red Sox,1.0,2.0,Rate Field,Regular Season
+824575,2026-07-10,2026-07-10T23:40:00Z,2026,R,Final,Chicago White Sox,Athletics,14.0,1.0,Rate Field,Regular Season
+824576,2026-07-11,2026-07-11T18:10:00Z,2026,R,Final,Chicago White Sox,Athletics,1.0,0.0,Rate Field,Regular Season
+824574,2026-07-12,2026-07-12T18:10:00Z,2026,R,Final,Chicago White Sox,Athletics,9.0,1.0,Rate Field,Regular Season
+824573,2026-07-24,2026-07-24T23:40:00Z,2026,R,Final,Chicago White Sox,Houston Astros,5.0,9.0,Rate Field,Regular Season
+824571,2026-07-25,2026-07-25T23:10:00Z,2026,R,Final,Chicago White Sox,Houston Astros,1.0,4.0,Rate Field,Regular Season
+824572,2026-07-26,2026-07-26T18:10:00Z,2026,R,Final,Chicago White Sox,Houston Astros,12.0,3.0,Rate Field,Regular Season
+824570,2026-07-27,2026-07-27T23:40:00Z,2026,R,Final,Chicago White Sox,New York Yankees,5.0,9.0,Rate Field,Regular Season
+824569,2026-07-28,2026-07-28T23:40:00Z,2026,R,Final,Chicago White Sox,New York Yankees,2.0,3.0,Rate Field,Regular Season
+824567,2026-07-29,2026-07-29T23:40:00Z,2026,R,Final,Chicago White Sox,New York Yankees,6.0,5.0,Rate Field,Regular Season
+824568,2026-07-30,2026-07-30T18:10:00Z,2026,R,Final,Chicago White Sox,New York Yankees,2.0,1.0,Rate Field,Regular Season
+824566,2026-08-07,2026-08-07T23:40:00Z,2026,R,Final,Chicago White Sox,Cleveland Guardians,2.0,8.0,Rate Field,Regular Season
+824565,2026-08-08,2026-08-08T23:15:00Z,2026,R,Final,Chicago White Sox,Cleveland Guardians,6.0,3.0,Rate Field,Regular Season
+824564,2026-08-09,2026-08-09T18:10:00Z,2026,R,Final,Chicago White Sox,Cleveland Guardians,5.0,3.0,Rate Field,Regular Season
+824563,2026-08-11,2026-08-11T23:40:00Z,2026,R,Final,Chicago White Sox,Cincinnati Reds,4.0,5.0,Rate Field,Regular Season
+824562,2026-08-12,2026-08-12T23:40:00Z,2026,R,Final,Chicago White Sox,Cincinnati Reds,5.0,0.0,Rate Field,Regular Season
+824561,2026-08-13,2026-08-13T17:10:00Z,2026,R,Final,Chicago White Sox,Cincinnati Reds,8.0,9.0,Rate Field,Regular Season
+824589,2026-08-20,2026-08-20T18:10:00Z,2026,R,Final,Chicago White Sox,Atlanta Braves,0.0,2.0,Rate Field,Regular Season
+824559,2026-08-21,2026-08-21T23:40:00Z,2026,R,Final,Chicago White Sox,New York Mets,6.0,4.0,Rate Field,Regular Season
+824560,2026-08-22,2026-08-22T23:10:00Z,2026,R,Final,Chicago White Sox,New York Mets,5.0,10.0,Rate Field,Regular Season
+824558,2026-08-23,2026-08-23T18:10:00Z,2026,R,Final,Chicago White Sox,New York Mets,2.0,1.0,Rate Field,Regular Season
+824557,2026-08-24,2026-08-24T23:40:00Z,2026,R,Final,Chicago White Sox,Texas Rangers,2.0,11.0,Rate Field,Regular Season
+824556,2026-08-25,2026-08-25T23:40:00Z,2026,R,Final,Chicago White Sox,Texas Rangers,11.0,7.0,Rate Field,Regular Season
+824555,2026-08-26,2026-08-26T23:40:00Z,2026,R,Final,Chicago White Sox,Texas Rangers,10.0,4.0,Rate Field,Regular Season
+824554,2026-09-04,2026-09-04T23:40:00Z,2026,R,Final,Chicago White Sox,Minnesota Twins,4.0,1.0,Rate Field,Regular Season
+824553,2026-09-05,2026-09-05T23:10:00Z,2026,R,Final,Chicago White Sox,Minnesota Twins,4.0,6.0,Rate Field,Regular Season
+824552,2026-09-06,2026-09-06T22:20:00Z,2026,R,Final,Chicago White Sox,Minnesota Twins,10.0,1.0,Rate Field,Regular Season
+824551,2026-09-08,2026-09-08T23:40:00Z,2026,R,Final,Chicago White Sox,Pittsburgh Pirates,3.0,9.0,Rate Field,Regular Season
+824549,2026-09-09,2026-09-09T23:40:00Z,2026,R,Final,Chicago White Sox,Pittsburgh Pirates,2.0,4.0,Rate Field,Regular Season
+824550,2026-09-10,2026-09-10T23:40:00Z,2026,R,Final,Chicago White Sox,Pittsburgh Pirates,0.0,2.0,Rate Field,Regular Season
+824548,2026-09-17,2026-09-17T23:40:00Z,2026,R,Final,Chicago White Sox,Detroit Tigers,3.0,1.0,Rate Field,Regular Season
+824547,2026-09-18,2026-09-18T23:40:00Z,2026,R,Final,Chicago White Sox,Detroit Tigers,8.0,11.0,Rate Field,Regular Season
+824545,2026-09-19,2026-09-19T18:10:00Z,2026,R,Final,Chicago White Sox,Detroit Tigers,3.0,1.0,Rate Field,Regular Season
+824546,2026-09-20,2026-09-20T18:10:00Z,2026,R,Final,Chicago White Sox,Detroit Tigers,8.0,1.0,Rate Field,Regular Season
+824544,2026-09-25,2026-09-25T23:40:00Z,2026,R,Final,Chicago White Sox,Colorado Rockies,6.0,1.0,Rate Field,Regular Season
+824543,2026-09-26,2026-09-26T23:10:00Z,2026,R,Final,Chicago White Sox,Colorado Rockies,6.0,9.0,Rate Field,Regular Season
+824542,2026-09-27,2026-09-27T19:10:00Z,2026,R,Final,Chicago White Sox,Colorado Rockies,4.0,2.0,Rate Field,Regular Season
+849833,2026-10-07,2026-10-07T20:00:00Z,2026,D,Final,Chicago White Sox,Cleveland Guardians,3.0,9.0,Rate Field,AL Division Series
+849832,2026-10-08,2026-10-09T00:00:00Z,2026,D,Final,Chicago White Sox,Cleveland Guardians,5.0,9.0,Rate Field,AL Division Series

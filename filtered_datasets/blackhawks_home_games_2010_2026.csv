@@ -1,0 +1,742 @@
+game_type,game_date,game_time,home_team_abbr,away_team_abbr,home_team_name,away_team_name,home_score,away_score
+PR,2009-09-19,2009-09-20T00:30:00Z,CHI,WSH,Chicago Blackhawks,Washington Capitals,3,2
+PR,2009-09-25,2009-09-26T00:30:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,3,2
+R,2009-10-02,2009-10-02T16:00:00Z,CHI,FLA,Chicago Blackhawks,Florida Panthers,3,2
+R,2009-10-10,2009-10-11T00:30:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,3,2
+R,2009-10-12,2009-10-13T00:00:00Z,CHI,CGY,Chicago Blackhawks,Calgary Flames,3,2
+R,2009-10-14,2009-10-15T00:30:00Z,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,3,2
+R,2009-10-17,2009-10-18T00:30:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,3,2
+R,2009-10-21,2009-10-22T00:30:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,3,2
+R,2009-10-24,2009-10-25T00:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,3,2
+R,2009-10-26,2009-10-27T00:00:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,3,2
+R,2009-10-30,2009-10-31T00:30:00Z,CHI,MTL,Chicago Blackhawks,Montréal Canadiens,3,2
+R,2009-11-09,2009-11-10T01:00:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,3,2
+R,2009-11-11,2009-11-12T01:30:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,3,2
+R,2009-11-13,2009-11-14T01:30:00Z,CHI,TOR,Chicago Blackhawks,Toronto Maple Leafs,3,2
+R,2009-11-15,2009-11-16T00:00:00Z,CHI,SJS,Chicago Blackhawks,San Jose Sharks,3,2
+R,2009-12-01,2009-12-02T01:00:00Z,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,3,2
+R,2009-12-04,2009-12-05T01:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,3,2
+R,2009-12-09,2009-12-10T01:30:00Z,CHI,NYR,Chicago Blackhawks,New York Rangers,3,2
+R,2009-12-13,2009-12-14T00:00:00Z,CHI,TBL,Chicago Blackhawks,Tampa Bay Lightning,3,2
+R,2009-12-16,2009-12-17T01:30:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,3,2
+R,2009-12-18,2009-12-19T01:30:00Z,CHI,BOS,Chicago Blackhawks,Boston Bruins,3,2
+R,2009-12-20,2009-12-21T00:00:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,3,2
+R,2009-12-22,2009-12-23T01:00:00Z,CHI,SJS,Chicago Blackhawks,San Jose Sharks,3,2
+R,2009-12-27,2009-12-28T00:00:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,3,2
+R,2009-12-31,2010-01-01T01:30:00Z,CHI,NJD,Chicago Blackhawks,New Jersey Devils,3,2
+R,2010-01-03,2010-01-04T00:00:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,3,2
+R,2010-01-05,2010-01-06T01:00:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,3,2
+R,2010-01-10,2010-01-11T00:00:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,3,2
+R,2010-01-14,2010-01-15T01:30:00Z,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,3,2
+R,2010-02-03,2010-02-04T01:30:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,3,2
+R,2010-02-05,2010-02-06T01:30:00Z,CHI,PHX,Chicago Blackhawks,Phoenix Coyotes,3,2
+R,2010-02-09,2010-02-10T01:30:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,3,2
+R,2010-02-13,2010-02-14T01:30:00Z,CHI,ATL,Chicago Blackhawks,Atlanta Thrashers,3,2
+R,2010-03-03,2010-03-04T01:30:00Z,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,3,2
+R,2010-03-05,2010-03-06T01:30:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,3,2
+R,2010-03-07,2010-03-07T17:30:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,3,2
+R,2010-03-10,2010-03-11T01:30:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,3,2
+R,2010-03-14,2010-03-14T16:30:00Z,CHI,WSH,Chicago Blackhawks,Washington Capitals,3,2
+R,2010-03-23,2010-03-24T00:30:00Z,CHI,PHX,Chicago Blackhawks,Phoenix Coyotes,3,2
+R,2010-03-28,2010-03-28T23:00:00Z,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,3,2
+R,2010-04-04,2010-04-04T19:00:00Z,CHI,CGY,Chicago Blackhawks,Calgary Flames,3,2
+R,2010-04-07,2010-04-08T00:30:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,3,2
+R,2010-04-11,2010-04-11T19:00:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,3,2
+P,2010-04-16,2010-04-17T00:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,3,2
+P,2010-04-18,2010-04-19T00:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,3,2
+P,2010-04-24,2010-04-24T19:00:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,3,2
+P,2010-05-01,2010-05-02T00:00:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,3,2
+P,2010-05-03,2010-05-04T01:00:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,3,2
+P,2010-05-09,2010-05-10T00:00:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,3,2
+P,2010-05-21,2010-05-22T00:00:00Z,CHI,SJS,Chicago Blackhawks,San Jose Sharks,3,2
+P,2010-05-23,2010-05-23T19:00:00Z,CHI,SJS,Chicago Blackhawks,San Jose Sharks,3,2
+P,2010-05-29,2010-05-30T00:00:00Z,CHI,PHI,Chicago Blackhawks,Philadelphia Flyers,3,2
+P,2010-05-31,2010-06-01T00:00:00Z,CHI,PHI,Chicago Blackhawks,Philadelphia Flyers,3,2
+P,2010-06-06,2010-06-07T00:00:00Z,CHI,PHI,Chicago Blackhawks,Philadelphia Flyers,3,2
+PR,2010-09-25,2010-09-26T00:00:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,1,4
+PR,2010-10-01,2010-10-02T00:30:00Z,CHI,PIT,Chicago Blackhawks,Pittsburgh Penguins,1,4
+PR,2010-10-03,2010-10-03T22:00:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,1,4
+R,2010-10-09,2010-10-10T00:30:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,1,4
+R,2010-10-13,2010-10-14T00:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,1,4
+R,2010-10-16,2010-10-17T00:30:00Z,CHI,BUF,Chicago Blackhawks,Buffalo Sabres,1,4
+R,2010-10-18,2010-10-19T00:30:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,1,4
+R,2010-10-20,2010-10-21T01:00:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,1,4
+R,2010-10-23,2010-10-24T00:30:00Z,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,1,4
+R,2010-10-27,2010-10-28T00:30:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,1,4
+R,2010-10-29,2010-10-30T00:30:00Z,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,1,4
+R,2010-11-03,2010-11-04T00:30:00Z,CHI,NJD,Chicago Blackhawks,New Jersey Devils,1,4
+R,2010-11-07,2010-11-08T00:00:00Z,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,1,4
+R,2010-11-10,2010-11-11T01:30:00Z,CHI,PHX,Chicago Blackhawks,Phoenix Coyotes,1,4
+R,2010-11-14,2010-11-15T00:00:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,1,4
+R,2010-11-30,2010-12-01T01:00:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,1,4
+R,2010-12-03,2010-12-04T01:30:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,1,4
+R,2010-12-05,2010-12-06T00:00:00Z,CHI,CGY,Chicago Blackhawks,Calgary Flames,1,4
+R,2010-12-08,2010-12-09T01:30:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,1,4
+R,2010-12-15,2010-12-16T01:30:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,1,4
+R,2010-12-17,2010-12-18T01:30:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,1,4
+R,2010-12-19,2010-12-20T00:00:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,1,4
+R,2010-12-22,2010-12-23T01:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,1,4
+R,2010-12-26,2010-12-27T00:00:00Z,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,1,4
+R,2010-12-30,2010-12-31T01:30:00Z,CHI,SJS,Chicago Blackhawks,San Jose Sharks,1,4
+R,2011-01-05,2011-01-06T01:30:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,1,4
+R,2011-01-07,2011-01-08T01:30:00Z,CHI,OTT,Chicago Blackhawks,Ottawa Senators,1,4
+R,2011-01-09,2011-01-10T00:00:00Z,CHI,NYI,Chicago Blackhawks,New York Islanders,1,4
+R,2011-01-12,2011-01-13T01:30:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,1,4
+R,2011-01-16,2011-01-17T00:00:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,1,4
+R,2011-01-23,2011-01-23T17:30:00Z,CHI,PHI,Chicago Blackhawks,Philadelphia Flyers,1,4
+R,2011-01-25,2011-01-26T01:30:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,1,4
+R,2011-02-16,2011-02-17T01:00:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,1,4
+R,2011-02-18,2011-02-19T01:30:00Z,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,1,4
+R,2011-02-20,2011-02-20T20:30:00Z,CHI,PIT,Chicago Blackhawks,Pittsburgh Penguins,1,4
+R,2011-02-27,2011-02-28T00:00:00Z,CHI,PHX,Chicago Blackhawks,Phoenix Coyotes,1,4
+R,2011-03-02,2011-03-03T02:00:00Z,CHI,CGY,Chicago Blackhawks,Calgary Flames,1,4
+R,2011-03-04,2011-03-05T01:30:00Z,CHI,CAR,Chicago Blackhawks,Carolina Hurricanes,1,4
+R,2011-03-14,2011-03-15T00:00:00Z,CHI,SJS,Chicago Blackhawks,San Jose Sharks,1,4
+R,2011-03-23,2011-03-24T00:30:00Z,CHI,FLA,Chicago Blackhawks,Florida Panthers,1,4
+R,2011-03-26,2011-03-27T00:30:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,1,4
+R,2011-04-03,2011-04-03T23:00:00Z,CHI,TBL,Chicago Blackhawks,Tampa Bay Lightning,1,4
+R,2011-04-06,2011-04-07T00:00:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,1,4
+R,2011-04-10,2011-04-10T16:30:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,1,4
+P,2011-04-17,2011-04-18T00:00:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,1,4
+P,2011-04-19,2011-04-20T00:00:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,1,4
+P,2011-04-24,2011-04-24T23:30:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,1,4
+PR,2011-09-23,2011-09-24T00:00:00Z,CHI,WSH,Chicago Blackhawks,Washington Capitals,4,7
+PR,2011-09-28,2011-09-29T00:30:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,4,7
+PR,2011-09-30,2011-10-01T00:30:00Z,CHI,PIT,Chicago Blackhawks,Pittsburgh Penguins,4,7
+R,2011-10-08,2011-10-09T00:30:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,4,7
+R,2011-10-13,2011-10-14T00:30:00Z,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,4,7
+R,2011-10-15,2011-10-16T00:30:00Z,CHI,BOS,Chicago Blackhawks,Boston Bruins,4,7
+R,2011-10-22,2011-10-23T00:30:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,4,7
+R,2011-10-25,2011-10-26T00:30:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,4,7
+R,2011-10-29,2011-10-30T00:30:00Z,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,4,7
+R,2011-10-31,2011-11-01T00:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,4,7
+R,2011-11-06,2011-11-07T00:00:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,4,7
+R,2011-11-11,2011-11-12T01:30:00Z,CHI,CGY,Chicago Blackhawks,Calgary Flames,4,7
+R,2011-11-13,2011-11-14T00:00:00Z,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,4,7
+R,2011-11-29,2011-11-30T01:30:00Z,CHI,PHX,Chicago Blackhawks,Phoenix Coyotes,4,7
+R,2011-12-02,2011-12-03T01:30:00Z,CHI,NYI,Chicago Blackhawks,New York Islanders,4,7
+R,2011-12-05,2011-12-06T01:00:00Z,CHI,PHX,Chicago Blackhawks,Phoenix Coyotes,4,7
+R,2011-12-11,2011-12-12T00:00:00Z,CHI,SJS,Chicago Blackhawks,San Jose Sharks,4,7
+R,2011-12-16,2011-12-17T01:30:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,4,7
+R,2011-12-18,2011-12-19T00:00:00Z,CHI,CGY,Chicago Blackhawks,Calgary Flames,4,7
+R,2011-12-21,2011-12-22T00:30:00Z,CHI,MTL,Chicago Blackhawks,Montréal Canadiens,4,7
+R,2011-12-26,2011-12-27T01:30:00Z,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,4,7
+R,2011-12-28,2011-12-29T01:30:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,4,7
+R,2011-12-30,2011-12-31T01:30:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,4,7
+R,2012-01-02,2012-01-03T01:30:00Z,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,4,7
+R,2012-01-06,2012-01-07T01:30:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,4,7
+R,2012-01-08,2012-01-09T00:30:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,4,7
+R,2012-01-10,2012-01-11T01:30:00Z,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,4,7
+R,2012-01-12,2012-01-13T01:30:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,4,7
+R,2012-01-15,2012-01-16T00:00:00Z,CHI,SJS,Chicago Blackhawks,San Jose Sharks,4,7
+R,2012-01-18,2012-01-19T00:30:00Z,CHI,BUF,Chicago Blackhawks,Buffalo Sabres,4,7
+R,2012-01-20,2012-01-21T01:30:00Z,CHI,FLA,Chicago Blackhawks,Florida Panthers,4,7
+R,2012-01-24,2012-01-25T01:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,4,7
+R,2012-02-19,2012-02-19T17:30:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,4,7
+R,2012-02-21,2012-02-22T01:00:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,4,7
+R,2012-02-23,2012-02-24T01:30:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,4,7
+R,2012-02-29,2012-03-01T01:00:00Z,CHI,TOR,Chicago Blackhawks,Toronto Maple Leafs,4,7
+R,2012-03-09,2012-03-10T01:30:00Z,CHI,NYR,Chicago Blackhawks,New York Rangers,4,7
+R,2012-03-11,2012-03-12T00:00:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,4,7
+R,2012-03-13,2012-03-14T00:30:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,4,7
+R,2012-03-18,2012-03-18T23:00:00Z,CHI,WSH,Chicago Blackhawks,Washington Capitals,4,7
+R,2012-03-21,2012-03-22T00:00:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,4,7
+R,2012-03-25,2012-03-25T23:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,4,7
+R,2012-03-29,2012-03-30T00:30:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,4,7
+R,2012-04-01,2012-04-01T23:00:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,4,7
+P,2012-04-17,2012-04-18T01:00:00Z,CHI,PHX,Chicago Blackhawks,Phoenix Coyotes,4,7
+P,2012-04-19,2012-04-20T00:00:00Z,CHI,PHX,Chicago Blackhawks,Phoenix Coyotes,4,7
+P,2012-04-23,2012-04-24T01:00:00Z,CHI,PHX,Chicago Blackhawks,Phoenix Coyotes,4,7
+R,2013-01-22,2013-01-23T01:30:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,3,7
+R,2013-01-27,2013-01-28T00:00:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,3,7
+R,2013-02-12,2013-02-13T01:30:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,3,7
+R,2013-02-15,2013-02-16T01:30:00Z,CHI,SJS,Chicago Blackhawks,San Jose Sharks,3,7
+R,2013-02-17,2013-02-17T20:30:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,3,7
+R,2013-02-19,2013-02-20T01:30:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,3,7
+R,2013-02-22,2013-02-23T01:30:00Z,CHI,SJS,Chicago Blackhawks,San Jose Sharks,3,7
+R,2013-02-24,2013-02-25T00:00:00Z,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,3,7
+R,2013-02-25,2013-02-26T01:30:00Z,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,3,7
+R,2013-03-01,2013-03-02T01:30:00Z,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,3,7
+R,2013-03-05,2013-03-06T01:30:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,3,7
+R,2013-03-06,2013-03-07T01:00:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,3,7
+R,2013-03-10,2013-03-10T23:00:00Z,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,3,7
+R,2013-03-25,2013-03-26T00:00:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,3,7
+R,2013-03-26,2013-03-27T00:30:00Z,CHI,CGY,Chicago Blackhawks,Calgary Flames,3,7
+R,2013-03-29,2013-03-30T00:30:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,3,7
+R,2013-04-01,2013-04-02T00:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,3,7
+R,2013-04-04,2013-04-05T00:30:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,3,7
+R,2013-04-07,2013-04-07T23:00:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,3,7
+R,2013-04-12,2013-04-13T00:30:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,3,7
+R,2013-04-15,2013-04-16T00:00:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,3,7
+R,2013-04-19,2013-04-20T00:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,3,7
+R,2013-04-20,2013-04-21T00:30:00Z,CHI,PHX,Chicago Blackhawks,Phoenix Coyotes,3,7
+R,2013-04-26,2013-04-27T00:30:00Z,CHI,CGY,Chicago Blackhawks,Calgary Flames,3,7
+P,2013-04-30,2013-05-01T00:00:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,3,7
+P,2013-05-03,2013-05-04T01:30:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,3,7
+P,2013-05-09,2013-05-10T01:30:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,3,7
+P,2013-05-15,2013-05-16T00:00:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,3,7
+P,2013-05-18,2013-05-18T17:00:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,3,7
+P,2013-05-25,2013-05-26T00:00:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,3,7
+P,2013-05-29,2013-05-30T00:00:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,3,7
+P,2013-06-01,2013-06-01T21:00:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,3,7
+P,2013-06-02,2013-06-03T00:00:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,3,7
+P,2013-06-08,2013-06-09T00:00:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,3,7
+P,2013-06-12,2013-06-13T00:00:00Z,CHI,BOS,Chicago Blackhawks,Boston Bruins,3,7
+P,2013-06-15,2013-06-16T00:00:00Z,CHI,BOS,Chicago Blackhawks,Boston Bruins,3,7
+P,2013-06-22,2013-06-23T00:00:00Z,CHI,BOS,Chicago Blackhawks,Boston Bruins,3,7
+R,2013-10-01,2013-10-02T00:00:00Z,CHI,WSH,Chicago Blackhawks,Washington Capitals,6,4
+R,2013-10-05,2013-10-06T00:00:00Z,CHI,TBL,Chicago Blackhawks,Tampa Bay Lightning,2,3
+R,2013-10-11,2013-10-12T00:00:00Z,CHI,NYI,Chicago Blackhawks,New York Islanders,3,2
+R,2013-10-12,2013-10-13T00:00:00Z,CHI,BUF,Chicago Blackhawks,Buffalo Sabres,2,1
+R,2013-10-17,2013-10-18T00:00:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,2,3
+R,2013-10-19,2013-10-19T23:00:00Z,CHI,TOR,Chicago Blackhawks,Toronto Maple Leafs,3,1
+R,2013-10-26,2013-10-27T00:00:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,3,5
+R,2013-10-29,2013-10-30T00:00:00Z,CHI,OTT,Chicago Blackhawks,Ottawa Senators,6,5
+R,2013-11-03,2013-11-04T00:30:00Z,CHI,CGY,Chicago Blackhawks,Calgary Flames,2,3
+R,2013-11-06,2013-11-07T01:00:00Z,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,4,1
+R,2013-11-10,2013-11-11T00:30:00Z,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,5,4
+R,2013-11-14,2013-11-15T01:00:00Z,CHI,PHX,Chicago Blackhawks,Phoenix Coyotes,5,4
+R,2013-11-17,2013-11-18T00:00:00Z,CHI,SJS,Chicago Blackhawks,San Jose Sharks,5,1
+R,2013-12-03,2013-12-04T01:00:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,3,4
+R,2013-12-06,2013-12-07T01:00:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,2,3
+R,2013-12-08,2013-12-09T00:00:00Z,CHI,FLA,Chicago Blackhawks,Florida Panthers,6,2
+R,2013-12-11,2013-12-12T01:00:00Z,CHI,PHI,Chicago Blackhawks,Philadelphia Flyers,7,2
+R,2013-12-15,2013-12-16T00:00:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,3,1
+R,2013-12-20,2013-12-21T01:00:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,2,3
+R,2013-12-23,2013-12-24T01:00:00Z,CHI,NJD,Chicago Blackhawks,New Jersey Devils,5,2
+R,2013-12-27,2013-12-28T01:00:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,7,2
+R,2013-12-30,2013-12-31T01:00:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,1,0
+R,2014-01-05,2014-01-06T01:00:00Z,CHI,SJS,Chicago Blackhawks,San Jose Sharks,2,3
+R,2014-01-08,2014-01-09T01:00:00Z,CHI,NYR,Chicago Blackhawks,New York Rangers,2,3
+R,2014-01-12,2014-01-13T00:00:00Z,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,5,3
+R,2014-01-14,2014-01-15T01:00:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,2,3
+R,2014-01-17,2014-01-18T01:00:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,4,2
+R,2014-01-19,2014-01-19T17:30:00Z,CHI,BOS,Chicago Blackhawks,Boston Bruins,3,2
+R,2014-01-26,2014-01-27T00:00:00Z,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,1,3
+R,2014-03-01,2014-03-02T01:00:00Z,CHI,PIT,Chicago Blackhawks,Pittsburgh Penguins,5,1
+R,2014-03-04,2014-03-05T01:00:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,2,4
+R,2014-03-06,2014-03-07T01:00:00Z,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,6,1
+R,2014-03-14,2014-03-15T00:00:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,2,3
+R,2014-03-16,2014-03-16T23:30:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,4,1
+R,2014-03-19,2014-03-20T00:00:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,4,0
+R,2014-03-21,2014-03-22T00:00:00Z,CHI,CAR,Chicago Blackhawks,Carolina Hurricanes,3,2
+R,2014-03-23,2014-03-23T23:00:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,0,2
+R,2014-03-25,2014-03-26T00:00:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,4,2
+R,2014-04-03,2014-04-04T00:00:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,3,2
+R,2014-04-06,2014-04-06T16:30:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,4,2
+R,2014-04-09,2014-04-09T23:30:00Z,CHI,MTL,Chicago Blackhawks,Montréal Canadiens,3,2
+P,2014-04-22,2014-04-22T00:30:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,2,0
+P,2014-04-24,2014-04-24T01:30:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,4,3
+P,2014-04-27,2014-04-27T19:00:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,5,1
+P,2014-05-03,2014-05-03T01:30:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,5,2
+P,2014-05-04,2014-05-04T19:00:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,4,1
+P,2014-05-12,2014-05-12T01:00:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,2,1
+P,2014-05-18,2014-05-18T19:00:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,3,1
+P,2014-05-22,2014-05-22T00:00:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,2,6
+P,2014-05-29,2014-05-29T00:00:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,5,4
+P,2014-06-02,2014-06-02T00:00:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,4,5
+R,2014-10-11,2014-10-12T00:30:00Z,CHI,BUF,Chicago Blackhawks,Buffalo Sabres,6,2
+R,2014-10-15,2014-10-16T00:00:00Z,CHI,CGY,Chicago Blackhawks,Calgary Flames,1,2
+R,2014-10-18,2014-10-19T00:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,2,1
+R,2014-10-21,2014-10-22T00:30:00Z,CHI,PHI,Chicago Blackhawks,Philadelphia Flyers,4,0
+R,2014-10-26,2014-10-26T23:00:00Z,CHI,OTT,Chicago Blackhawks,Ottawa Senators,2,1
+R,2014-10-28,2014-10-29T00:30:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,0,1
+R,2014-11-02,2014-11-03T02:00:00Z,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,0,1
+R,2014-11-07,2014-11-08T01:30:00Z,CHI,WSH,Chicago Blackhawks,Washington Capitals,2,3
+R,2014-11-09,2014-11-10T00:00:00Z,CHI,SJS,Chicago Blackhawks,San Jose Sharks,5,2
+R,2014-11-11,2014-11-12T01:30:00Z,CHI,TBL,Chicago Blackhawks,Tampa Bay Lightning,3,2
+R,2014-11-16,2014-11-17T00:00:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,6,2
+R,2014-12-03,2014-12-04T01:00:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,4,1
+R,2014-12-05,2014-12-06T01:30:00Z,CHI,MTL,Chicago Blackhawks,Montréal Canadiens,4,3
+R,2014-12-14,2014-12-15T01:00:00Z,CHI,CGY,Chicago Blackhawks,Calgary Flames,2,1
+R,2014-12-16,2014-12-17T01:30:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,5,3
+R,2014-12-21,2014-12-22T00:00:00Z,CHI,TOR,Chicago Blackhawks,Toronto Maple Leafs,4,0
+R,2014-12-23,2014-12-24T01:30:00Z,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,1,5
+R,2014-12-29,2014-12-30T01:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,5,4
+R,2015-01-04,2015-01-05T01:00:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,5,4
+R,2015-01-06,2015-01-07T01:30:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,0,2
+R,2015-01-11,2015-01-12T01:00:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,4,1
+R,2015-01-16,2015-01-17T01:30:00Z,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,2,4
+R,2015-01-18,2015-01-18T23:00:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,3,6
+R,2015-01-20,2015-01-21T01:30:00Z,CHI,ARI,Chicago Blackhawks,Arizona Coyotes,6,1
+R,2015-02-09,2015-02-10T01:30:00Z,CHI,ARI,Chicago Blackhawks,Arizona Coyotes,2,3
+R,2015-02-11,2015-02-12T01:00:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,4,5
+R,2015-02-13,2015-02-14T01:30:00Z,CHI,NJD,Chicago Blackhawks,New Jersey Devils,3,1
+R,2015-02-15,2015-02-15T17:30:00Z,CHI,PIT,Chicago Blackhawks,Pittsburgh Penguins,2,1
+R,2015-02-18,2015-02-19T00:30:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,2,3
+R,2015-02-20,2015-02-21T01:30:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,1,4
+R,2015-02-22,2015-02-22T20:30:00Z,CHI,BOS,Chicago Blackhawks,Boston Bruins,2,6
+R,2015-02-24,2015-02-25T01:30:00Z,CHI,FLA,Chicago Blackhawks,Florida Panthers,3,2
+R,2015-03-02,2015-03-03T01:30:00Z,CHI,CAR,Chicago Blackhawks,Carolina Hurricanes,5,2
+R,2015-03-06,2015-03-07T01:30:00Z,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,2,1
+R,2015-03-08,2015-03-08T23:30:00Z,CHI,NYR,Chicago Blackhawks,New York Rangers,0,1
+R,2015-03-17,2015-03-18T00:30:00Z,CHI,NYI,Chicago Blackhawks,New York Islanders,4,1
+R,2015-03-27,2015-03-28T00:30:00Z,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,2,5
+R,2015-03-30,2015-03-31T00:30:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,4,1
+R,2015-04-02,2015-04-03T00:30:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,3,1
+R,2015-04-05,2015-04-05T23:30:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,1,2
+R,2015-04-07,2015-04-08T00:30:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,1,2
+P,2015-04-19,2015-04-19T19:00:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,4,2
+P,2015-04-22,2015-04-22T01:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,3,2
+P,2015-04-26,2015-04-26T00:00:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,4,3
+P,2015-05-02,2015-05-02T01:30:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,4,3
+P,2015-05-04,2015-05-04T00:30:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,4,1
+P,2015-05-22,2015-05-22T00:00:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,1,2
+P,2015-05-24,2015-05-24T00:00:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,5,4
+P,2015-05-28,2015-05-28T00:00:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,5,2
+P,2015-06-09,2015-06-09T00:00:00Z,CHI,TBL,Chicago Blackhawks,Tampa Bay Lightning,2,3
+P,2015-06-11,2015-06-11T00:00:00Z,CHI,TBL,Chicago Blackhawks,Tampa Bay Lightning,2,1
+P,2015-06-16,2015-06-16T00:00:00Z,CHI,TBL,Chicago Blackhawks,Tampa Bay Lightning,2,0
+R,2015-10-07,2015-10-08T00:00:00Z,CHI,NYR,Chicago Blackhawks,New York Rangers,2,3
+R,2015-10-10,2015-10-11T00:30:00Z,CHI,NYI,Chicago Blackhawks,New York Islanders,4,1
+R,2015-10-17,2015-10-18T00:30:00Z,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,4,1
+R,2015-10-22,2015-10-23T00:30:00Z,CHI,FLA,Chicago Blackhawks,Florida Panthers,3,2
+R,2015-10-24,2015-10-25T00:30:00Z,CHI,TBL,Chicago Blackhawks,Tampa Bay Lightning,1,0
+R,2015-10-26,2015-10-27T00:30:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,1,0
+R,2015-11-02,2015-11-03T01:30:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,4,2
+R,2015-11-04,2015-11-05T01:00:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,5,6
+R,2015-11-08,2015-11-09T01:00:00Z,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,4,2
+R,2015-11-12,2015-11-13T01:30:00Z,CHI,NJD,Chicago Blackhawks,New Jersey Devils,2,3
+R,2015-11-15,2015-11-16T01:30:00Z,CHI,CGY,Chicago Blackhawks,Calgary Flames,4,1
+R,2015-12-01,2015-12-02T01:00:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,1,2
+R,2015-12-06,2015-12-06T22:00:00Z,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,3,1
+R,2015-12-08,2015-12-09T01:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,4,1
+R,2015-12-11,2015-12-12T01:30:00Z,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,2,0
+R,2015-12-13,2015-12-14T00:00:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,4,0
+R,2015-12-15,2015-12-16T01:30:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,0,3
+R,2015-12-17,2015-12-18T01:30:00Z,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,4,0
+R,2015-12-20,2015-12-21T00:00:00Z,CHI,SJS,Chicago Blackhawks,San Jose Sharks,4,3
+R,2015-12-27,2015-12-28T00:00:00Z,CHI,CAR,Chicago Blackhawks,Carolina Hurricanes,1,2
+R,2016-01-03,2016-01-04T00:00:00Z,CHI,OTT,Chicago Blackhawks,Ottawa Senators,3,0
+R,2016-01-06,2016-01-07T01:00:00Z,CHI,PIT,Chicago Blackhawks,Pittsburgh Penguins,3,1
+R,2016-01-08,2016-01-09T01:30:00Z,CHI,BUF,Chicago Blackhawks,Buffalo Sabres,3,1
+R,2016-01-10,2016-01-11T00:00:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,6,3
+R,2016-01-12,2016-01-13T01:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,3,2
+R,2016-01-17,2016-01-18T00:00:00Z,CHI,MTL,Chicago Blackhawks,Montréal Canadiens,5,2
+R,2016-01-24,2016-01-25T00:00:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,2,0
+R,2016-02-09,2016-02-10T01:30:00Z,CHI,SJS,Chicago Blackhawks,San Jose Sharks,0,2
+R,2016-02-11,2016-02-12T01:30:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,2,4
+R,2016-02-13,2016-02-14T01:30:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,2,3
+R,2016-02-15,2016-02-16T01:30:00Z,CHI,TOR,Chicago Blackhawks,Toronto Maple Leafs,7,2
+R,2016-02-25,2016-02-26T01:00:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,1,3
+R,2016-02-28,2016-02-28T17:30:00Z,CHI,WSH,Chicago Blackhawks,Washington Capitals,3,2
+R,2016-03-06,2016-03-06T22:00:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,4,1
+R,2016-03-14,2016-03-15T00:00:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,0,5
+R,2016-03-16,2016-03-17T00:00:00Z,CHI,PHI,Chicago Blackhawks,Philadelphia Flyers,2,3
+R,2016-03-20,2016-03-21T00:30:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,2,3
+R,2016-03-22,2016-03-23T00:30:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,2,6
+R,2016-04-03,2016-04-03T16:30:00Z,CHI,BOS,Chicago Blackhawks,Boston Bruins,6,4
+R,2016-04-05,2016-04-06T00:30:00Z,CHI,ARI,Chicago Blackhawks,Arizona Coyotes,6,2
+R,2016-04-07,2016-04-08T00:30:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,1,2
+P,2016-04-17,2016-04-17T19:00:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,2,3
+P,2016-04-20,2016-04-20T01:30:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,3,4
+P,2016-04-24,2016-04-24T00:00:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,6,3
+R,2016-10-12,2016-10-13T00:00:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,2,5
+R,2016-10-15,2016-10-16T00:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,5,3
+R,2016-10-18,2016-10-19T00:30:00Z,CHI,PHI,Chicago Blackhawks,Philadelphia Flyers,7,4
+R,2016-10-22,2016-10-22T23:00:00Z,CHI,TOR,Chicago Blackhawks,Toronto Maple Leafs,5,4
+R,2016-10-24,2016-10-25T00:30:00Z,CHI,CGY,Chicago Blackhawks,Calgary Flames,2,3
+R,2016-10-30,2016-10-30T23:00:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,3,0
+R,2016-11-01,2016-11-02T00:30:00Z,CHI,CGY,Chicago Blackhawks,Calgary Flames,5,1
+R,2016-11-03,2016-11-04T00:30:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,4,0
+R,2016-11-06,2016-11-07T00:00:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,4,3
+R,2016-11-11,2016-11-12T01:30:00Z,CHI,WSH,Chicago Blackhawks,Washington Capitals,2,3
+R,2016-11-13,2016-11-14T00:00:00Z,CHI,MTL,Chicago Blackhawks,Montréal Canadiens,3,2
+R,2016-11-29,2016-11-30T01:30:00Z,CHI,FLA,Chicago Blackhawks,Florida Panthers,2,1
+R,2016-12-01,2016-12-02T01:30:00Z,CHI,NJD,Chicago Blackhawks,New Jersey Devils,4,3
+R,2016-12-04,2016-12-05T00:00:00Z,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,1,2
+R,2016-12-06,2016-12-07T01:30:00Z,CHI,ARI,Chicago Blackhawks,Arizona Coyotes,4,0
+R,2016-12-09,2016-12-10T01:30:00Z,CHI,NYR,Chicago Blackhawks,New York Rangers,0,1
+R,2016-12-11,2016-12-12T00:00:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,3,1
+R,2016-12-18,2016-12-19T00:00:00Z,CHI,SJS,Chicago Blackhawks,San Jose Sharks,4,1
+R,2016-12-20,2016-12-21T01:30:00Z,CHI,OTT,Chicago Blackhawks,Ottawa Senators,3,4
+R,2016-12-23,2016-12-24T01:30:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,1,2
+R,2016-12-27,2016-12-28T01:30:00Z,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,1,3
+R,2017-01-05,2017-01-06T01:30:00Z,CHI,BUF,Chicago Blackhawks,Buffalo Sabres,4,3
+R,2017-01-06,2017-01-07T01:30:00Z,CHI,CAR,Chicago Blackhawks,Carolina Hurricanes,2,1
+R,2017-01-08,2017-01-09T00:00:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,5,2
+R,2017-01-10,2017-01-11T01:30:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,4,3
+R,2017-01-15,2017-01-16T00:00:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,2,3
+R,2017-01-22,2017-01-23T00:30:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,4,2
+R,2017-01-24,2017-01-25T01:30:00Z,CHI,TBL,Chicago Blackhawks,Tampa Bay Lightning,2,5
+R,2017-01-26,2017-01-27T01:30:00Z,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,3,5
+R,2017-02-18,2017-02-19T00:00:00Z,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,1,3
+R,2017-02-23,2017-02-24T01:30:00Z,CHI,ARI,Chicago Blackhawks,Arizona Coyotes,6,3
+R,2017-02-26,2017-02-27T00:30:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,4,2
+R,2017-03-01,2017-03-02T01:00:00Z,CHI,PIT,Chicago Blackhawks,Pittsburgh Penguins,4,1
+R,2017-03-03,2017-03-04T01:30:00Z,CHI,NYI,Chicago Blackhawks,New York Islanders,2,1
+R,2017-03-09,2017-03-10T01:30:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,0,1
+R,2017-03-12,2017-03-12T16:30:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,4,2
+R,2017-03-19,2017-03-19T23:00:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,6,3
+R,2017-03-21,2017-03-22T00:30:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,4,5
+R,2017-03-23,2017-03-24T00:30:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,3,2
+R,2017-03-31,2017-04-01T00:30:00Z,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,3,1
+R,2017-04-02,2017-04-02T16:30:00Z,CHI,BOS,Chicago Blackhawks,Boston Bruins,2,3
+P,2017-04-14,2017-04-14T00:00:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,0,1
+P,2017-04-16,2017-04-16T00:00:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,0,5
+R,2017-10-05,2017-10-06T00:30:00Z,CHI,PIT,Chicago Blackhawks,Pittsburgh Penguins,10,1
+R,2017-10-07,2017-10-08T00:30:00Z,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,5,1
+R,2017-10-12,2017-10-13T00:30:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,2,5
+R,2017-10-14,2017-10-15T00:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,2,1
+R,2017-10-19,2017-10-20T00:30:00Z,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,1,2
+R,2017-10-27,2017-10-28T00:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,1,2
+R,2017-11-01,2017-11-02T00:00:00Z,CHI,PHI,Chicago Blackhawks,Philadelphia Flyers,3,0
+R,2017-11-05,2017-11-06T00:00:00Z,CHI,MTL,Chicago Blackhawks,Montréal Canadiens,0,2
+R,2017-11-12,2017-11-13T00:00:00Z,CHI,NJD,Chicago Blackhawks,New Jersey Devils,5,7
+R,2017-11-15,2017-11-16T01:00:00Z,CHI,NYR,Chicago Blackhawks,New York Rangers,6,3
+R,2017-11-27,2017-11-28T01:30:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,7,3
+R,2017-11-30,2017-12-01T01:30:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,3,4
+R,2017-12-03,2017-12-04T00:00:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,1,3
+R,2017-12-08,2017-12-09T01:30:00Z,CHI,BUF,Chicago Blackhawks,Buffalo Sabres,3,2
+R,2017-12-10,2017-12-11T00:00:00Z,CHI,ARI,Chicago Blackhawks,Arizona Coyotes,3,1
+R,2017-12-12,2017-12-13T01:30:00Z,CHI,FLA,Chicago Blackhawks,Florida Panthers,3,2
+R,2017-12-17,2017-12-18T00:00:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,4,1
+R,2018-01-05,2018-01-06T01:30:00Z,CHI,VGK,Chicago Blackhawks,Vegas Golden Knights,4,5
+R,2018-01-07,2018-01-07T20:00:00Z,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,4,1
+R,2018-01-10,2018-01-11T01:00:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,1,2
+R,2018-01-12,2018-01-13T01:30:00Z,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,2,1
+R,2018-01-14,2018-01-14T17:30:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,0,4
+R,2018-01-20,2018-01-21T01:30:00Z,CHI,NYI,Chicago Blackhawks,New York Islanders,3,7
+R,2018-01-22,2018-01-23T01:30:00Z,CHI,TBL,Chicago Blackhawks,Tampa Bay Lightning,0,2
+R,2018-01-24,2018-01-25T01:00:00Z,CHI,TOR,Chicago Blackhawks,Toronto Maple Leafs,2,3
+R,2018-02-06,2018-02-07T01:30:00Z,CHI,CGY,Chicago Blackhawks,Calgary Flames,2,3
+R,2018-02-08,2018-02-09T01:30:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,2,4
+R,2018-02-15,2018-02-16T01:30:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,2,3
+R,2018-02-17,2018-02-18T01:30:00Z,CHI,WSH,Chicago Blackhawks,Washington Capitals,7,1
+R,2018-02-19,2018-02-20T01:30:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,1,3
+R,2018-02-21,2018-02-22T01:00:00Z,CHI,OTT,Chicago Blackhawks,Ottawa Senators,3,2
+R,2018-02-23,2018-02-24T01:30:00Z,CHI,SJS,Chicago Blackhawks,San Jose Sharks,3,1
+R,2018-03-06,2018-03-07T01:30:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,2,1
+R,2018-03-08,2018-03-09T01:30:00Z,CHI,CAR,Chicago Blackhawks,Carolina Hurricanes,2,3
+R,2018-03-11,2018-03-11T16:30:00Z,CHI,BOS,Chicago Blackhawks,Boston Bruins,3,1
+R,2018-03-18,2018-03-18T23:30:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,4,5
+R,2018-03-20,2018-03-21T00:30:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,1,5
+R,2018-03-22,2018-03-23T00:30:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,2,5
+R,2018-03-26,2018-03-27T00:30:00Z,CHI,SJS,Chicago Blackhawks,San Jose Sharks,3,4
+R,2018-03-29,2018-03-30T00:30:00Z,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,6,2
+R,2018-04-06,2018-04-07T00:30:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,1,4
+PR,2018-09-25,2018-09-26T00:30:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,4,1
+PR,2018-09-27,2018-09-28T00:30:00Z,CHI,OTT,Chicago Blackhawks,Ottawa Senators,4,1
+PR,2018-09-29,2018-09-30T00:00:00Z,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,4,1
+R,2018-10-07,2018-10-07T23:00:00Z,CHI,TOR,Chicago Blackhawks,Toronto Maple Leafs,4,1
+R,2018-10-13,2018-10-14T00:30:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,4,1
+R,2018-10-18,2018-10-19T00:30:00Z,CHI,ARI,Chicago Blackhawks,Arizona Coyotes,4,1
+R,2018-10-21,2018-10-21T23:00:00Z,CHI,TBL,Chicago Blackhawks,Tampa Bay Lightning,4,1
+R,2018-10-23,2018-10-24T00:30:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,4,1
+R,2018-10-25,2018-10-26T00:30:00Z,CHI,NYR,Chicago Blackhawks,New York Rangers,4,1
+R,2018-10-28,2018-10-28T22:00:00Z,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,4,1
+R,2018-11-08,2018-11-09T01:30:00Z,CHI,CAR,Chicago Blackhawks,Carolina Hurricanes,4,1
+R,2018-11-14,2018-11-15T01:00:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,4,1
+R,2018-11-16,2018-11-17T01:30:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,4,1
+R,2018-11-18,2018-11-18T23:00:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,4,1
+R,2018-11-27,2018-11-28T01:00:00Z,CHI,VGK,Chicago Blackhawks,Vegas Golden Knights,4,1
+R,2018-12-02,2018-12-03T00:00:00Z,CHI,CGY,Chicago Blackhawks,Calgary Flames,4,1
+R,2018-12-09,2018-12-09T23:00:00Z,CHI,MTL,Chicago Blackhawks,Montréal Canadiens,4,1
+R,2018-12-12,2018-12-13T01:00:00Z,CHI,PIT,Chicago Blackhawks,Pittsburgh Penguins,4,1
+R,2018-12-14,2018-12-15T01:30:00Z,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,4,1
+R,2018-12-16,2018-12-17T00:00:00Z,CHI,SJS,Chicago Blackhawks,San Jose Sharks,4,1
+R,2018-12-18,2018-12-19T01:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,4,1
+R,2018-12-23,2018-12-24T00:00:00Z,CHI,FLA,Chicago Blackhawks,Florida Panthers,4,1
+R,2018-12-27,2018-12-28T01:30:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,4,1
+R,2019-01-01,2019-01-01T18:00:00Z,CHI,BOS,Chicago Blackhawks,Boston Bruins,4,1
+R,2019-01-07,2019-01-08T01:30:00Z,CHI,CGY,Chicago Blackhawks,Calgary Flames,4,1
+R,2019-01-09,2019-01-10T01:00:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,4,1
+R,2019-01-12,2019-01-13T01:30:00Z,CHI,VGK,Chicago Blackhawks,Vegas Golden Knights,4,1
+R,2019-01-20,2019-01-20T17:30:00Z,CHI,WSH,Chicago Blackhawks,Washington Capitals,4,1
+R,2019-01-22,2019-01-23T01:30:00Z,CHI,NYI,Chicago Blackhawks,New York Islanders,4,1
+R,2019-02-07,2019-02-08T01:30:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,4,1
+R,2019-02-10,2019-02-10T20:00:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,4,1
+R,2019-02-14,2019-02-15T01:30:00Z,CHI,NJD,Chicago Blackhawks,New Jersey Devils,4,1
+R,2019-02-16,2019-02-17T01:30:00Z,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,4,1
+R,2019-02-18,2019-02-19T01:30:00Z,CHI,OTT,Chicago Blackhawks,Ottawa Senators,4,1
+R,2019-02-22,2019-02-23T00:30:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,4,1
+R,2019-02-24,2019-02-24T20:00:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,4,1
+R,2019-03-07,2019-03-08T01:30:00Z,CHI,BUF,Chicago Blackhawks,Buffalo Sabres,4,1
+R,2019-03-11,2019-03-12T00:30:00Z,CHI,ARI,Chicago Blackhawks,Arizona Coyotes,4,1
+R,2019-03-18,2019-03-19T00:30:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,4,1
+R,2019-03-21,2019-03-22T00:30:00Z,CHI,PHI,Chicago Blackhawks,Philadelphia Flyers,4,1
+R,2019-03-24,2019-03-25T00:00:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,4,1
+R,2019-04-01,2019-04-02T00:30:00Z,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,4,1
+R,2019-04-03,2019-04-04T00:00:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,4,1
+R,2019-04-05,2019-04-06T00:30:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,4,1
+PR,2019-09-18,2019-09-19T00:30:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,3,4
+PR,2019-09-21,2019-09-22T00:30:00Z,CHI,BOS,Chicago Blackhawks,Boston Bruins,3,4
+PR,2019-09-25,2019-09-26T00:30:00Z,CHI,WSH,Chicago Blackhawks,Washington Capitals,3,4
+R,2019-10-10,2019-10-11T00:30:00Z,CHI,SJS,Chicago Blackhawks,San Jose Sharks,3,4
+R,2019-10-12,2019-10-12T23:00:00Z,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,3,4
+R,2019-10-14,2019-10-15T00:30:00Z,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,3,4
+R,2019-10-18,2019-10-19T00:30:00Z,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,3,4
+R,2019-10-20,2019-10-20T23:00:00Z,CHI,WSH,Chicago Blackhawks,Washington Capitals,3,4
+R,2019-10-22,2019-10-23T00:30:00Z,CHI,VGK,Chicago Blackhawks,Vegas Golden Knights,3,4
+R,2019-10-24,2019-10-25T00:30:00Z,CHI,PHI,Chicago Blackhawks,Philadelphia Flyers,3,4
+R,2019-10-27,2019-10-27T23:00:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,3,4
+R,2019-11-07,2019-11-08T01:30:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,3,4
+R,2019-11-10,2019-11-11T00:00:00Z,CHI,TOR,Chicago Blackhawks,Toronto Maple Leafs,3,4
+R,2019-11-17,2019-11-18T00:00:00Z,CHI,BUF,Chicago Blackhawks,Buffalo Sabres,3,4
+R,2019-11-19,2019-11-20T01:30:00Z,CHI,CAR,Chicago Blackhawks,Carolina Hurricanes,3,4
+R,2019-11-21,2019-11-22T01:30:00Z,CHI,TBL,Chicago Blackhawks,Tampa Bay Lightning,3,4
+R,2019-11-26,2019-11-27T01:00:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,3,4
+R,2019-11-29,2019-11-29T21:00:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,3,4
+R,2019-12-02,2019-12-03T01:30:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,3,4
+R,2019-12-08,2019-12-09T00:00:00Z,CHI,ARI,Chicago Blackhawks,Arizona Coyotes,3,4
+R,2019-12-15,2019-12-16T00:00:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,3,4
+R,2019-12-18,2019-12-19T01:00:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,3,4
+R,2019-12-23,2019-12-24T01:30:00Z,CHI,NJD,Chicago Blackhawks,New Jersey Devils,3,4
+R,2019-12-27,2019-12-28T01:30:00Z,CHI,NYI,Chicago Blackhawks,New York Islanders,3,4
+R,2020-01-05,2020-01-06T00:30:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,3,4
+R,2020-01-07,2020-01-08T01:30:00Z,CHI,CGY,Chicago Blackhawks,Calgary Flames,3,4
+R,2020-01-09,2020-01-10T01:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,3,4
+R,2020-01-11,2020-01-12T01:30:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,3,4
+R,2020-01-19,2020-01-20T00:00:00Z,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,3,4
+R,2020-01-21,2020-01-22T01:30:00Z,CHI,FLA,Chicago Blackhawks,Florida Panthers,3,4
+R,2020-02-05,2020-02-06T01:00:00Z,CHI,BOS,Chicago Blackhawks,Boston Bruins,3,4
+R,2020-02-19,2020-02-20T01:00:00Z,CHI,NYR,Chicago Blackhawks,New York Rangers,3,4
+R,2020-02-21,2020-02-22T01:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,3,4
+R,2020-03-03,2020-03-04T01:30:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,3,4
+R,2020-03-05,2020-03-06T01:30:00Z,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,3,4
+R,2020-03-08,2020-03-08T23:30:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,3,4
+R,2020-03-11,2020-03-12T00:00:00Z,CHI,SJS,Chicago Blackhawks,San Jose Sharks,3,4
+PR,2020-07-29,2020-07-29T22:30:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,3,4
+P,2020-08-05,2020-08-06T02:30:00Z,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,3,4
+P,2020-08-07,2020-08-07T22:45:00Z,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,3,4
+P,2020-08-15,2020-08-16T00:00:00Z,CHI,VGK,Chicago Blackhawks,Vegas Golden Knights,3,4
+P,2020-08-16,2020-08-16T22:30:00Z,CHI,VGK,Chicago Blackhawks,Vegas Golden Knights,3,4
+R,2021-01-22,2021-01-23T01:00:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,5,2
+R,2021-01-24,2021-01-24T17:30:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,5,2
+R,2021-01-29,2021-01-30T01:00:00Z,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,5,2
+R,2021-01-31,2021-02-01T00:00:00Z,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,5,2
+R,2021-02-02,2021-02-03T01:00:00Z,CHI,CAR,Chicago Blackhawks,Carolina Hurricanes,5,2
+R,2021-02-04,2021-02-05T01:00:00Z,CHI,CAR,Chicago Blackhawks,Carolina Hurricanes,5,2
+R,2021-02-11,2021-02-12T01:00:00Z,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,5,2
+R,2021-02-13,2021-02-14T01:00:00Z,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,5,2
+R,2021-02-27,2021-02-28T01:00:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,5,2
+R,2021-02-28,2021-03-01T00:00:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,5,2
+R,2021-03-04,2021-03-05T01:00:00Z,CHI,TBL,Chicago Blackhawks,Tampa Bay Lightning,5,2
+R,2021-03-05,2021-03-06T01:00:00Z,CHI,TBL,Chicago Blackhawks,Tampa Bay Lightning,5,2
+R,2021-03-07,2021-03-07T19:30:00Z,CHI,TBL,Chicago Blackhawks,Tampa Bay Lightning,5,2
+R,2021-03-23,2021-03-24T00:00:00Z,CHI,FLA,Chicago Blackhawks,Florida Panthers,5,2
+R,2021-03-25,2021-03-26T00:00:00Z,CHI,FLA,Chicago Blackhawks,Florida Panthers,5,2
+R,2021-03-27,2021-03-28T00:00:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,5,2
+R,2021-03-28,2021-03-29T00:00:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,5,2
+R,2021-03-30,2021-03-30T23:30:00Z,CHI,CAR,Chicago Blackhawks,Carolina Hurricanes,5,2
+R,2021-04-01,2021-04-02T00:00:00Z,CHI,CAR,Chicago Blackhawks,Carolina Hurricanes,5,2
+R,2021-04-06,2021-04-07T00:00:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,5,2
+R,2021-04-08,2021-04-09T00:00:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,5,2
+R,2021-04-21,2021-04-21T23:00:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,5,2
+R,2021-04-23,2021-04-24T00:00:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,5,2
+R,2021-04-27,2021-04-28T00:00:00Z,CHI,TBL,Chicago Blackhawks,Tampa Bay Lightning,5,2
+R,2021-04-29,2021-04-30T00:00:00Z,CHI,FLA,Chicago Blackhawks,Florida Panthers,5,2
+R,2021-05-01,2021-05-02T00:00:00Z,CHI,FLA,Chicago Blackhawks,Florida Panthers,5,2
+R,2021-05-09,2021-05-09T23:00:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,5,2
+R,2021-05-10,2021-05-11T00:00:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,5,2
+PR,2021-09-29,2021-09-30T00:30:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,6,3
+PR,2021-10-01,2021-10-02T00:30:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,6,3
+PR,2021-10-09,2021-10-10T00:30:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,6,3
+R,2021-10-19,2021-10-20T00:00:00Z,CHI,NYI,Chicago Blackhawks,New York Islanders,6,3
+R,2021-10-21,2021-10-22T00:30:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,6,3
+R,2021-10-24,2021-10-24T23:00:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,6,3
+R,2021-10-27,2021-10-27T23:30:00Z,CHI,TOR,Chicago Blackhawks,Toronto Maple Leafs,6,3
+R,2021-11-01,2021-11-02T00:00:00Z,CHI,OTT,Chicago Blackhawks,Ottawa Senators,6,3
+R,2021-11-03,2021-11-04T00:30:00Z,CHI,CAR,Chicago Blackhawks,Carolina Hurricanes,6,3
+R,2021-11-07,2021-11-08T00:00:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,6,3
+R,2021-11-09,2021-11-10T01:30:00Z,CHI,PIT,Chicago Blackhawks,Pittsburgh Penguins,6,3
+R,2021-11-12,2021-11-13T01:30:00Z,CHI,ARI,Chicago Blackhawks,Arizona Coyotes,6,3
+R,2021-11-26,2021-11-26T20:30:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,6,3
+R,2021-11-28,2021-11-29T00:00:00Z,CHI,SJS,Chicago Blackhawks,San Jose Sharks,6,3
+R,2021-12-07,2021-12-08T01:30:00Z,CHI,NYR,Chicago Blackhawks,New York Rangers,6,3
+R,2021-12-15,2021-12-16T01:00:00Z,CHI,WSH,Chicago Blackhawks,Washington Capitals,6,3
+R,2021-12-17,2021-12-18T01:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,6,3
+R,2022-01-02,2022-01-03T00:00:00Z,CHI,CGY,Chicago Blackhawks,Calgary Flames,6,3
+R,2022-01-04,2022-01-05T01:30:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,6,3
+R,2022-01-13,2022-01-14T01:30:00Z,CHI,MTL,Chicago Blackhawks,Montréal Canadiens,6,3
+R,2022-01-15,2022-01-16T01:30:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,6,3
+R,2022-01-21,2022-01-22T01:30:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,6,3
+R,2022-01-28,2022-01-29T01:30:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,6,3
+R,2022-01-31,2022-02-01T00:30:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,6,3
+R,2022-02-02,2022-02-03T02:30:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,6,3
+R,2022-02-17,2022-02-18T01:30:00Z,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,6,3
+R,2022-02-18,2022-02-19T01:30:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,6,3
+R,2022-02-20,2022-02-20T20:00:00Z,CHI,FLA,Chicago Blackhawks,Florida Panthers,6,3
+R,2022-02-25,2022-02-26T01:30:00Z,CHI,NJD,Chicago Blackhawks,New Jersey Devils,6,3
+R,2022-02-27,2022-02-27T20:00:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,6,3
+R,2022-03-03,2022-03-04T01:30:00Z,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,6,3
+R,2022-03-06,2022-03-07T00:00:00Z,CHI,TBL,Chicago Blackhawks,Tampa Bay Lightning,6,3
+R,2022-03-08,2022-03-09T01:30:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,6,3
+R,2022-03-15,2022-03-16T00:30:00Z,CHI,BOS,Chicago Blackhawks,Boston Bruins,6,3
+R,2022-03-20,2022-03-20T23:00:00Z,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,6,3
+R,2022-03-28,2022-03-29T00:30:00Z,CHI,BUF,Chicago Blackhawks,Buffalo Sabres,6,3
+R,2022-04-03,2022-04-03T23:00:00Z,CHI,ARI,Chicago Blackhawks,Arizona Coyotes,6,3
+R,2022-04-07,2022-04-08T00:30:00Z,CHI,SEA,Chicago Blackhawks,Seattle Kraken,6,3
+R,2022-04-10,2022-04-10T23:00:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,6,3
+R,2022-04-12,2022-04-13T00:30:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,6,3
+R,2022-04-14,2022-04-15T00:30:00Z,CHI,SJS,Chicago Blackhawks,San Jose Sharks,6,3
+R,2022-04-18,2022-04-19T00:00:00Z,CHI,CGY,Chicago Blackhawks,Calgary Flames,6,3
+R,2022-04-25,2022-04-26T00:00:00Z,CHI,PHI,Chicago Blackhawks,Philadelphia Flyers,6,3
+R,2022-04-27,2022-04-28T00:30:00Z,CHI,VGK,Chicago Blackhawks,Vegas Golden Knights,6,3
+PR,2022-09-27,2022-09-28T00:30:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,2,3
+PR,2022-10-01,2022-10-02T00:30:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,2,3
+PR,2022-10-02,2022-10-02T23:30:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,2,3
+R,2022-10-21,2022-10-22T00:30:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,2,3
+R,2022-10-23,2022-10-23T18:00:00Z,CHI,SEA,Chicago Blackhawks,Seattle Kraken,2,3
+R,2022-10-25,2022-10-26T00:30:00Z,CHI,FLA,Chicago Blackhawks,Florida Panthers,2,3
+R,2022-10-27,2022-10-28T00:30:00Z,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,2,3
+R,2022-10-30,2022-10-30T23:00:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,2,3
+R,2022-11-01,2022-11-02T00:30:00Z,CHI,NYI,Chicago Blackhawks,New York Islanders,2,3
+R,2022-11-03,2022-11-04T00:30:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,2,3
+R,2022-11-14,2022-11-15T01:30:00Z,CHI,CAR,Chicago Blackhawks,Carolina Hurricanes,2,3
+R,2022-11-16,2022-11-17T00:30:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,2,3
+R,2022-11-20,2022-11-21T00:00:00Z,CHI,PIT,Chicago Blackhawks,Pittsburgh Penguins,2,3
+R,2022-11-25,2022-11-25T19:00:00Z,CHI,MTL,Chicago Blackhawks,Montréal Canadiens,2,3
+R,2022-11-27,2022-11-28T00:00:00Z,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,2,3
+R,2022-11-30,2022-12-01T02:30:00Z,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,2,3
+R,2022-12-09,2022-12-10T01:30:00Z,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,2,3
+R,2022-12-13,2022-12-14T02:00:00Z,CHI,WSH,Chicago Blackhawks,Washington Capitals,2,3
+R,2022-12-15,2022-12-16T01:30:00Z,CHI,VGK,Chicago Blackhawks,Vegas Golden Knights,2,3
+R,2022-12-18,2022-12-19T00:30:00Z,CHI,NYR,Chicago Blackhawks,New York Rangers,2,3
+R,2022-12-21,2022-12-22T01:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,2,3
+R,2022-12-23,2022-12-24T01:30:00Z,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,2,3
+R,2023-01-01,2023-01-02T00:00:00Z,CHI,SJS,Chicago Blackhawks,San Jose Sharks,2,3
+R,2023-01-03,2023-01-04T01:30:00Z,CHI,TBL,Chicago Blackhawks,Tampa Bay Lightning,2,3
+R,2023-01-06,2023-01-07T01:30:00Z,CHI,ARI,Chicago Blackhawks,Arizona Coyotes,2,3
+R,2023-01-08,2023-01-09T00:00:00Z,CHI,CGY,Chicago Blackhawks,Calgary Flames,2,3
+R,2023-01-12,2023-01-13T01:30:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,2,3
+R,2023-01-14,2023-01-15T01:00:00Z,CHI,SEA,Chicago Blackhawks,Seattle Kraken,2,3
+R,2023-01-17,2023-01-18T01:30:00Z,CHI,BUF,Chicago Blackhawks,Buffalo Sabres,2,3
+R,2023-01-22,2023-01-23T00:00:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,2,3
+R,2023-02-07,2023-02-08T01:30:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,2,3
+R,2023-02-10,2023-02-11T01:30:00Z,CHI,ARI,Chicago Blackhawks,Arizona Coyotes,2,3
+R,2023-02-19,2023-02-19T23:00:00Z,CHI,TOR,Chicago Blackhawks,Toronto Maple Leafs,2,3
+R,2023-02-21,2023-02-22T01:30:00Z,CHI,VGK,Chicago Blackhawks,Vegas Golden Knights,2,3
+R,2023-03-02,2023-03-03T01:30:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,2,3
+R,2023-03-04,2023-03-05T01:00:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,2,3
+R,2023-03-06,2023-03-07T02:00:00Z,CHI,OTT,Chicago Blackhawks,Ottawa Senators,2,3
+R,2023-03-14,2023-03-15T00:30:00Z,CHI,BOS,Chicago Blackhawks,Boston Bruins,2,3
+R,2023-03-26,2023-03-26T22:00:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,2,3
+R,2023-03-28,2023-03-29T00:30:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,2,3
+R,2023-03-30,2023-03-31T00:30:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,2,3
+R,2023-04-01,2023-04-02T00:00:00Z,CHI,NJD,Chicago Blackhawks,New Jersey Devils,2,3
+R,2023-04-10,2023-04-11T01:00:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,2,3
+R,2023-04-13,2023-04-14T00:30:00Z,CHI,PHI,Chicago Blackhawks,Philadelphia Flyers,2,3
+R,2023-10-21,2023-10-22T00:00:00Z,CHI,VGK,Chicago Blackhawks,Vegas Golden Knights,3,5
+R,2023-10-24,2023-10-25T00:30:00Z,CHI,BOS,Chicago Blackhawks,Boston Bruins,0,3
+R,2023-11-04,2023-11-05T00:00:00Z,CHI,FLA,Chicago Blackhawks,Florida Panthers,5,2
+R,2023-11-05,2023-11-06T00:00:00Z,CHI,NJD,Chicago Blackhawks,New Jersey Devils,2,4
+R,2023-11-16,2023-11-17T01:00:00Z,CHI,TBL,Chicago Blackhawks,Tampa Bay Lightning,2,4
+R,2023-11-19,2023-11-20T00:00:00Z,CHI,BUF,Chicago Blackhawks,Buffalo Sabres,2,3
+R,2023-11-24,2023-11-24T19:00:00Z,CHI,TOR,Chicago Blackhawks,Toronto Maple Leafs,4,3
+R,2023-11-26,2023-11-26T19:00:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,2,4
+R,2023-11-28,2023-11-29T01:30:00Z,CHI,SEA,Chicago Blackhawks,Seattle Kraken,4,3
+R,2023-12-05,2023-12-06T01:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,3,4
+R,2023-12-07,2023-12-08T01:30:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,1,0
+R,2023-12-09,2023-12-10T01:00:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,3,1
+R,2023-12-10,2023-12-11T00:00:00Z,CHI,WSH,Chicago Blackhawks,Washington Capitals,2,4
+R,2023-12-17,2023-12-17T20:00:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,3,4
+R,2023-12-19,2023-12-20T01:30:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,3,2
+R,2023-12-22,2023-12-23T01:30:00Z,CHI,MTL,Chicago Blackhawks,Montréal Canadiens,2,5
+R,2023-12-27,2023-12-28T02:00:00Z,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,2,1
+R,2024-01-07,2024-01-07T20:00:00Z,CHI,CGY,Chicago Blackhawks,Calgary Flames,4,3
+R,2024-01-09,2024-01-10T01:30:00Z,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,1,2
+R,2024-01-13,2024-01-14T01:00:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,1,3
+R,2024-01-16,2024-01-17T01:30:00Z,CHI,SJS,Chicago Blackhawks,San Jose Sharks,2,1
+R,2024-01-19,2024-01-20T01:30:00Z,CHI,NYI,Chicago Blackhawks,New York Islanders,4,3
+R,2024-02-07,2024-02-08T02:30:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,1,2
+R,2024-02-09,2024-02-10T01:30:00Z,CHI,NYR,Chicago Blackhawks,New York Rangers,3,4
+R,2024-02-13,2024-02-14T01:30:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,2,4
+R,2024-02-15,2024-02-16T01:30:00Z,CHI,PIT,Chicago Blackhawks,Pittsburgh Penguins,1,4
+R,2024-02-17,2024-02-17T20:00:00Z,CHI,OTT,Chicago Blackhawks,Ottawa Senators,3,2
+R,2024-02-21,2024-02-22T00:30:00Z,CHI,PHI,Chicago Blackhawks,Philadelphia Flyers,1,3
+R,2024-02-23,2024-02-24T01:30:00Z,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,2,3
+R,2024-02-25,2024-02-25T23:00:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,2,3
+R,2024-02-29,2024-03-01T02:00:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,0,5
+R,2024-03-02,2024-03-03T01:00:00Z,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,2,5
+R,2024-03-10,2024-03-10T22:00:00Z,CHI,ARI,Chicago Blackhawks,Arizona Coyotes,7,4
+R,2024-03-12,2024-03-13T00:30:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,7,2
+R,2024-03-15,2024-03-16T00:30:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,0,5
+R,2024-03-17,2024-03-17T22:00:00Z,CHI,SJS,Chicago Blackhawks,San Jose Sharks,5,2
+R,2024-03-26,2024-03-27T00:30:00Z,CHI,CGY,Chicago Blackhawks,Calgary Flames,3,1
+R,2024-04-06,2024-04-06T19:30:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,3,2
+R,2024-04-07,2024-04-07T19:30:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,0,4
+R,2024-04-12,2024-04-13T00:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,1,5
+R,2024-04-14,2024-04-14T22:00:00Z,CHI,CAR,Chicago Blackhawks,Carolina Hurricanes,2,4
+R,2024-10-17,2024-10-18T00:30:00Z,CHI,SJS,Chicago Blackhawks,San Jose Sharks,4,2
+R,2024-10-19,2024-10-20T00:00:00Z,CHI,BUF,Chicago Blackhawks,Buffalo Sabres,2,4
+R,2024-10-22,2024-10-23T00:15:00Z,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,3,6
+R,2024-10-25,2024-10-26T00:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,2,3
+R,2024-11-06,2024-11-07T01:00:00Z,CHI,DET,Chicago Blackhawks,Detroit Red Wings,1,4
+R,2024-11-10,2024-11-11T00:00:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,2,1
+R,2024-11-19,2024-11-20T01:30:00Z,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,2,3
+R,2024-11-21,2024-11-22T01:30:00Z,CHI,FLA,Chicago Blackhawks,Florida Panthers,3,1
+R,2024-11-27,2024-11-28T01:30:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,6,2
+R,2024-12-01,2024-12-01T20:00:00Z,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,3,6
+R,2024-12-04,2024-12-05T00:30:00Z,CHI,BOS,Chicago Blackhawks,Boston Bruins,2,4
+R,2024-12-07,2024-12-07T21:00:00Z,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,2,4
+R,2024-12-15,2024-12-15T20:00:00Z,CHI,NYI,Chicago Blackhawks,New York Islanders,5,3
+R,2024-12-17,2024-12-18T01:30:00Z,CHI,WSH,Chicago Blackhawks,Washington Capitals,3,2
+R,2024-12-19,2024-12-20T01:30:00Z,CHI,SEA,Chicago Blackhawks,Seattle Kraken,3,1
+R,2024-12-29,2024-12-30T01:30:00Z,CHI,DAL,Chicago Blackhawks,Dallas Stars,1,5
+R,2024-12-31,2024-12-31T22:00:00Z,CHI,STL,Chicago Blackhawks,St. Louis Blues,2,6
+R,2025-01-03,2025-01-04T01:00:00Z,CHI,MTL,Chicago Blackhawks,Montréal Canadiens,4,2
+R,2025-01-05,2025-01-05T20:00:00Z,CHI,NYR,Chicago Blackhawks,New York Rangers,2,6
+R,2025-01-08,2025-01-09T00:30:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,3,1
+R,2025-01-11,2025-01-12T00:00:00Z,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,3,4
+R,2025-01-13,2025-01-14T00:30:00Z,CHI,CGY,Chicago Blackhawks,Calgary Flames,2,5
+R,2025-01-18,2025-01-19T01:00:00Z,CHI,VGK,Chicago Blackhawks,Vegas Golden Knights,5,3
+R,2025-01-20,2025-01-21T01:30:00Z,CHI,CAR,Chicago Blackhawks,Carolina Hurricanes,3,4
+R,2025-01-24,2025-01-25T01:00:00Z,CHI,TBL,Chicago Blackhawks,Tampa Bay Lightning,3,4
+R,2025-01-26,2025-01-27T00:00:00Z,CHI,MIN,Chicago Blackhawks,Minnesota Wild,2,4
+R,2025-02-05,2025-02-06T02:30:00Z,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,3,4
+R,2025-02-07,2025-02-08T01:30:00Z,CHI,NSH,Chicago Blackhawks,Nashville Predators,6,2
+R,2025-02-23,2025-02-24T00:00:00Z,CHI,TOR,Chicago Blackhawks,Toronto Maple Leafs,2,5
+R,2025-03-03,2025-03-04T01:30:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,5,1
+R,2025-03-05,2025-03-06T00:30:00Z,CHI,OTT,Chicago Blackhawks,Ottawa Senators,3,4
+R,2025-03-07,2025-03-08T01:30:00Z,CHI,UTA,Chicago Blackhawks,Utah Hockey Club,4,3
+R,2025-03-18,2025-03-19T00:30:00Z,CHI,SEA,Chicago Blackhawks,Seattle Kraken,2,6
+R,2025-03-20,2025-03-21T00:30:00Z,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,1,3
+R,2025-03-23,2025-03-23T19:00:00Z,CHI,PHI,Chicago Blackhawks,Philadelphia Flyers,7,4
+R,2025-03-26,2025-03-26T23:30:00Z,CHI,NJD,Chicago Blackhawks,New Jersey Devils,3,5
+R,2025-03-28,2025-03-29T00:30:00Z,CHI,VGK,Chicago Blackhawks,Vegas Golden Knights,3,5
+R,2025-03-30,2025-03-30T20:00:00Z,CHI,UTA,Chicago Blackhawks,Utah Hockey Club,2,5
+R,2025-04-02,2025-04-03T01:30:00Z,CHI,COL,Chicago Blackhawks,Colorado Avalanche,2,3
+R,2025-04-06,2025-04-06T22:00:00Z,CHI,PIT,Chicago Blackhawks,Pittsburgh Penguins,3,1
+R,2025-04-12,2025-04-12T23:00:00Z,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,4,5
+R,2025-10-11,2025-10-11T23:00:00Z,CHI,MTL,Chicago,Montréal,2,3
+R,2025-10-13,2025-10-14T00:30:00Z,CHI,UTA,Chicago,Utah,3,1
+R,2025-10-17,2025-10-18T00:30:00Z,CHI,VAN,Chicago,Vancouver,2,3
+R,2025-10-19,2025-10-19T23:00:00Z,CHI,ANA,Chicago,Anaheim,2,1
+R,2025-10-26,2025-10-26T23:00:00Z,CHI,LAK,Chicago,Los Angeles,1,3
+R,2025-10-28,2025-10-29T00:45:00Z,CHI,OTT,Chicago,Ottawa,7,3
+R,2025-11-12,2025-11-13T02:30:00Z,CHI,NJD,Chicago,New Jersey,3,4
+R,2025-11-15,2025-11-16T00:00:00Z,CHI,TOR,Chicago,Toronto,3,2
+R,2025-11-18,2025-11-19T01:30:00Z,CHI,CGY,Chicago,Calgary,5,2
+R,2025-11-20,2025-11-21T01:00:00Z,CHI,SEA,Chicago,Seattle,2,3
+R,2025-11-23,2025-11-24T00:00:00Z,CHI,COL,Chicago,Colorado,0,1
+R,2025-11-26,2025-11-27T01:30:00Z,CHI,MIN,Chicago,Minnesota,3,4
+R,2025-11-28,2025-11-29T01:00:00Z,CHI,NSH,Chicago,Nashville,3,4
+R,2025-11-30,2025-11-30T20:30:00Z,CHI,ANA,Chicago,Anaheim,5,3
+R,2025-12-10,2025-12-11T00:30:00Z,CHI,NYR,Chicago,New York,3,0
+R,2025-12-13,2025-12-14T01:00:00Z,CHI,DET,Chicago,Detroit,0,4
+R,2025-12-23,2025-12-24T02:00:00Z,CHI,PHI,Chicago,Philadelphia,1,3
+R,2025-12-28,2025-12-29T00:00:00Z,CHI,PIT,Chicago,Pittsburgh,3,7
+R,2025-12-30,2025-12-31T01:30:00Z,CHI,NYI,Chicago,New York,2,3
+R,2026-01-01,2026-01-02T01:30:00Z,CHI,DAL,Chicago,Dallas,4,3
+R,2026-01-04,2026-01-05T00:00:00Z,CHI,VGK,Chicago,Vegas,3,2
+R,2026-01-07,2026-01-08T02:30:00Z,CHI,STL,Chicago,St. Louis,7,3
+R,2026-01-09,2026-01-10T01:00:00Z,CHI,WSH,Chicago,Washington,1,5
+R,2026-01-12,2026-01-13T01:30:00Z,CHI,EDM,Chicago,Edmonton,1,4
+R,2026-01-15,2026-01-16T01:30:00Z,CHI,CGY,Chicago,Calgary,1,3
+R,2026-01-17,2026-01-18T01:00:00Z,CHI,BOS,Chicago,Boston,2,5
+R,2026-01-19,2026-01-20T01:30:00Z,CHI,WPG,Chicago,Winnipeg,2,0
+R,2026-01-23,2026-01-24T00:00:00Z,CHI,TBL,Chicago,Tampa Bay,1,2
+R,2026-01-25,2026-01-26T00:00:00Z,CHI,FLA,Chicago,Florida,1,5
+R,2026-01-30,2026-01-31T01:30:00Z,CHI,CBJ,Chicago,Columbus,2,4
+R,2026-02-02,2026-02-03T01:30:00Z,CHI,SJS,Chicago,San Jose,6,3
+R,2026-03-06,2026-03-07T01:30:00Z,CHI,VAN,Chicago,Vancouver,3,6
+R,2026-03-09,2026-03-10T00:30:00Z,CHI,UTA,Chicago,Utah,3,2
+R,2026-03-17,2026-03-17T23:30:00Z,CHI,MIN,Chicago,Minnesota,3,4
+R,2026-03-20,2026-03-21T00:30:00Z,CHI,COL,Chicago,Colorado,1,4
+R,2026-03-22,2026-03-22T19:00:00Z,CHI,NSH,Chicago,Nashville,2,3
+R,2026-03-31,2026-04-01T00:30:00Z,CHI,WPG,Chicago,Winnipeg,3,4
+R,2026-04-09,2026-04-10T00:30:00Z,CHI,CAR,Chicago,Carolina,2,7
+R,2026-04-11,2026-04-11T21:00:00Z,CHI,STL,Chicago,St. Louis,3,5
+R,2026-04-13,2026-04-14T00:30:00Z,CHI,BUF,Chicago,Buffalo,1,5
+R,2026-04-15,2026-04-16T00:30:00Z,CHI,SJS,Chicago,San Jose,5,2

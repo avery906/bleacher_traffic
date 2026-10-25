@@ -1,0 +1,725 @@
+season_type,game_date,home_team_abbreviation,away_team_abbreviation,home_team_name,away_team_name,home_pts,away_pts
+preseason,2010-10-08,CHI,WAS,Chicago Bulls,Washington Wizards,107.0,96.0
+preseason,2010-10-12,CHI,TOR,Chicago Bulls,Toronto Raptors,109.0,90.0
+preseason,2010-10-15,CHI,DAL,Chicago Bulls,Dallas Mavericks,105.0,109.0
+preseason,2010-10-22,CHI,IND,Chicago Bulls,Indiana Pacers,102.0,74.0
+regular-season,2010-10-30,CHI,DET,Chicago Bulls,Detroit Pistons,101.0,91.0
+regular-season,2010-11-01,CHI,POR,Chicago Bulls,Portland Trail Blazers,110.0,98.0
+regular-season,2010-11-04,CHI,NYK,Chicago Bulls,New York Knicks,112.0,120.0
+regular-season,2010-11-08,CHI,DEN,Chicago Bulls,Denver Nuggets,94.0,92.0
+regular-season,2010-11-11,CHI,GSW,Chicago Bulls,Golden State Warriors,120.0,90.0
+regular-season,2010-11-13,CHI,WAS,Chicago Bulls,Washington Wizards,103.0,96.0
+regular-season,2010-12-01,CHI,ORL,Chicago Bulls,Orlando Magic,78.0,107.0
+regular-season,2010-12-04,CHI,HOU,Chicago Bulls,Houston Rockets,119.0,116.0
+regular-season,2010-12-06,CHI,OKC,Chicago Bulls,Oklahoma City Thunder,99.0,90.0
+regular-season,2010-12-10,CHI,LAL,Chicago Bulls,Los Angeles Lakers,88.0,84.0
+regular-season,2010-12-11,CHI,MIN,Chicago Bulls,Minnesota Timberwolves,113.0,82.0
+regular-season,2010-12-13,CHI,IND,Chicago Bulls,Indiana Pacers,92.0,73.0
+regular-season,2010-12-18,CHI,LAC,Chicago Bulls,Los Angeles Clippers,99.0,100.0
+regular-season,2010-12-21,CHI,PHI,Chicago Bulls,Philadelphia 76ers,121.0,76.0
+regular-season,2010-12-28,CHI,MIL,Chicago Bulls,Milwaukee Bucks,90.0,77.0
+regular-season,2010-12-31,CHI,NJN,Chicago Bulls,New Jersey Nets,90.0,81.0
+regular-season,2011-01-01,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,100.0,91.0
+regular-season,2011-01-04,CHI,TOR,Chicago Bulls,Toronto Raptors,111.0,91.0
+regular-season,2011-01-08,CHI,BOS,Chicago Bulls,Boston Celtics,90.0,79.0
+regular-season,2011-01-10,CHI,DET,Chicago Bulls,Detroit Pistons,95.0,82.0
+regular-season,2011-01-15,CHI,MIA,Chicago Bulls,Miami Heat,99.0,96.0
+regular-season,2011-01-18,CHI,CHA,Chicago Bulls,Charlotte Bobcats,82.0,83.0
+regular-season,2011-01-20,CHI,DAL,Chicago Bulls,Dallas Mavericks,82.0,77.0
+regular-season,2011-01-22,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,92.0,79.0
+regular-season,2011-01-24,CHI,MIL,Chicago Bulls,Milwaukee Bucks,92.0,83.0
+regular-season,2011-01-28,CHI,ORL,Chicago Bulls,Orlando Magic,99.0,90.0
+regular-season,2011-01-29,CHI,IND,Chicago Bulls,Indiana Pacers,110.0,89.0
+regular-season,2011-02-15,CHI,CHA,Chicago Bulls,Charlotte Bobcats,106.0,94.0
+regular-season,2011-02-17,CHI,SAS,Chicago Bulls,San Antonio Spurs,109.0,99.0
+regular-season,2011-02-24,CHI,MIA,Chicago Bulls,Miami Heat,93.0,89.0
+regular-season,2011-03-07,CHI,NOH,Chicago Bulls,New Orleans Hornets,85.0,77.0
+regular-season,2011-03-11,CHI,ATL,Chicago Bulls,Atlanta Hawks,94.0,76.0
+regular-season,2011-03-12,CHI,UTA,Chicago Bulls,Utah Jazz,118.0,100.0
+regular-season,2011-03-15,CHI,WAS,Chicago Bulls,Washington Wizards,98.0,79.0
+regular-season,2011-03-21,CHI,SAC,Chicago Bulls,Sacramento Kings,132.0,92.0
+regular-season,2011-03-25,CHI,MEM,Chicago Bulls,Memphis Grizzlies,99.0,96.0
+regular-season,2011-03-28,CHI,PHI,Chicago Bulls,Philadelphia 76ers,85.0,97.0
+regular-season,2011-04-02,CHI,TOR,Chicago Bulls,Toronto Raptors,113.0,106.0
+regular-season,2011-04-05,CHI,PHX,Chicago Bulls,Phoenix Suns,97.0,94.0
+regular-season,2011-04-07,CHI,BOS,Chicago Bulls,Boston Celtics,97.0,81.0
+regular-season,2011-04-13,CHI,NJN,Chicago Bulls,New Jersey Nets,97.0,92.0
+playoffs,2011-04-16,CHI,IND,Chicago Bulls,Indiana Pacers,104.0,99.0
+playoffs,2011-04-18,CHI,IND,Chicago Bulls,Indiana Pacers,96.0,90.0
+playoffs,2011-04-26,CHI,IND,Chicago Bulls,Indiana Pacers,116.0,89.0
+playoffs,2011-05-02,CHI,ATL,Chicago Bulls,Atlanta Hawks,95.0,103.0
+playoffs,2011-05-04,CHI,ATL,Chicago Bulls,Atlanta Hawks,86.0,73.0
+playoffs,2011-05-10,CHI,ATL,Chicago Bulls,Atlanta Hawks,95.0,83.0
+playoffs,2011-05-15,CHI,MIA,Chicago Bulls,Miami Heat,103.0,82.0
+playoffs,2011-05-18,CHI,MIA,Chicago Bulls,Miami Heat,75.0,85.0
+playoffs,2011-05-26,CHI,MIA,Chicago Bulls,Miami Heat,80.0,83.0
+preseason,2011-12-20,CHI,IND,Chicago Bulls,Indiana Pacers,93.0,85.0
+regular-season,2012-01-01,CHI,MEM,Chicago Bulls,Memphis Grizzlies,104.0,64.0
+regular-season,2012-01-03,CHI,ATL,Chicago Bulls,Atlanta Hawks,76.0,74.0
+regular-season,2012-01-09,CHI,DET,Chicago Bulls,Detroit Pistons,92.0,68.0
+regular-season,2012-01-11,CHI,WAS,Chicago Bulls,Washington Wizards,78.0,64.0
+regular-season,2012-01-14,CHI,TOR,Chicago Bulls,Toronto Raptors,77.0,64.0
+regular-season,2012-01-17,CHI,PHX,Chicago Bulls,Phoenix Suns,118.0,97.0
+regular-season,2012-01-21,CHI,CHA,Chicago Bulls,Charlotte Bobcats,95.0,89.0
+regular-season,2012-01-23,CHI,NJN,Chicago Bulls,New Jersey Nets,110.0,95.0
+regular-season,2012-01-25,CHI,IND,Chicago Bulls,Indiana Pacers,90.0,95.0
+regular-season,2012-01-27,CHI,MIL,Chicago Bulls,Milwaukee Bucks,107.0,100.0
+regular-season,2012-02-14,CHI,SAC,Chicago Bulls,Sacramento Kings,121.0,115.0
+regular-season,2012-02-16,CHI,BOS,Chicago Bulls,Boston Celtics,89.0,80.0
+regular-season,2012-02-18,CHI,NJN,Chicago Bulls,New Jersey Nets,85.0,97.0
+regular-season,2012-02-20,CHI,ATL,Chicago Bulls,Atlanta Hawks,90.0,79.0
+regular-season,2012-02-22,CHI,MIL,Chicago Bulls,Milwaukee Bucks,110.0,91.0
+regular-season,2012-02-28,CHI,NOH,Chicago Bulls,New Orleans Hornets,99.0,95.0
+regular-season,2012-03-05,CHI,IND,Chicago Bulls,Indiana Pacers,92.0,72.0
+regular-season,2012-03-08,CHI,ORL,Chicago Bulls,Orlando Magic,94.0,99.0
+regular-season,2012-03-10,CHI,UTA,Chicago Bulls,Utah Jazz,111.0,97.0
+regular-season,2012-03-12,CHI,NYK,Chicago Bulls,New York Knicks,104.0,99.0
+regular-season,2012-03-14,CHI,MIA,Chicago Bulls,Miami Heat,106.0,102.0
+regular-season,2012-03-16,CHI,POR,Chicago Bulls,Portland Trail Blazers,89.0,100.0
+regular-season,2012-03-17,CHI,PHI,Chicago Bulls,Philadelphia 76ers,89.0,80.0
+regular-season,2012-03-24,CHI,TOR,Chicago Bulls,Toronto Raptors,102.0,101.0
+regular-season,2012-03-26,CHI,DEN,Chicago Bulls,Denver Nuggets,91.0,108.0
+regular-season,2012-03-30,CHI,DET,Chicago Bulls,Detroit Pistons,83.0,71.0
+regular-season,2012-04-02,CHI,HOU,Chicago Bulls,Houston Rockets,93.0,99.0
+regular-season,2012-04-05,CHI,BOS,Chicago Bulls,Boston Celtics,93.0,86.0
+regular-season,2012-04-10,CHI,NYK,Chicago Bulls,New York Knicks,98.0,86.0
+regular-season,2012-04-12,CHI,MIA,Chicago Bulls,Miami Heat,96.0,86.0
+regular-season,2012-04-16,CHI,WAS,Chicago Bulls,Washington Wizards,84.0,87.0
+regular-season,2012-04-21,CHI,DAL,Chicago Bulls,Dallas Mavericks,93.0,83.0
+regular-season,2012-04-26,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,107.0,75.0
+playoffs,2012-04-28,CHI,PHI,Chicago Bulls,Philadelphia 76ers,103.0,91.0
+playoffs,2012-05-01,CHI,PHI,Chicago Bulls,Philadelphia 76ers,92.0,109.0
+playoffs,2012-05-08,CHI,PHI,Chicago Bulls,Philadelphia 76ers,77.0,69.0
+preseason,2012-10-09,CHI,MEM,Chicago Bulls,Memphis Grizzlies,92.0,88.0
+preseason,2012-10-12,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,83.0,86.0
+preseason,2012-10-16,CHI,MIL,Chicago Bulls,Milwaukee Bucks,100.0,94.0
+preseason,2012-10-19,CHI,MIN,Chicago Bulls,Minnesota Timberwolves,92.0,81.0
+preseason,2012-10-23,CHI,OKC,Chicago Bulls,Oklahoma City Thunder,94.0,89.0
+preseason,2012-10-26,CHI,IND,Chicago Bulls,Indiana Pacers,97.0,90.0
+regular-season,2012-10-31,CHI,SAC,Chicago Bulls,Sacramento Kings,93.0,87.0
+regular-season,2012-11-03,CHI,NOH,Chicago Bulls,New Orleans Hornets,82.0,89.0
+regular-season,2012-11-06,CHI,ORL,Chicago Bulls,Orlando Magic,99.0,93.0
+regular-season,2012-11-08,CHI,OKC,Chicago Bulls,Oklahoma City Thunder,91.0,97.0
+regular-season,2012-11-10,CHI,MIN,Chicago Bulls,Minnesota Timberwolves,87.0,80.0
+regular-season,2012-11-12,CHI,BOS,Chicago Bulls,Boston Celtics,95.0,101.0
+regular-season,2012-11-26,CHI,MIL,Chicago Bulls,Milwaukee Bucks,92.0,93.0
+regular-season,2012-11-28,CHI,DAL,Chicago Bulls,Dallas Mavericks,101.0,78.0
+regular-season,2012-12-01,CHI,PHI,Chicago Bulls,Philadelphia 76ers,93.0,88.0
+regular-season,2012-12-04,CHI,IND,Chicago Bulls,Indiana Pacers,76.0,80.0
+regular-season,2012-12-08,CHI,NYK,Chicago Bulls,New York Knicks,93.0,85.0
+regular-season,2012-12-11,CHI,LAC,Chicago Bulls,Los Angeles Clippers,89.0,94.0
+regular-season,2012-12-15,CHI,BKN,Chicago Bulls,Brooklyn Nets,83.0,82.0
+regular-season,2012-12-18,CHI,BOS,Chicago Bulls,Boston Celtics,100.0,89.0
+regular-season,2012-12-25,CHI,HOU,Chicago Bulls,Houston Rockets,97.0,120.0
+regular-season,2012-12-29,CHI,WAS,Chicago Bulls,Washington Wizards,87.0,77.0
+regular-season,2012-12-31,CHI,CHA,Chicago Bulls,Charlotte Bobcats,81.0,91.0
+regular-season,2013-01-07,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,118.0,92.0
+regular-season,2013-01-09,CHI,MIL,Chicago Bulls,Milwaukee Bucks,96.0,104.0
+regular-season,2013-01-12,CHI,PHX,Chicago Bulls,Phoenix Suns,81.0,97.0
+regular-season,2013-01-14,CHI,ATL,Chicago Bulls,Atlanta Hawks,97.0,58.0
+regular-season,2013-01-19,CHI,MEM,Chicago Bulls,Memphis Grizzlies,82.0,85.0
+regular-season,2013-01-21,CHI,LAL,Chicago Bulls,Los Angeles Lakers,95.0,83.0
+regular-season,2013-01-23,CHI,DET,Chicago Bulls,Detroit Pistons,85.0,82.0
+regular-season,2013-01-25,CHI,GSW,Chicago Bulls,Golden State Warriors,103.0,87.0
+regular-season,2013-01-28,CHI,CHA,Chicago Bulls,Charlotte Bobcats,93.0,85.0
+regular-season,2013-02-11,CHI,SAS,Chicago Bulls,San Antonio Spurs,89.0,103.0
+regular-season,2013-02-21,CHI,MIA,Chicago Bulls,Miami Heat,67.0,86.0
+regular-season,2013-02-26,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,98.0,101.0
+regular-season,2013-02-28,CHI,PHI,Chicago Bulls,Philadelphia 76ers,93.0,82.0
+regular-season,2013-03-02,CHI,BKN,Chicago Bulls,Brooklyn Nets,96.0,85.0
+regular-season,2013-03-08,CHI,UTA,Chicago Bulls,Utah Jazz,89.0,88.0
+regular-season,2013-03-18,CHI,DEN,Chicago Bulls,Denver Nuggets,118.0,119.0
+regular-season,2013-03-21,CHI,POR,Chicago Bulls,Portland Trail Blazers,89.0,99.0
+regular-season,2013-03-23,CHI,IND,Chicago Bulls,Indiana Pacers,87.0,84.0
+regular-season,2013-03-27,CHI,MIA,Chicago Bulls,Miami Heat,101.0,97.0
+regular-season,2013-03-31,CHI,DET,Chicago Bulls,Detroit Pistons,95.0,94.0
+regular-season,2013-04-05,CHI,ORL,Chicago Bulls,Orlando Magic,87.0,86.0
+regular-season,2013-04-09,CHI,TOR,Chicago Bulls,Toronto Raptors,98.0,101.0
+regular-season,2013-04-11,CHI,NYK,Chicago Bulls,New York Knicks,118.0,111.0
+regular-season,2013-04-17,CHI,WAS,Chicago Bulls,Washington Wizards,95.0,92.0
+playoffs,2013-04-25,CHI,BKN,Chicago Bulls,Brooklyn Nets,79.0,76.0
+playoffs,2013-04-27,CHI,BKN,Chicago Bulls,Brooklyn Nets,142.0,134.0
+playoffs,2013-05-02,CHI,BKN,Chicago Bulls,Brooklyn Nets,92.0,95.0
+playoffs,2013-05-10,CHI,MIA,Chicago Bulls,Miami Heat,94.0,104.0
+playoffs,2013-05-13,CHI,MIA,Chicago Bulls,Miami Heat,65.0,88.0
+preseason,2013-10-07,CHI,MEM,Chicago Bulls,Memphis Grizzlies,106.0,87.0
+preseason,2013-10-16,CHI,DET,Chicago Bulls,Detroit Pistons,96.0,81.0
+preseason,2013-10-18,CHI,IND,Chicago Bulls,Indiana Pacers,103.0,98.0
+preseason,2013-10-21,CHI,MIL,Chicago Bulls,Milwaukee Bucks,105.0,84.0
+preseason,2013-10-25,CHI,DEN,Chicago Bulls,Denver Nuggets,94.0,89.0
+regular-season,2013-10-31,CHI,NYK,Chicago Bulls,New York Knicks,82.0,81.0
+regular-season,2013-11-08,CHI,UTA,Chicago Bulls,Utah Jazz,97.0,73.0
+regular-season,2013-11-11,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,96.0,81.0
+regular-season,2013-11-16,CHI,IND,Chicago Bulls,Indiana Pacers,110.0,94.0
+regular-season,2013-11-18,CHI,CHA,Chicago Bulls,Charlotte Bobcats,86.0,81.0
+regular-season,2013-12-02,CHI,NOP,Chicago Bulls,New Orleans Pelicans,128.0,131.0
+regular-season,2013-12-05,CHI,MIA,Chicago Bulls,Miami Heat,107.0,87.0
+regular-season,2013-12-07,CHI,DET,Chicago Bulls,Detroit Pistons,75.0,92.0
+regular-season,2013-12-10,CHI,MIL,Chicago Bulls,Milwaukee Bucks,74.0,78.0
+regular-season,2013-12-14,CHI,TOR,Chicago Bulls,Toronto Raptors,77.0,99.0
+regular-season,2013-12-16,CHI,ORL,Chicago Bulls,Orlando Magic,82.0,83.0
+regular-season,2013-12-21,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,100.0,84.0
+regular-season,2013-12-28,CHI,DAL,Chicago Bulls,Dallas Mavericks,83.0,105.0
+regular-season,2013-12-31,CHI,TOR,Chicago Bulls,Toronto Raptors,79.0,85.0
+regular-season,2014-01-02,CHI,BOS,Chicago Bulls,Boston Celtics,94.0,82.0
+regular-season,2014-01-04,CHI,ATL,Chicago Bulls,Atlanta Hawks,91.0,84.0
+regular-season,2014-01-07,CHI,PHX,Chicago Bulls,Phoenix Suns,92.0,87.0
+regular-season,2014-01-11,CHI,CHA,Chicago Bulls,Charlotte Bobcats,103.0,97.0
+regular-season,2014-01-13,CHI,WAS,Chicago Bulls,Washington Wizards,88.0,102.0
+regular-season,2014-01-18,CHI,PHI,Chicago Bulls,Philadelphia 76ers,103.0,78.0
+regular-season,2014-01-20,CHI,LAL,Chicago Bulls,Los Angeles Lakers,102.0,100.0
+regular-season,2014-01-24,CHI,LAC,Chicago Bulls,Los Angeles Clippers,95.0,112.0
+regular-season,2014-01-27,CHI,MIN,Chicago Bulls,Minnesota Timberwolves,86.0,95.0
+regular-season,2014-02-11,CHI,ATL,Chicago Bulls,Atlanta Hawks,100.0,85.0
+regular-season,2014-02-13,CHI,BKN,Chicago Bulls,Brooklyn Nets,92.0,76.0
+regular-season,2014-02-21,CHI,DEN,Chicago Bulls,Denver Nuggets,117.0,89.0
+regular-season,2014-02-26,CHI,GSW,Chicago Bulls,Golden State Warriors,103.0,83.0
+regular-season,2014-03-02,CHI,NYK,Chicago Bulls,New York Knicks,109.0,90.0
+regular-season,2014-03-07,CHI,MEM,Chicago Bulls,Memphis Grizzlies,77.0,85.0
+regular-season,2014-03-09,CHI,MIA,Chicago Bulls,Miami Heat,95.0,88.0
+regular-season,2014-03-11,CHI,SAS,Chicago Bulls,San Antonio Spurs,96.0,104.0
+regular-season,2014-03-13,CHI,HOU,Chicago Bulls,Houston Rockets,111.0,87.0
+regular-season,2014-03-15,CHI,SAC,Chicago Bulls,Sacramento Kings,94.0,87.0
+regular-season,2014-03-17,CHI,OKC,Chicago Bulls,Oklahoma City Thunder,85.0,97.0
+regular-season,2014-03-22,CHI,PHI,Chicago Bulls,Philadelphia 76ers,91.0,81.0
+regular-season,2014-03-24,CHI,IND,Chicago Bulls,Indiana Pacers,89.0,77.0
+regular-season,2014-03-28,CHI,POR,Chicago Bulls,Portland Trail Blazers,74.0,91.0
+regular-season,2014-03-31,CHI,BOS,Chicago Bulls,Boston Celtics,94.0,80.0
+regular-season,2014-04-04,CHI,MIL,Chicago Bulls,Milwaukee Bucks,102.0,90.0
+regular-season,2014-04-11,CHI,DET,Chicago Bulls,Detroit Pistons,106.0,98.0
+regular-season,2014-04-14,CHI,ORL,Chicago Bulls,Orlando Magic,108.0,95.0
+playoffs,2014-04-20,CHI,WAS,Chicago Bulls,Washington Wizards,93.0,102.0
+playoffs,2014-04-22,CHI,WAS,Chicago Bulls,Washington Wizards,99.0,101.0
+playoffs,2014-04-29,CHI,WAS,Chicago Bulls,Washington Wizards,69.0,75.0
+preseason,2014-10-06,CHI,WAS,Chicago Bulls,Washington Wizards,81.0,85.0
+preseason,2014-10-13,CHI,DEN,Chicago Bulls,Denver Nuggets,110.0,90.0
+preseason,2014-10-16,CHI,ATL,Chicago Bulls,Atlanta Hawks,85.0,84.0
+preseason,2014-10-19,CHI,CHA,Chicago Bulls,Charlotte Hornets,101.0,96.0
+preseason,2014-10-24,CHI,MIN,Chicago Bulls,Minnesota Timberwolves,112.0,113.0
+regular-season,2014-10-31,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,108.0,114.0
+regular-season,2014-11-04,CHI,ORL,Chicago Bulls,Orlando Magic,98.0,90.0
+regular-season,2014-11-08,CHI,BOS,Chicago Bulls,Boston Celtics,101.0,106.0
+regular-season,2014-11-10,CHI,DET,Chicago Bulls,Detroit Pistons,102.0,91.0
+regular-season,2014-11-15,CHI,IND,Chicago Bulls,Indiana Pacers,90.0,99.0
+regular-season,2014-12-02,CHI,DAL,Chicago Bulls,Dallas Mavericks,129.0,132.0
+regular-season,2014-12-06,CHI,GSW,Chicago Bulls,Golden State Warriors,102.0,112.0
+regular-season,2014-12-10,CHI,BKN,Chicago Bulls,Brooklyn Nets,105.0,80.0
+regular-season,2014-12-12,CHI,POR,Chicago Bulls,Portland Trail Blazers,115.0,106.0
+regular-season,2014-12-18,CHI,NYK,Chicago Bulls,New York Knicks,103.0,97.0
+regular-season,2014-12-22,CHI,TOR,Chicago Bulls,Toronto Raptors,129.0,120.0
+regular-season,2014-12-25,CHI,LAL,Chicago Bulls,Los Angeles Lakers,113.0,93.0
+regular-season,2014-12-27,CHI,NOP,Chicago Bulls,New Orleans Pelicans,107.0,100.0
+regular-season,2014-12-30,CHI,BKN,Chicago Bulls,Brooklyn Nets,82.0,96.0
+regular-season,2015-01-01,CHI,DEN,Chicago Bulls,Denver Nuggets,106.0,101.0
+regular-season,2015-01-03,CHI,BOS,Chicago Bulls,Boston Celtics,109.0,104.0
+regular-season,2015-01-05,CHI,HOU,Chicago Bulls,Houston Rockets,114.0,105.0
+regular-season,2015-01-07,CHI,UTA,Chicago Bulls,Utah Jazz,77.0,97.0
+regular-season,2015-01-10,CHI,MIL,Chicago Bulls,Milwaukee Bucks,95.0,87.0
+regular-season,2015-01-12,CHI,ORL,Chicago Bulls,Orlando Magic,114.0,121.0
+regular-season,2015-01-14,CHI,WAS,Chicago Bulls,Washington Wizards,99.0,105.0
+regular-season,2015-01-17,CHI,ATL,Chicago Bulls,Atlanta Hawks,99.0,107.0
+regular-season,2015-01-22,CHI,SAS,Chicago Bulls,San Antonio Spurs,104.0,81.0
+regular-season,2015-01-25,CHI,MIA,Chicago Bulls,Miami Heat,84.0,96.0
+regular-season,2015-02-10,CHI,SAC,Chicago Bulls,Sacramento Kings,104.0,86.0
+regular-season,2015-02-12,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,113.0,98.0
+regular-season,2015-02-21,CHI,PHX,Chicago Bulls,Phoenix Suns,112.0,107.0
+regular-season,2015-02-23,CHI,MIL,Chicago Bulls,Milwaukee Bucks,87.0,71.0
+regular-season,2015-02-25,CHI,CHA,Chicago Bulls,Charlotte Hornets,86.0,98.0
+regular-season,2015-02-27,CHI,MIN,Chicago Bulls,Minnesota Timberwolves,96.0,89.0
+regular-season,2015-03-01,CHI,LAC,Chicago Bulls,Los Angeles Clippers,86.0,96.0
+regular-season,2015-03-03,CHI,WAS,Chicago Bulls,Washington Wizards,97.0,92.0
+regular-season,2015-03-05,CHI,OKC,Chicago Bulls,Oklahoma City Thunder,108.0,105.0
+regular-season,2015-03-09,CHI,MEM,Chicago Bulls,Memphis Grizzlies,91.0,101.0
+regular-season,2015-03-18,CHI,IND,Chicago Bulls,Indiana Pacers,103.0,86.0
+regular-season,2015-03-20,CHI,TOR,Chicago Bulls,Toronto Raptors,108.0,92.0
+regular-season,2015-03-23,CHI,CHA,Chicago Bulls,Charlotte Hornets,98.0,86.0
+regular-season,2015-03-28,CHI,NYK,Chicago Bulls,New York Knicks,111.0,80.0
+regular-season,2015-04-03,CHI,DET,Chicago Bulls,Detroit Pistons,88.0,82.0
+regular-season,2015-04-11,CHI,PHI,Chicago Bulls,Philadelphia 76ers,114.0,107.0
+regular-season,2015-04-15,CHI,ATL,Chicago Bulls,Atlanta Hawks,91.0,85.0
+playoffs,2015-04-18,CHI,MIL,Chicago Bulls,Milwaukee Bucks,103.0,91.0
+playoffs,2015-04-20,CHI,MIL,Chicago Bulls,Milwaukee Bucks,91.0,82.0
+playoffs,2015-04-27,CHI,MIL,Chicago Bulls,Milwaukee Bucks,88.0,94.0
+playoffs,2015-05-08,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,99.0,96.0
+playoffs,2015-05-10,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,84.0,86.0
+playoffs,2015-05-14,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,73.0,94.0
+preseason,2015-10-06,CHI,MIL,Chicago Bulls,Milwaukee Bucks,105.0,95.0
+preseason,2015-10-12,CHI,NOP,Chicago Bulls,New Orleans Pelicans,115.0,123.0
+preseason,2015-10-14,CHI,DET,Chicago Bulls,Detroit Pistons,91.0,114.0
+preseason,2015-10-20,CHI,IND,Chicago Bulls,Indiana Pacers,103.0,94.0
+preseason,2015-10-23,CHI,DAL,Chicago Bulls,Dallas Mavericks,103.0,102.0
+regular-season,2015-10-27,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,97.0,95.0
+regular-season,2015-11-01,CHI,ORL,Chicago Bulls,Orlando Magic,92.0,87.0
+regular-season,2015-11-05,CHI,OKC,Chicago Bulls,Oklahoma City Thunder,104.0,98.0
+regular-season,2015-11-07,CHI,MIN,Chicago Bulls,Minnesota Timberwolves,93.0,102.0
+regular-season,2015-11-13,CHI,CHA,Chicago Bulls,Charlotte Hornets,102.0,97.0
+regular-season,2015-11-16,CHI,IND,Chicago Bulls,Indiana Pacers,96.0,95.0
+regular-season,2015-11-30,CHI,SAS,Chicago Bulls,San Antonio Spurs,92.0,89.0
+regular-season,2015-12-02,CHI,DEN,Chicago Bulls,Denver Nuggets,99.0,90.0
+regular-season,2015-12-05,CHI,CHA,Chicago Bulls,Charlotte Hornets,96.0,102.0
+regular-season,2015-12-07,CHI,PHX,Chicago Bulls,Phoenix Suns,101.0,103.0
+regular-season,2015-12-10,CHI,LAC,Chicago Bulls,LA Clippers,83.0,80.0
+regular-season,2015-12-12,CHI,NOP,Chicago Bulls,New Orleans Pelicans,98.0,94.0
+regular-season,2015-12-14,CHI,PHI,Chicago Bulls,Philadelphia 76ers,115.0,96.0
+regular-season,2015-12-16,CHI,MEM,Chicago Bulls,Memphis Grizzlies,98.0,85.0
+regular-season,2015-12-18,CHI,DET,Chicago Bulls,Detroit Pistons,144.0,147.0
+regular-season,2015-12-21,CHI,BKN,Chicago Bulls,Brooklyn Nets,102.0,105.0
+regular-season,2015-12-28,CHI,TOR,Chicago Bulls,Toronto Raptors,104.0,97.0
+regular-season,2015-12-30,CHI,IND,Chicago Bulls,Indiana Pacers,102.0,100.0
+regular-season,2016-01-01,CHI,NYK,Chicago Bulls,New York Knicks,108.0,81.0
+regular-season,2016-01-05,CHI,MIL,Chicago Bulls,Milwaukee Bucks,117.0,106.0
+regular-season,2016-01-07,CHI,BOS,Chicago Bulls,Boston Celtics,101.0,92.0
+regular-season,2016-01-11,CHI,WAS,Chicago Bulls,Washington Wizards,100.0,114.0
+regular-season,2016-01-15,CHI,DAL,Chicago Bulls,Dallas Mavericks,77.0,83.0
+regular-season,2016-01-20,CHI,GSW,Chicago Bulls,Golden State Warriors,94.0,125.0
+regular-season,2016-01-25,CHI,MIA,Chicago Bulls,Miami Heat,84.0,89.0
+regular-season,2016-02-10,CHI,ATL,Chicago Bulls,Atlanta Hawks,90.0,113.0
+regular-season,2016-02-19,CHI,TOR,Chicago Bulls,Toronto Raptors,116.0,106.0
+regular-season,2016-02-21,CHI,LAL,Chicago Bulls,Los Angeles Lakers,126.0,115.0
+regular-season,2016-02-24,CHI,WAS,Chicago Bulls,Washington Wizards,109.0,104.0
+regular-season,2016-02-27,CHI,POR,Chicago Bulls,Portland Trail Blazers,95.0,103.0
+regular-season,2016-03-05,CHI,HOU,Chicago Bulls,Houston Rockets,108.0,100.0
+regular-season,2016-03-07,CHI,MIL,Chicago Bulls,Milwaukee Bucks,100.0,90.0
+regular-season,2016-03-11,CHI,MIA,Chicago Bulls,Miami Heat,96.0,118.0
+regular-season,2016-03-17,CHI,BKN,Chicago Bulls,Brooklyn Nets,118.0,102.0
+regular-season,2016-03-19,CHI,UTA,Chicago Bulls,Utah Jazz,92.0,85.0
+regular-season,2016-03-21,CHI,SAC,Chicago Bulls,Sacramento Kings,109.0,102.0
+regular-season,2016-03-23,CHI,NYK,Chicago Bulls,New York Knicks,107.0,115.0
+regular-season,2016-03-28,CHI,ATL,Chicago Bulls,Atlanta Hawks,100.0,102.0
+regular-season,2016-04-02,CHI,DET,Chicago Bulls,Detroit Pistons,90.0,94.0
+regular-season,2016-04-09,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,105.0,102.0
+regular-season,2016-04-13,CHI,PHI,Chicago Bulls,Philadelphia 76ers,115.0,105.0
+preseason,2016-10-03,CHI,MIL,Chicago Bulls,Milwaukee Bucks,91.0,93.0
+preseason,2016-10-08,CHI,IND,Chicago Bulls,Indiana Pacers,121.0,105.0
+preseason,2016-10-14,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,118.0,108.0
+preseason,2016-10-17,CHI,CHA,Chicago Bulls,Charlotte Hornets,104.0,108.0
+preseason,2016-10-20,CHI,ATL,Chicago Bulls,Atlanta Hawks,81.0,97.0
+preseason,2016-10-22,CHI,BOS,Chicago Bulls,Boston Celtics,,
+regular-season,2016-10-27,CHI,BOS,Chicago Bulls,Boston Celtics,105.0,99.0
+regular-season,2016-10-29,CHI,IND,Chicago Bulls,Indiana Pacers,118.0,101.0
+regular-season,2016-11-04,CHI,NYK,Chicago Bulls,New York Knicks,104.0,117.0
+regular-season,2016-11-07,CHI,ORL,Chicago Bulls,Orlando Magic,112.0,80.0
+regular-season,2016-11-12,CHI,WAS,Chicago Bulls,Washington Wizards,106.0,95.0
+regular-season,2016-11-30,CHI,LAL,Chicago Bulls,Los Angeles Lakers,90.0,96.0
+regular-season,2016-12-02,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,111.0,105.0
+regular-season,2016-12-05,CHI,POR,Chicago Bulls,Portland Trail Blazers,110.0,112.0
+regular-season,2016-12-08,CHI,SAS,Chicago Bulls,San Antonio Spurs,95.0,91.0
+regular-season,2016-12-10,CHI,MIA,Chicago Bulls,Miami Heat,105.0,100.0
+regular-season,2016-12-13,CHI,MIN,Chicago Bulls,Minnesota Timberwolves,94.0,99.0
+regular-season,2016-12-16,CHI,MIL,Chicago Bulls,Milwaukee Bucks,69.0,95.0
+regular-season,2016-12-19,CHI,DET,Chicago Bulls,Detroit Pistons,113.0,82.0
+regular-season,2016-12-21,CHI,WAS,Chicago Bulls,Washington Wizards,97.0,107.0
+regular-season,2016-12-26,CHI,IND,Chicago Bulls,Indiana Pacers,90.0,85.0
+regular-season,2016-12-28,CHI,BKN,Chicago Bulls,Brooklyn Nets,101.0,99.0
+regular-season,2016-12-31,CHI,MIL,Chicago Bulls,Milwaukee Bucks,96.0,116.0
+regular-season,2017-01-02,CHI,CHA,Chicago Bulls,Charlotte Hornets,118.0,111.0
+regular-season,2017-01-07,CHI,TOR,Chicago Bulls,Toronto Raptors,123.0,118.0
+regular-season,2017-01-09,CHI,OKC,Chicago Bulls,Oklahoma City Thunder,94.0,109.0
+regular-season,2017-01-14,CHI,NOP,Chicago Bulls,New Orleans Pelicans,107.0,99.0
+regular-season,2017-01-17,CHI,DAL,Chicago Bulls,Dallas Mavericks,98.0,99.0
+regular-season,2017-01-21,CHI,SAC,Chicago Bulls,Sacramento Kings,102.0,99.0
+regular-season,2017-01-25,CHI,ATL,Chicago Bulls,Atlanta Hawks,114.0,119.0
+regular-season,2017-01-27,CHI,MIA,Chicago Bulls,Miami Heat,88.0,100.0
+regular-season,2017-01-29,CHI,PHI,Chicago Bulls,Philadelphia 76ers,121.0,108.0
+regular-season,2017-02-14,CHI,TOR,Chicago Bulls,Toronto Raptors,105.0,94.0
+regular-season,2017-02-16,CHI,BOS,Chicago Bulls,Boston Celtics,104.0,103.0
+regular-season,2017-02-24,CHI,PHX,Chicago Bulls,Phoenix Suns,128.0,121.0
+regular-season,2017-02-28,CHI,DEN,Chicago Bulls,Denver Nuggets,107.0,125.0
+regular-season,2017-03-02,CHI,GSW,Chicago Bulls,Golden State Warriors,94.0,87.0
+regular-season,2017-03-04,CHI,LAC,Chicago Bulls,LA Clippers,91.0,101.0
+regular-season,2017-03-10,CHI,HOU,Chicago Bulls,Houston Rockets,94.0,115.0
+regular-season,2017-03-15,CHI,MEM,Chicago Bulls,Memphis Grizzlies,91.0,98.0
+regular-season,2017-03-18,CHI,UTA,Chicago Bulls,Utah Jazz,95.0,86.0
+regular-season,2017-03-22,CHI,DET,Chicago Bulls,Detroit Pistons,117.0,95.0
+regular-season,2017-03-24,CHI,PHI,Chicago Bulls,Philadelphia 76ers,107.0,117.0
+regular-season,2017-03-30,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,99.0,93.0
+regular-season,2017-04-01,CHI,ATL,Chicago Bulls,Atlanta Hawks,106.0,104.0
+regular-season,2017-04-10,CHI,ORL,Chicago Bulls,Orlando Magic,122.0,75.0
+regular-season,2017-04-12,CHI,BKN,Chicago Bulls,Brooklyn Nets,112.0,73.0
+playoffs,2017-04-21,CHI,BOS,Chicago Bulls,Boston Celtics,87.0,104.0
+playoffs,2017-04-23,CHI,BOS,Chicago Bulls,Boston Celtics,95.0,104.0
+playoffs,2017-04-28,CHI,BOS,Chicago Bulls,Boston Celtics,83.0,105.0
+preseason,2017-10-06,CHI,MIL,Chicago Bulls,Milwaukee Bucks,114.0,101.0
+preseason,2017-10-08,CHI,NOP,Chicago Bulls,New Orleans Pelicans,95.0,108.0
+preseason,2017-10-13,CHI,TOR,Chicago Bulls,Toronto Raptors,104.0,125.0
+regular-season,2017-10-21,CHI,SAS,Chicago Bulls,San Antonio Spurs,77.0,87.0
+regular-season,2017-10-26,CHI,ATL,Chicago Bulls,Atlanta Hawks,91.0,86.0
+regular-season,2017-10-28,CHI,OKC,Chicago Bulls,Oklahoma City Thunder,69.0,101.0
+regular-season,2017-11-04,CHI,NOP,Chicago Bulls,New Orleans Pelicans,90.0,96.0
+regular-season,2017-11-10,CHI,IND,Chicago Bulls,Indiana Pacers,87.0,105.0
+regular-season,2017-11-17,CHI,CHA,Chicago Bulls,Charlotte Hornets,123.0,120.0
+regular-season,2017-11-26,CHI,MIA,Chicago Bulls,Miami Heat,93.0,100.0
+regular-season,2017-11-28,CHI,PHX,Chicago Bulls,Phoenix Suns,99.0,104.0
+regular-season,2017-12-01,CHI,SAC,Chicago Bulls,Sacramento Kings,106.0,107.0
+regular-season,2017-12-04,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,91.0,113.0
+regular-season,2017-12-09,CHI,NYK,Chicago Bulls,New York Knicks,104.0,102.0
+regular-season,2017-12-11,CHI,BOS,Chicago Bulls,Boston Celtics,108.0,85.0
+regular-season,2017-12-13,CHI,UTA,Chicago Bulls,Utah Jazz,103.0,100.0
+regular-season,2017-12-18,CHI,PHI,Chicago Bulls,Philadelphia 76ers,117.0,115.0
+regular-season,2017-12-20,CHI,ORL,Chicago Bulls,Orlando Magic,112.0,94.0
+regular-season,2017-12-27,CHI,NYK,Chicago Bulls,New York Knicks,92.0,87.0
+regular-season,2017-12-29,CHI,IND,Chicago Bulls,Indiana Pacers,119.0,107.0
+regular-season,2018-01-01,CHI,POR,Chicago Bulls,Portland Trail Blazers,120.0,124.0
+regular-season,2018-01-03,CHI,TOR,Chicago Bulls,Toronto Raptors,115.0,124.0
+regular-season,2018-01-08,CHI,HOU,Chicago Bulls,Houston Rockets,107.0,116.0
+regular-season,2018-01-13,CHI,DET,Chicago Bulls,Detroit Pistons,107.0,105.0
+regular-season,2018-01-15,CHI,MIA,Chicago Bulls,Miami Heat,119.0,111.0
+regular-season,2018-01-17,CHI,GSW,Chicago Bulls,Golden State Warriors,112.0,119.0
+regular-season,2018-01-26,CHI,LAL,Chicago Bulls,Los Angeles Lakers,103.0,108.0
+regular-season,2018-01-28,CHI,MIL,Chicago Bulls,Milwaukee Bucks,96.0,110.0
+regular-season,2018-02-09,CHI,MIN,Chicago Bulls,Minnesota Timberwolves,114.0,113.0
+regular-season,2018-02-10,CHI,WAS,Chicago Bulls,Washington Wizards,90.0,101.0
+regular-season,2018-02-12,CHI,ORL,Chicago Bulls,Orlando Magic,105.0,101.0
+regular-season,2018-02-14,CHI,TOR,Chicago Bulls,Toronto Raptors,98.0,122.0
+regular-season,2018-02-22,CHI,PHI,Chicago Bulls,Philadelphia 76ers,115.0,116.0
+regular-season,2018-03-02,CHI,DAL,Chicago Bulls,Dallas Mavericks,108.0,100.0
+regular-season,2018-03-05,CHI,BOS,Chicago Bulls,Boston Celtics,89.0,105.0
+regular-season,2018-03-07,CHI,MEM,Chicago Bulls,Memphis Grizzlies,119.0,110.0
+regular-season,2018-03-13,CHI,LAC,Chicago Bulls,LA Clippers,106.0,112.0
+regular-season,2018-03-17,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,109.0,114.0
+regular-season,2018-03-21,CHI,DEN,Chicago Bulls,Denver Nuggets,102.0,135.0
+regular-season,2018-03-23,CHI,MIL,Chicago Bulls,Milwaukee Bucks,105.0,118.0
+regular-season,2018-04-01,CHI,WAS,Chicago Bulls,Washington Wizards,113.0,94.0
+regular-season,2018-04-03,CHI,CHA,Chicago Bulls,Charlotte Hornets,120.0,114.0
+regular-season,2018-04-07,CHI,BKN,Chicago Bulls,Brooklyn Nets,96.0,124.0
+regular-season,2018-04-11,CHI,DET,Chicago Bulls,Detroit Pistons,87.0,119.0
+preseason,2018-09-30,CHI,NOP,Chicago Bulls,New Orleans Pelicans,128.0,116.0
+preseason,2018-10-10,CHI,IND,Chicago Bulls,Indiana Pacers,104.0,89.0
+preseason,2018-10-12,CHI,DEN,Chicago Bulls,Denver Nuggets,93.0,98.0
+regular-season,2018-10-20,CHI,DET,Chicago Bulls,Detroit Pistons,116.0,118.0
+regular-season,2018-10-24,CHI,CHA,Chicago Bulls,Charlotte Hornets,112.0,110.0
+regular-season,2018-10-29,CHI,GSW,Chicago Bulls,Golden State Warriors,124.0,149.0
+regular-season,2018-10-31,CHI,DEN,Chicago Bulls,Denver Nuggets,107.0,108.0
+regular-season,2018-11-02,CHI,IND,Chicago Bulls,Indiana Pacers,105.0,107.0
+regular-season,2018-11-03,CHI,HOU,Chicago Bulls,Houston Rockets,88.0,96.0
+regular-season,2018-11-10,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,99.0,98.0
+regular-season,2018-11-12,CHI,DAL,Chicago Bulls,Dallas Mavericks,98.0,103.0
+regular-season,2018-11-17,CHI,TOR,Chicago Bulls,Toronto Raptors,83.0,122.0
+regular-season,2018-11-21,CHI,PHX,Chicago Bulls,Phoenix Suns,124.0,116.0
+regular-season,2018-11-23,CHI,MIA,Chicago Bulls,Miami Heat,96.0,103.0
+regular-season,2018-11-26,CHI,SAS,Chicago Bulls,San Antonio Spurs,107.0,108.0
+regular-season,2018-12-07,CHI,OKC,Chicago Bulls,Oklahoma City Thunder,114.0,112.0
+regular-season,2018-12-08,CHI,BOS,Chicago Bulls,Boston Celtics,77.0,133.0
+regular-season,2018-12-10,CHI,SAC,Chicago Bulls,Sacramento Kings,89.0,108.0
+regular-season,2018-12-19,CHI,BKN,Chicago Bulls,Brooklyn Nets,93.0,96.0
+regular-season,2018-12-21,CHI,ORL,Chicago Bulls,Orlando Magic,90.0,80.0
+regular-season,2018-12-26,CHI,MIN,Chicago Bulls,Minnesota Timberwolves,94.0,119.0
+regular-season,2019-01-02,CHI,ORL,Chicago Bulls,Orlando Magic,84.0,112.0
+regular-season,2019-01-04,CHI,IND,Chicago Bulls,Indiana Pacers,116.0,119.0
+regular-season,2019-01-06,CHI,BKN,Chicago Bulls,Brooklyn Nets,100.0,117.0
+regular-season,2019-01-19,CHI,MIA,Chicago Bulls,Miami Heat,103.0,117.0
+regular-season,2019-01-23,CHI,ATL,Chicago Bulls,Atlanta Hawks,101.0,121.0
+regular-season,2019-01-25,CHI,LAC,Chicago Bulls,LA Clippers,101.0,106.0
+regular-season,2019-01-27,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,101.0,104.0
+regular-season,2019-02-06,CHI,NOP,Chicago Bulls,New Orleans Pelicans,120.0,125.0
+regular-season,2019-02-09,CHI,WAS,Chicago Bulls,Washington Wizards,125.0,134.0
+regular-season,2019-02-11,CHI,MIL,Chicago Bulls,Milwaukee Bucks,99.0,112.0
+regular-season,2019-02-13,CHI,MEM,Chicago Bulls,Memphis Grizzlies,122.0,110.0
+regular-season,2019-02-23,CHI,BOS,Chicago Bulls,Boston Celtics,126.0,116.0
+regular-season,2019-02-25,CHI,MIL,Chicago Bulls,Milwaukee Bucks,106.0,117.0
+regular-season,2019-03-03,CHI,ATL,Chicago Bulls,Atlanta Hawks,118.0,123.0
+regular-season,2019-03-06,CHI,PHI,Chicago Bulls,Philadelphia 76ers,108.0,107.0
+regular-season,2019-03-08,CHI,DET,Chicago Bulls,Detroit Pistons,104.0,112.0
+regular-season,2019-03-12,CHI,LAL,Chicago Bulls,Los Angeles Lakers,107.0,123.0
+regular-season,2019-03-20,CHI,WAS,Chicago Bulls,Washington Wizards,126.0,120.0
+regular-season,2019-03-23,CHI,UTA,Chicago Bulls,Utah Jazz,83.0,114.0
+regular-season,2019-03-27,CHI,POR,Chicago Bulls,Portland Trail Blazers,98.0,118.0
+regular-season,2019-03-30,CHI,TOR,Chicago Bulls,Toronto Raptors,101.0,124.0
+regular-season,2019-04-06,CHI,PHI,Chicago Bulls,Philadelphia 76ers,96.0,116.0
+regular-season,2019-04-09,CHI,NYK,Chicago Bulls,New York Knicks,86.0,96.0
+regular-season,2019-10-26,CHI,TOR,Chicago Bulls,Toronto Raptors,84.0,108.0
+regular-season,2019-11-01,CHI,DET,Chicago Bulls,Detroit Pistons,112.0,106.0
+regular-season,2019-11-05,CHI,LAL,Chicago Bulls,Los Angeles Lakers,112.0,118.0
+regular-season,2019-11-09,CHI,HOU,Chicago Bulls,Houston Rockets,94.0,117.0
+regular-season,2019-11-12,CHI,NYK,Chicago Bulls,New York Knicks,120.0,102.0
+regular-season,2019-11-16,CHI,BKN,Chicago Bulls,Brooklyn Nets,111.0,117.0
+regular-season,2019-11-18,CHI,MIL,Chicago Bulls,Milwaukee Bucks,101.0,115.0
+regular-season,2019-11-20,CHI,DET,Chicago Bulls,Detroit Pistons,109.0,89.0
+regular-season,2019-11-22,CHI,MIA,Chicago Bulls,Miami Heat,108.0,116.0
+regular-season,2019-11-25,CHI,POR,Chicago Bulls,Portland Trail Blazers,94.0,117.0
+regular-season,2019-12-04,CHI,MEM,Chicago Bulls,Memphis Grizzlies,106.0,99.0
+regular-season,2019-12-06,CHI,GSW,Chicago Bulls,Golden State Warriors,98.0,100.0
+regular-season,2019-12-09,CHI,TOR,Chicago Bulls,Toronto Raptors,92.0,93.0
+regular-season,2019-12-11,CHI,ATL,Chicago Bulls,Atlanta Hawks,136.0,102.0
+regular-season,2019-12-13,CHI,CHA,Chicago Bulls,Charlotte Hornets,73.0,83.0
+regular-season,2019-12-14,CHI,LAC,Chicago Bulls,LA Clippers,109.0,106.0
+regular-season,2019-12-28,CHI,ATL,Chicago Bulls,Atlanta Hawks,116.0,81.0
+regular-season,2019-12-30,CHI,MIL,Chicago Bulls,Milwaukee Bucks,102.0,123.0
+regular-season,2020-01-02,CHI,UTA,Chicago Bulls,Utah Jazz,98.0,102.0
+regular-season,2020-01-04,CHI,BOS,Chicago Bulls,Boston Celtics,104.0,111.0
+regular-season,2020-01-10,CHI,IND,Chicago Bulls,Indiana Pacers,105.0,116.0
+regular-season,2020-01-15,CHI,WAS,Chicago Bulls,Washington Wizards,115.0,106.0
+regular-season,2020-01-18,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,118.0,116.0
+regular-season,2020-01-22,CHI,MIN,Chicago Bulls,Minnesota Timberwolves,117.0,110.0
+regular-season,2020-01-24,CHI,SAC,Chicago Bulls,Sacramento Kings,81.0,98.0
+regular-season,2020-01-27,CHI,SAS,Chicago Bulls,San Antonio Spurs,110.0,109.0
+regular-season,2020-02-06,CHI,NOP,Chicago Bulls,New Orleans Pelicans,119.0,125.0
+regular-season,2020-02-20,CHI,CHA,Chicago Bulls,Charlotte Hornets,93.0,103.0
+regular-season,2020-02-22,CHI,PHX,Chicago Bulls,Phoenix Suns,104.0,112.0
+regular-season,2020-02-23,CHI,WAS,Chicago Bulls,Washington Wizards,126.0,117.0
+regular-season,2020-02-25,CHI,OKC,Chicago Bulls,Oklahoma City Thunder,122.0,124.0
+regular-season,2020-03-02,CHI,DAL,Chicago Bulls,Dallas Mavericks,109.0,107.0
+regular-season,2020-03-06,CHI,IND,Chicago Bulls,Indiana Pacers,102.0,108.0
+regular-season,2020-03-10,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,108.0,103.0
+preseason,2020-12-11,CHI,HOU,Chicago Bulls,Houston Rockets,104.0,125.0
+preseason,2020-12-13,CHI,HOU,Chicago Bulls,Houston Rockets,104.0,91.0
+regular-season,2020-12-23,CHI,ATL,Chicago Bulls,Atlanta Hawks,104.0,124.0
+regular-season,2020-12-26,CHI,IND,Chicago Bulls,Indiana Pacers,106.0,125.0
+regular-season,2020-12-27,CHI,GSW,Chicago Bulls,Golden State Warriors,128.0,129.0
+regular-season,2021-01-03,CHI,DAL,Chicago Bulls,Dallas Mavericks,118.0,108.0
+regular-season,2021-01-18,CHI,HOU,Chicago Bulls,Houston Rockets,125.0,120.0
+regular-season,2021-01-23,CHI,LAL,Chicago Bulls,Los Angeles Lakers,90.0,101.0
+regular-season,2021-01-25,CHI,BOS,Chicago Bulls,Boston Celtics,103.0,119.0
+regular-season,2021-01-30,CHI,POR,Chicago Bulls,Portland Trail Blazers,122.0,123.0
+regular-season,2021-02-01,CHI,NYK,Chicago Bulls,New York Knicks,110.0,102.0
+regular-season,2021-02-03,CHI,NYK,Chicago Bulls,New York Knicks,103.0,107.0
+regular-season,2021-02-08,CHI,WAS,Chicago Bulls,Washington Wizards,101.0,105.0
+regular-season,2021-02-10,CHI,NOP,Chicago Bulls,New Orleans Pelicans,129.0,116.0
+regular-season,2021-02-12,CHI,LAC,Chicago Bulls,LA Clippers,106.0,125.0
+regular-season,2021-02-17,CHI,DET,Chicago Bulls,Detroit Pistons,105.0,102.0
+regular-season,2021-02-20,CHI,SAC,Chicago Bulls,Sacramento Kings,122.0,114.0
+regular-season,2021-02-24,CHI,MIN,Chicago Bulls,Minnesota Timberwolves,133.0,126.0
+regular-season,2021-02-26,CHI,PHX,Chicago Bulls,Phoenix Suns,97.0,106.0
+regular-season,2021-03-01,CHI,DEN,Chicago Bulls,Denver Nuggets,112.0,118.0
+regular-season,2021-03-11,CHI,PHI,Chicago Bulls,Philadelphia 76ers,105.0,127.0
+regular-season,2021-03-12,CHI,MIA,Chicago Bulls,Miami Heat,90.0,101.0
+regular-season,2021-03-14,CHI,TOR,Chicago Bulls,Toronto Raptors,118.0,95.0
+regular-season,2021-03-16,CHI,OKC,Chicago Bulls,Oklahoma City Thunder,123.0,102.0
+regular-season,2021-03-17,CHI,SAS,Chicago Bulls,San Antonio Spurs,99.0,106.0
+regular-season,2021-03-22,CHI,UTA,Chicago Bulls,Utah Jazz,95.0,120.0
+regular-season,2021-03-24,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,94.0,103.0
+regular-season,2021-04-04,CHI,BKN,Chicago Bulls,Brooklyn Nets,115.0,107.0
+regular-season,2021-04-14,CHI,ORL,Chicago Bulls,Orlando Magic,106.0,115.0
+regular-season,2021-04-16,CHI,MEM,Chicago Bulls,Memphis Grizzlies,115.0,126.0
+regular-season,2021-04-17,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,106.0,96.0
+regular-season,2021-04-22,CHI,CHA,Chicago Bulls,Charlotte Hornets,108.0,91.0
+regular-season,2021-04-30,CHI,MIL,Chicago Bulls,Milwaukee Bucks,98.0,108.0
+regular-season,2021-05-03,CHI,PHI,Chicago Bulls,Philadelphia 76ers,94.0,106.0
+regular-season,2021-05-07,CHI,BOS,Chicago Bulls,Boston Celtics,121.0,99.0
+regular-season,2021-05-11,CHI,BKN,Chicago Bulls,Brooklyn Nets,107.0,115.0
+regular-season,2021-05-13,CHI,TOR,Chicago Bulls,Toronto Raptors,114.0,102.0
+regular-season,2021-05-16,CHI,MIL,Chicago Bulls,Milwaukee Bucks,118.0,112.0
+preseason,2021-10-05,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,131.0,95.0
+preseason,2021-10-08,CHI,NOP,Chicago Bulls,New Orleans Pelicans,121.0,85.0
+preseason,2021-10-15,CHI,MEM,Chicago Bulls,Memphis Grizzlies,118.0,105.0
+regular-season,2021-10-22,CHI,NOP,Chicago Bulls,New Orleans Pelicans,128.0,112.0
+regular-season,2021-10-23,CHI,DET,Chicago Bulls,Detroit Pistons,97.0,82.0
+regular-season,2021-10-28,CHI,NYK,Chicago Bulls,New York Knicks,103.0,104.0
+regular-season,2021-10-30,CHI,UTA,Chicago Bulls,Utah Jazz,107.0,99.0
+regular-season,2021-11-06,CHI,PHI,Chicago Bulls,Philadelphia 76ers,105.0,114.0
+regular-season,2021-11-08,CHI,BKN,Chicago Bulls,Brooklyn Nets,118.0,95.0
+regular-season,2021-11-10,CHI,DAL,Chicago Bulls,Dallas Mavericks,117.0,107.0
+regular-season,2021-11-21,CHI,NYK,Chicago Bulls,New York Knicks,109.0,103.0
+regular-season,2021-11-22,CHI,IND,Chicago Bulls,Indiana Pacers,77.0,109.0
+regular-season,2021-11-27,CHI,MIA,Chicago Bulls,Miami Heat,104.0,107.0
+regular-season,2021-11-29,CHI,CHA,Chicago Bulls,Charlotte Hornets,133.0,119.0
+regular-season,2021-12-06,CHI,DEN,Chicago Bulls,Denver Nuggets,109.0,97.0
+regular-season,2021-12-19,CHI,LAL,Chicago Bulls,Los Angeles Lakers,115.0,110.0
+regular-season,2021-12-20,CHI,HOU,Chicago Bulls,Houston Rockets,133.0,118.0
+regular-season,2021-12-26,CHI,IND,Chicago Bulls,Indiana Pacers,113.0,105.0
+regular-season,2021-12-29,CHI,ATL,Chicago Bulls,Atlanta Hawks,131.0,117.0
+regular-season,2022-01-03,CHI,ORL,Chicago Bulls,Orlando Magic,102.0,98.0
+regular-season,2022-01-07,CHI,WAS,Chicago Bulls,Washington Wizards,130.0,122.0
+regular-season,2022-01-11,CHI,DET,Chicago Bulls,Detroit Pistons,133.0,87.0
+regular-season,2022-01-12,CHI,BKN,Chicago Bulls,Brooklyn Nets,112.0,138.0
+regular-season,2022-01-14,CHI,GSW,Chicago Bulls,Golden State Warriors,96.0,138.0
+regular-season,2022-01-19,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,117.0,104.0
+regular-season,2022-01-26,CHI,TOR,Chicago Bulls,Toronto Raptors,111.0,105.0
+regular-season,2022-01-30,CHI,POR,Chicago Bulls,Portland Trail Blazers,130.0,116.0
+regular-season,2022-02-01,CHI,ORL,Chicago Bulls,Orlando Magic,126.0,115.0
+regular-season,2022-02-06,CHI,PHI,Chicago Bulls,Philadelphia 76ers,108.0,119.0
+regular-season,2022-02-07,CHI,PHX,Chicago Bulls,Phoenix Suns,124.0,127.0
+regular-season,2022-02-11,CHI,MIN,Chicago Bulls,Minnesota Timberwolves,134.0,122.0
+regular-season,2022-02-12,CHI,OKC,Chicago Bulls,Oklahoma City Thunder,106.0,101.0
+regular-season,2022-02-14,CHI,SAS,Chicago Bulls,San Antonio Spurs,120.0,109.0
+regular-season,2022-02-16,CHI,SAC,Chicago Bulls,Sacramento Kings,125.0,118.0
+regular-season,2022-02-24,CHI,ATL,Chicago Bulls,Atlanta Hawks,112.0,108.0
+regular-season,2022-02-26,CHI,MEM,Chicago Bulls,Memphis Grizzlies,110.0,116.0
+regular-season,2022-03-04,CHI,MIL,Chicago Bulls,Milwaukee Bucks,112.0,118.0
+regular-season,2022-03-12,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,101.0,91.0
+regular-season,2022-03-21,CHI,TOR,Chicago Bulls,Toronto Raptors,113.0,99.0
+regular-season,2022-03-31,CHI,LAC,Chicago Bulls,LA Clippers,135.0,130.0
+regular-season,2022-04-02,CHI,MIA,Chicago Bulls,Miami Heat,109.0,127.0
+regular-season,2022-04-05,CHI,MIL,Chicago Bulls,Milwaukee Bucks,106.0,127.0
+regular-season,2022-04-06,CHI,BOS,Chicago Bulls,Boston Celtics,94.0,117.0
+regular-season,2022-04-08,CHI,CHA,Chicago Bulls,Charlotte Hornets,117.0,133.0
+playoffs,2022-04-22,CHI,MIL,Chicago Bulls,Milwaukee Bucks,81.0,111.0
+playoffs,2022-04-24,CHI,MIL,Chicago Bulls,Milwaukee Bucks,95.0,119.0
+preseason,2022-10-04,CHI,NOP,Chicago Bulls,New Orleans Pelicans,125.0,129.0
+preseason,2022-10-07,CHI,DEN,Chicago Bulls,Denver Nuggets,131.0,113.0
+preseason,2022-10-11,CHI,MIL,Chicago Bulls,Milwaukee Bucks,127.0,104.0
+regular-season,2022-10-22,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,96.0,128.0
+regular-season,2022-10-24,CHI,BOS,Chicago Bulls,Boston Celtics,120.0,102.0
+regular-season,2022-10-26,CHI,IND,Chicago Bulls,Indiana Pacers,124.0,109.0
+regular-season,2022-10-29,CHI,PHI,Chicago Bulls,Philadelphia 76ers,109.0,114.0
+regular-season,2022-11-02,CHI,CHA,Chicago Bulls,Charlotte Hornets,106.0,88.0
+regular-season,2022-11-07,CHI,TOR,Chicago Bulls,Toronto Raptors,111.0,97.0
+regular-season,2022-11-09,CHI,NOP,Chicago Bulls,New Orleans Pelicans,111.0,115.0
+regular-season,2022-11-13,CHI,DEN,Chicago Bulls,Denver Nuggets,103.0,126.0
+regular-season,2022-11-18,CHI,ORL,Chicago Bulls,Orlando Magic,107.0,108.0
+regular-season,2022-11-21,CHI,BOS,Chicago Bulls,Boston Celtics,121.0,107.0
+regular-season,2022-12-07,CHI,WAS,Chicago Bulls,Washington Wizards,115.0,111.0
+regular-season,2022-12-10,CHI,DAL,Chicago Bulls,Dallas Mavericks,144.0,115.0
+regular-season,2022-12-14,CHI,NYK,Chicago Bulls,New York Knicks,120.0,128.0
+regular-season,2022-12-16,CHI,NYK,Chicago Bulls,New York Knicks,91.0,114.0
+regular-season,2022-12-26,CHI,HOU,Chicago Bulls,Houston Rockets,118.0,133.0
+regular-season,2022-12-28,CHI,MIL,Chicago Bulls,Milwaukee Bucks,119.0,113.0
+regular-season,2022-12-30,CHI,DET,Chicago Bulls,Detroit Pistons,132.0,118.0
+regular-season,2022-12-31,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,102.0,103.0
+regular-season,2023-01-04,CHI,BKN,Chicago Bulls,Brooklyn Nets,121.0,112.0
+regular-season,2023-01-07,CHI,UTA,Chicago Bulls,Utah Jazz,126.0,118.0
+regular-season,2023-01-13,CHI,OKC,Chicago Bulls,Oklahoma City Thunder,110.0,124.0
+regular-season,2023-01-15,CHI,GSW,Chicago Bulls,Golden State Warriors,132.0,118.0
+regular-season,2023-01-23,CHI,ATL,Chicago Bulls,Atlanta Hawks,111.0,100.0
+regular-season,2023-01-31,CHI,LAC,Chicago Bulls,LA Clippers,103.0,108.0
+regular-season,2023-02-02,CHI,CHA,Chicago Bulls,Charlotte Hornets,114.0,98.0
+regular-season,2023-02-04,CHI,POR,Chicago Bulls,Portland Trail Blazers,129.0,121.0
+regular-season,2023-02-06,CHI,SAS,Chicago Bulls,San Antonio Spurs,128.0,104.0
+regular-season,2023-02-13,CHI,ORL,Chicago Bulls,Orlando Magic,91.0,100.0
+regular-season,2023-02-16,CHI,MIL,Chicago Bulls,Milwaukee Bucks,100.0,112.0
+regular-season,2023-02-24,CHI,BKN,Chicago Bulls,Brooklyn Nets,131.0,87.0
+regular-season,2023-02-26,CHI,WAS,Chicago Bulls,Washington Wizards,102.0,82.0
+regular-season,2023-03-03,CHI,PHX,Chicago Bulls,Phoenix Suns,104.0,125.0
+regular-season,2023-03-05,CHI,IND,Chicago Bulls,Indiana Pacers,122.0,125.0
+regular-season,2023-03-15,CHI,SAC,Chicago Bulls,Sacramento Kings,114.0,117.0
+regular-season,2023-03-17,CHI,MIN,Chicago Bulls,Minnesota Timberwolves,139.0,131.0
+regular-season,2023-03-18,CHI,MIA,Chicago Bulls,Miami Heat,113.0,99.0
+regular-season,2023-03-22,CHI,PHI,Chicago Bulls,Philadelphia 76ers,91.0,116.0
+regular-season,2023-03-29,CHI,LAL,Chicago Bulls,Los Angeles Lakers,110.0,121.0
+regular-season,2023-04-02,CHI,MEM,Chicago Bulls,Memphis Grizzlies,128.0,107.0
+regular-season,2023-04-04,CHI,ATL,Chicago Bulls,Atlanta Hawks,105.0,123.0
+regular-season,2023-04-09,CHI,DET,Chicago Bulls,Detroit Pistons,103.0,81.0
+preseason,2023-10-12,CHI,DEN,Chicago Bulls,Denver Nuggets,133.0,124.0
+preseason,2023-10-17,CHI,TOR,Chicago Bulls,Toronto Raptors,102.0,106.0
+preseason,2023-10-19,CHI,MIN,Chicago Bulls,Minnesota Timberwolves,105.0,114.0
+regular-season,2023-10-25,CHI,OKC,Chicago Bulls,Oklahoma City Thunder,104.0,124.0
+regular-season,2023-10-27,CHI,TOR,Chicago Bulls,Toronto Raptors,104.0,103.0
+regular-season,2023-11-03,CHI,BKN,Chicago Bulls,Brooklyn Nets,107.0,109.0
+regular-season,2023-11-06,CHI,UTA,Chicago Bulls,Utah Jazz,130.0,113.0
+regular-season,2023-11-08,CHI,PHX,Chicago Bulls,Phoenix Suns,115.0,116.0
+regular-season,2023-11-12,CHI,DET,Chicago Bulls,Detroit Pistons,119.0,108.0
+regular-season,2023-11-15,CHI,ORL,Chicago Bulls,Orlando Magic,94.0,96.0
+regular-season,2023-11-17,CHI,ORL,Chicago Bulls,Orlando Magic,97.0,103.0
+regular-season,2023-11-18,CHI,MIA,Chicago Bulls,Miami Heat,102.0,97.0
+regular-season,2023-11-20,CHI,MIA,Chicago Bulls,Miami Heat,100.0,118.0
+regular-season,2023-11-30,CHI,MIL,Chicago Bulls,Milwaukee Bucks,120.0,113.0
+regular-season,2023-12-02,CHI,NOP,Chicago Bulls,New Orleans Pelicans,124.0,118.0
+regular-season,2023-12-06,CHI,CHA,Chicago Bulls,Charlotte Hornets,111.0,100.0
+regular-season,2023-12-12,CHI,DEN,Chicago Bulls,Denver Nuggets,106.0,114.0
+regular-season,2023-12-20,CHI,LAL,Chicago Bulls,Los Angeles Lakers,124.0,108.0
+regular-season,2023-12-21,CHI,SAS,Chicago Bulls,San Antonio Spurs,114.0,95.0
+regular-season,2023-12-23,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,95.0,109.0
+regular-season,2023-12-26,CHI,ATL,Chicago Bulls,Atlanta Hawks,118.0,113.0
+regular-season,2023-12-28,CHI,IND,Chicago Bulls,Indiana Pacers,104.0,120.0
+regular-season,2023-12-30,CHI,PHI,Chicago Bulls,Philadelphia 76ers,105.0,92.0
+regular-season,2024-01-05,CHI,CHA,Chicago Bulls,Charlotte Hornets,104.0,91.0
+regular-season,2024-01-10,CHI,HOU,Chicago Bulls,Houston Rockets,124.0,119.0
+regular-season,2024-01-12,CHI,GSW,Chicago Bulls,Golden State Warriors,131.0,140.0
+regular-season,2024-01-20,CHI,MEM,Chicago Bulls,Memphis Grizzlies,125.0,96.0
+regular-season,2024-01-30,CHI,TOR,Chicago Bulls,Toronto Raptors,107.0,118.0
+regular-season,2024-02-03,CHI,SAC,Chicago Bulls,Sacramento Kings,115.0,123.0
+regular-season,2024-02-06,CHI,MIN,Chicago Bulls,Minnesota Timberwolves,129.0,123.0
+regular-season,2024-02-22,CHI,BOS,Chicago Bulls,Boston Celtics,112.0,129.0
+regular-season,2024-02-27,CHI,DET,Chicago Bulls,Detroit Pistons,95.0,105.0
+regular-season,2024-02-28,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,132.0,123.0
+regular-season,2024-03-01,CHI,MIL,Chicago Bulls,Milwaukee Bucks,97.0,113.0
+regular-season,2024-03-11,CHI,DAL,Chicago Bulls,Dallas Mavericks,92.0,127.0
+regular-season,2024-03-14,CHI,LAC,Chicago Bulls,LA Clippers,111.0,126.0
+regular-season,2024-03-16,CHI,WAS,Chicago Bulls,Washington Wizards,127.0,98.0
+regular-season,2024-03-18,CHI,POR,Chicago Bulls,Portland Trail Blazers,110.0,107.0
+regular-season,2024-03-23,CHI,BOS,Chicago Bulls,Boston Celtics,113.0,124.0
+regular-season,2024-03-25,CHI,WAS,Chicago Bulls,Washington Wizards,105.0,107.0
+regular-season,2024-03-27,CHI,IND,Chicago Bulls,Indiana Pacers,125.0,99.0
+regular-season,2024-04-01,CHI,ATL,Chicago Bulls,Atlanta Hawks,101.0,113.0
+regular-season,2024-04-05,CHI,NYK,Chicago Bulls,New York Knicks,108.0,100.0
+regular-season,2024-04-09,CHI,NYK,Chicago Bulls,New York Knicks,117.0,128.0
+play-in,2024-04-17,CHI,ATL,Chicago Bulls,Atlanta Hawks,131.0,116.0
+preseason,2024-10-12,CHI,MEM,Chicago Bulls,Memphis Grizzlies,121.0,124.0
+preseason,2024-10-16,CHI,MIN,Chicago Bulls,Minnesota Timberwolves,125.0,123.0
+preseason,2024-10-18,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,139.0,137.0
+regular-season,2024-10-26,CHI,OKC,Chicago Bulls,Oklahoma City Thunder,95.0,114.0
+regular-season,2024-10-30,CHI,ORL,Chicago Bulls,Orlando Magic,102.0,99.0
+regular-season,2024-11-04,CHI,UTA,Chicago Bulls,Utah Jazz,126.0,135.0
+regular-season,2024-11-07,CHI,MIN,Chicago Bulls,Minnesota Timberwolves,119.0,135.0
+regular-season,2024-11-11,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,113.0,119.0
+regular-season,2024-11-17,CHI,HOU,Chicago Bulls,Houston Rockets,107.0,143.0
+regular-season,2024-11-22,CHI,ATL,Chicago Bulls,Atlanta Hawks,136.0,122.0
+regular-season,2024-11-23,CHI,MEM,Chicago Bulls,Memphis Grizzlies,131.0,142.0
+regular-season,2024-11-29,CHI,BOS,Chicago Bulls,Boston Celtics,129.0,138.0
+regular-season,2024-12-02,CHI,BKN,Chicago Bulls,Brooklyn Nets,128.0,102.0
+regular-season,2024-12-06,CHI,IND,Chicago Bulls,Indiana Pacers,123.0,132.0
+regular-season,2024-12-08,CHI,PHI,Chicago Bulls,Philadelphia 76ers,100.0,108.0
+regular-season,2024-12-13,CHI,CHA,Chicago Bulls,Charlotte Hornets,109.0,95.0
+regular-season,2024-12-21,CHI,BOS,Chicago Bulls,Boston Celtics,98.0,123.0
+regular-season,2024-12-23,CHI,MIL,Chicago Bulls,Milwaukee Bucks,91.0,112.0
+regular-season,2024-12-28,CHI,MIL,Chicago Bulls,Milwaukee Bucks,116.0,111.0
+regular-season,2025-01-04,CHI,NYK,Chicago Bulls,New York Knicks,139.0,126.0
+regular-season,2025-01-06,CHI,SAS,Chicago Bulls,San Antonio Spurs,114.0,110.0
+regular-season,2025-01-10,CHI,WAS,Chicago Bulls,Washington Wizards,138.0,105.0
+regular-season,2025-01-12,CHI,SAC,Chicago Bulls,Sacramento Kings,119.0,124.0
+regular-season,2025-01-14,CHI,NOP,Chicago Bulls,New Orleans Pelicans,113.0,119.0
+regular-season,2025-01-15,CHI,ATL,Chicago Bulls,Atlanta Hawks,94.0,110.0
+regular-season,2025-01-17,CHI,CHA,Chicago Bulls,Charlotte Hornets,123.0,125.0
+regular-season,2025-01-25,CHI,PHI,Chicago Bulls,Philadelphia 76ers,97.0,109.0
+regular-season,2025-01-27,CHI,DEN,Chicago Bulls,Denver Nuggets,129.0,121.0
+regular-season,2025-02-04,CHI,MIA,Chicago Bulls,Miami Heat,133.0,124.0
+regular-season,2025-02-08,CHI,GSW,Chicago Bulls,Golden State Warriors,111.0,132.0
+regular-season,2025-02-11,CHI,DET,Chicago Bulls,Detroit Pistons,92.0,132.0
+regular-season,2025-02-12,CHI,DET,Chicago Bulls,Detroit Pistons,110.0,128.0
+regular-season,2025-02-22,CHI,PHX,Chicago Bulls,Phoenix Suns,117.0,121.0
+regular-season,2025-02-26,CHI,LAC,Chicago Bulls,LA Clippers,117.0,122.0
+regular-season,2025-02-28,CHI,TOR,Chicago Bulls,Toronto Raptors,125.0,115.0
+regular-season,2025-03-04,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,117.0,139.0
+regular-season,2025-03-10,CHI,IND,Chicago Bulls,Indiana Pacers,121.0,103.0
+regular-season,2025-03-13,CHI,BKN,Chicago Bulls,Brooklyn Nets,116.0,110.0
+regular-season,2025-03-27,CHI,LAL,Chicago Bulls,Los Angeles Lakers,119.0,117.0
+regular-season,2025-03-29,CHI,DAL,Chicago Bulls,Dallas Mavericks,119.0,120.0
+regular-season,2025-04-01,CHI,TOR,Chicago Bulls,Toronto Raptors,137.0,118.0
+regular-season,2025-04-04,CHI,POR,Chicago Bulls,Portland Trail Blazers,118.0,113.0
+regular-season,2025-04-09,CHI,MIA,Chicago Bulls,Miami Heat,119.0,111.0
+regular-season,2025-04-11,CHI,WAS,Chicago Bulls,Washington Wizards,119.0,89.0
+play-in,2025-04-16,CHI,MIA,Chicago Bulls,Miami Heat,90.0,109.0
+preseason,2025-10-09,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,119.0,112.0
+preseason,2025-10-12,CHI,MIL,Chicago Bulls,Milwaukee Bucks,121.0,127.0
+preseason,2025-10-16,CHI,MIN,Chicago Bulls,Minnesota Timberwolves,126.0,120.0
+regular-season,2025-10-22,CHI,DET,Chicago Bulls,Detroit Pistons,115.0,111.0
+regular-season,2025-10-27,CHI,ATL,Chicago Bulls,Atlanta Hawks,128.0,123.0
+regular-season,2025-10-29,CHI,SAC,Chicago Bulls,Sacramento Kings,126.0,113.0
+regular-season,2025-10-31,CHI,NYK,Chicago Bulls,New York Knicks,135.0,125.0
+regular-season,2025-11-04,CHI,PHI,Chicago Bulls,Philadelphia 76ers,113.0,111.0
+regular-season,2025-11-10,CHI,SAS,Chicago Bulls,San Antonio Spurs,117.0,121.0
+regular-season,2025-11-21,CHI,MIA,Chicago Bulls,Miami Heat,107.0,143.0
+regular-season,2025-11-22,CHI,WAS,Chicago Bulls,Washington Wizards,121.0,120.0
+regular-season,2025-12-03,CHI,BKN,Chicago Bulls,Brooklyn Nets,103.0,113.0
+regular-season,2025-12-05,CHI,IND,Chicago Bulls,Indiana Pacers,105.0,120.0
+regular-season,2025-12-07,CHI,GSW,Chicago Bulls,Golden State Warriors,91.0,123.0
+regular-season,2025-12-14,CHI,NOP,Chicago Bulls,New Orleans Pelicans,104.0,114.0
+regular-season,2025-12-17,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,127.0,111.0
+regular-season,2025-12-26,CHI,PHI,Chicago Bulls,Philadelphia 76ers,109.0,102.0
+regular-season,2025-12-27,CHI,MIL,Chicago Bulls,Milwaukee Bucks,103.0,112.0
+regular-season,2025-12-29,CHI,MIN,Chicago Bulls,Minnesota Timberwolves,101.0,136.0
+regular-season,2025-12-31,CHI,NOP,Chicago Bulls,New Orleans Pelicans,134.0,118.0
+regular-season,2026-01-02,CHI,ORL,Chicago Bulls,Orlando Magic,121.0,114.0
+regular-season,2026-01-03,CHI,CHA,Chicago Bulls,Charlotte Hornets,99.0,112.0
+regular-season,2026-01-10,CHI,DAL,Chicago Bulls,Dallas Mavericks,125.0,107.0
+regular-season,2026-01-14,CHI,UTA,Chicago Bulls,Utah Jazz,128.0,126.0
+regular-season,2026-01-18,CHI,BKN,Chicago Bulls,Brooklyn Nets,124.0,102.0
+regular-season,2026-01-20,CHI,LAC,Chicago Bulls,LA Clippers,138.0,110.0
+regular-season,2026-01-24,CHI,BOS,Chicago Bulls,Boston Celtics,114.0,111.0
+regular-season,2026-01-26,CHI,LAL,Chicago Bulls,Los Angeles Lakers,118.0,129.0
+regular-season,2026-01-29,CHI,MIA,Chicago Bulls,Miami Heat,113.0,116.0
+regular-season,2026-02-07,CHI,DEN,Chicago Bulls,Denver Nuggets,120.0,136.0
+regular-season,2026-02-19,CHI,TOR,Chicago Bulls,Toronto Raptors,101.0,110.0
+regular-season,2026-02-21,CHI,DET,Chicago Bulls,Detroit Pistons,110.0,126.0
+regular-season,2026-02-22,CHI,NYK,Chicago Bulls,New York Knicks,99.0,105.0
+regular-season,2026-02-24,CHI,CHA,Chicago Bulls,Charlotte Hornets,99.0,131.0
+regular-season,2026-02-26,CHI,POR,Chicago Bulls,Portland Trail Blazers,112.0,121.0
+regular-season,2026-03-01,CHI,MIL,Chicago Bulls,Milwaukee Bucks,120.0,97.0
+regular-season,2026-03-03,CHI,OKC,Chicago Bulls,Oklahoma City Thunder,108.0,116.0
+regular-season,2026-03-16,CHI,MEM,Chicago Bulls,Memphis Grizzlies,132.0,107.0
+regular-season,2026-03-18,CHI,TOR,Chicago Bulls,Toronto Raptors,109.0,139.0
+regular-season,2026-03-19,CHI,CLE,Chicago Bulls,Cleveland Cavaliers,110.0,115.0
+regular-season,2026-03-23,CHI,HOU,Chicago Bulls,Houston Rockets,132.0,124.0
+regular-season,2026-04-01,CHI,IND,Chicago Bulls,Indiana Pacers,126.0,145.0
+regular-season,2026-04-05,CHI,PHX,Chicago Bulls,Phoenix Suns,110.0,120.0
+regular-season,2026-04-10,CHI,ORL,Chicago Bulls,Orlando Magic,103.0,127.0
