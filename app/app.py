@@ -194,7 +194,7 @@ def best_name_match(target_name, candidates):
     return scores.idxmax()
 
 
-# --- 2. CORE ANALYSIS FUNCTION (WITH YEAR RANGE) ---
+# --- 2. CORE ANALYSIS FUNCTION (WITH YEAR RANGE & STRICT BASELINE) ---
 def analyze_cta_game_ridership(
     df_or_path,
     teams,
@@ -203,6 +203,7 @@ def analyze_cta_game_ridership(
     month=None,
     start_year=2010,
     end_year=2026,
+    strict_baseline=False,
 ):
     if isinstance(df_or_path, str):
         df = pd.read_csv(df_or_path)
@@ -240,7 +241,11 @@ def analyze_cta_game_ridership(
     else:
         game_mask = target_playing
 
-    non_game_mask = ~target_playing
+    # Determine baseline non-game days based on toggle
+    if strict_baseline and all_game_cols:
+        non_game_mask = ~df[all_game_cols].any(axis=1)
+    else:
+        non_game_mask = ~target_playing
 
     df_game = df[game_mask]
     df_nongame = df[non_game_mask]
@@ -297,6 +302,15 @@ exclusive_mode = st.sidebar.checkbox(
     ),
 )
 
+strict_baseline_mode = st.sidebar.checkbox(
+    'Strict Baseline (No Games At All)',
+    value=True,  # Enabled by default
+    help=(
+        'When checked, baseline comparison days are restricted exclusively to '
+        'days where NO Chicago sports teams played.'
+    ),
+)
+
 year_range = st.sidebar.slider(
     'Select Year Range',
     min_value=2010,
@@ -332,6 +346,7 @@ try:
         month=selected_month,
         start_year=year_range[0],
         end_year=year_range[1],
+        strict_baseline=strict_baseline_mode,
     )
 
     coords_df = load_station_coordinates(kmz_path)
@@ -404,7 +419,9 @@ try:
     if not map_df.empty and 'lat' in map_df.columns:
         st.subheader('Interactive Chicago Transit & Stadiums Map')
 
-        map_df['marker_size'] = map_df['abs_difference'].abs()
+        # Improved marker sizing: Apply a square-root transformation and minimum floor
+        # so small rider increases are clearly visible instead of vanishing into tiny dots.
+        map_df['marker_size'] = map_df['abs_difference'].abs().apply(lambda x: max(x, 1)) ** 0.5
 
         color_col = (
             'abs_difference'
@@ -417,13 +434,14 @@ try:
             else 'Percentage Increase (%)'
         )
 
-        # Base scatter plot for stations
+        # Base scatter plot for stations (with size_max for proper sizing bounds)
         fig = px.scatter_map(
             map_df,
             lat='lat',
             lon='lon',
             color=color_col,
             size='marker_size',
+            size_max=22,
             hover_name='stationname',
             hover_data={
                 'avg_rides_game': ':.1f',

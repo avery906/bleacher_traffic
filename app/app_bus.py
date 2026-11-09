@@ -121,7 +121,7 @@ def load_csv_dataset(csv_path):
 
 # --- CORE ANALYSIS FUNCTION ---
 def analyze_cta_bus_game_ridership(
-    df, teams, exclusive=False, day_of_week=None, month=None, start_year=2010, end_year=2026
+    df, teams, exclusive=False, day_of_week=None, month=None, start_year=2010, end_year=2026, strict_baseline=True
 ):
     if df.empty:
         return pd.DataFrame()
@@ -151,7 +151,11 @@ def analyze_cta_bus_game_ridership(
     else:
         game_mask = target_playing
 
-    non_game_mask = ~target_playing
+    # Determine baseline non-game days based on strict baseline toggle
+    if strict_baseline and all_game_cols:
+        non_game_mask = ~filtered_df[all_game_cols].any(axis=1)
+    else:
+        non_game_mask = ~target_playing
 
     df_game = filtered_df[game_mask]
     df_nongame = filtered_df[non_game_mask]
@@ -209,6 +213,15 @@ exclusive_mode = st.sidebar.checkbox(
     ),
 )
 
+strict_baseline_mode = st.sidebar.checkbox(
+    'Strict Baseline (No Games At All)',
+    value=True,
+    help=(
+        'When checked, baseline comparison days are restricted exclusively to '
+        'days where NO Chicago sports teams played.'
+    ),
+)
+
 year_range = st.sidebar.slider(
     'Select Year Range',
     min_value=2010,
@@ -245,6 +258,7 @@ try:
         month=selected_month,
         start_year=year_range[0],
         end_year=year_range[1],
+        strict_baseline=strict_baseline_mode,
     )
 
     routes_df = load_bus_routes(kmz_path)
