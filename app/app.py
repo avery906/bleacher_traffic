@@ -6,6 +6,7 @@ import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
+from proximity import add_station_distances, filter_nearby_stations
 
 # --- PAGE CONFIGURATION ---
 st.set_page_config(
@@ -276,16 +277,17 @@ def analyze_cta_game_ridership(
 
 # --- 3. SIDEBAR CONTROLS ---
 st.sidebar.header('Analysis Parameters')
+repo_folder = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 csv_path = st.sidebar.text_input(
     'Rail Dataset Path',
-    value='../CTA_Ridership_All_Teams_2010_Onward.csv',
+    value=os.path.join(repo_folder, 'CTA_Ridership_All_Teams_2010_Onward.csv'),
 )
 kmz_path = st.sidebar.text_input(
-    'Stations KMZ Path', value='../CTA_RailStations.kmz'
+    'Stations KMZ Path', value=os.path.join(repo_folder, 'CTA_RailStations.kmz')
 )
 rail_lines_path = st.sidebar.text_input(
-    'Rail Lines KMZ Path', value='../CTA_RailLines.kmz'
+    'Rail Lines KMZ Path', value=os.path.join(repo_folder, 'CTA_RailLines.kmz')
 )
 
 teams_available = ['cubs', 'whitesox', 'bears', 'blackhawks', 'bulls']
@@ -334,6 +336,33 @@ selected_month = months_dict[selected_month_name]
 metric_mode = st.sidebar.selectbox(
     'Map Color Metric',
     ['Absolute Rider Increase (Count)', 'Relative Increase (%)'],
+)
+
+
+st.sidebar.header("Nearby Stations")
+stadiums_data = [
+    {"name": "Wrigley Field", "team": "Cubs", "lat": 41.9484, "lon": -87.6553},
+    {"name": "Guaranteed Rate Field", "team": "White Sox", "lat": 41.8303, "lon": -87.6338},
+    {"name": "Soldier Field", "team": "Bears", "lat": 41.8623, "lon": -87.6167},
+    {"name": "United Center", "team": "Blackhawks & Bulls", "lat": 41.8807, "lon": -87.6742},
+]
+
+stadium_names = []
+for stadium in stadiums_data:
+    stadium_names.append(stadium["name"])
+
+selected_stadium = st.sidebar.selectbox("Distance from stadium", stadium_names)
+for stadium in stadiums_data:
+    if stadium["name"] == selected_stadium:
+        selected_venue = stadium
+
+nearby_only = st.sidebar.checkbox("Show nearby stations only", value=False)
+radius_miles = st.sidebar.slider(
+    "Radius (miles)", min_value=0.0, max_value=5.0, value=1.0, step=0.25
+)
+st.sidebar.caption(
+    "Straight-line distance, not walking distance. "
+    "Choose game teams separately above."
 )
 
 # --- 4. EXECUTION & MAPPING ---
@@ -403,9 +432,26 @@ try:
 
         map_df = map_df.dropna(subset=['lat', 'lon'])
 
-    # Metrics Summary
+    #Calculate distance only for stations with matched coordinates
+    if not map_df.empty:
+        map_df = add_station_distances(
+            map_df, selected_venue["lat"], selected_venue["lon"]
+        )
+
+    nearby_stations = pd.DataFrame()
+    if not map_df.empty:
+        nearby_stations = filter_nearby_stations(map_df, radius_miles)
+
+    if nearby_only:
+        map_df = nearby_stations.copy()
+        if map_df.empty:
+            st.info("No mapped stations match this radius and the analysis filters.")
+
+    #makes sure the original summary is independent of the distance filter
+    st.subheader("Network-wide Summary")
+    st.caption("Uses the selected teams and dates, without the distance filter.")
     col1, col2, col3 = st.columns(3)
-    col1.metric('Stations Analyzed', len(result_df))
+    col1.metric('Station Records Analyzed', len(result_df))
     if not result_df.empty:
         top_station = result_df.iloc[0]
         col2.metric('Top Impact Station', top_station['stationname'])
@@ -434,6 +480,12 @@ try:
             else 'Percentage Increase (%)'
         )
 
+        map_center = {'lat': 41.8781, 'lon': -87.6298}
+        map_zoom = 10.5
+        if nearby_only:
+            map_center = {'lat': selected_venue['lat'], 'lon': selected_venue['lon']}
+            map_zoom = 12
+
         # Base scatter plot for stations (with size_max for proper sizing bounds)
         fig = px.scatter_map(
             map_df,
@@ -448,16 +500,20 @@ try:
                 'avg_rides_nongame': ':.1f',
                 'abs_difference': ':.1f',
                 'pct_difference': ':.1f%',
+                'distance_miles': ':.3f',
                 'lat': False,
                 'lon': False,
                 'marker_size': False,
                 'join_id': False,
             },
             color_continuous_scale='Viridis',
-            zoom=10.5,
-            center={'lat': 41.8781, 'lon': -87.6298},
+            zoom=map_zoom,
+            center=map_center,
             height=650,
-            labels={color_col: color_label},
+            labels={
+                color_col: color_label,
+                'distance_miles': 'Miles from ' + selected_stadium,
+            },
         )
 
         # Load rail lines and add them underneath the station markers
@@ -476,13 +532,6 @@ try:
             )
 
         # Add Stadium Markers Trace (Covering all 5 teams / 4 major venues)
-        stadiums_data = [
-            {"name": "Wrigley Field", "team": "Cubs", "lat": 41.9484, "lon": -87.6553},
-            {"name": "Guaranteed Rate Field", "team": "White Sox", "lat": 41.8303, "lon": -87.6338},
-            {"name": "Soldier Field", "team": "Bears", "lat": 41.8623, "lon": -87.6167},
-            {"name": "United Center", "team": "Blackhawks & Bulls", "lat": 41.8807, "lon": -87.6742},
-        ]
-
         fig.add_trace(
             go.Scattermap(
                 lat=[s["lat"] for s in stadiums_data],
@@ -508,14 +557,34 @@ try:
             map_style='carto-positron', margin={'r': 0, 't': 0, 'l': 0, 'b': 0}
         )
         st.plotly_chart(fig, use_container_width=True)
-    else:
+    elif not nearby_only:
         st.info(
             'Coordinates could not be matched via ID. Showing table view below.'
         )
 
-    # Data Table View
-    with st.expander('View Raw Station Data Table'):
+    #Keeps the full results available regardless of the map filter
+    with st.expander('View Network-wide Station Data Table'):
         st.dataframe(result_df, use_container_width=True)
+
+    st.subheader("Nearby Stations")
+    st.caption(
+        f"Stations within {radius_miles:g} miles of {selected_stadium}, "
+        "using the selected teams and dates. Distances are straight-line, not walking distances."
+    )
+    nearby_count = 0
+    if not nearby_stations.empty:
+        nearby_count = nearby_stations['station_id'].nunique()
+    st.metric("Nearby Stations", nearby_count)
+
+    if nearby_stations.empty:
+        st.info("No mapped stations match this radius and filters.")
+    else:
+        nearby_columns = [
+            'station_id', 'stationname', 'distance_miles',
+            'avg_rides_game', 'avg_rides_nongame',
+            'abs_difference', 'pct_difference'
+        ]
+        st.dataframe(nearby_stations[nearby_columns], use_container_width=True)
 
 except FileNotFoundError as e:
     st.error(
