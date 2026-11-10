@@ -276,19 +276,7 @@ def analyze_cta_game_ridership(
 
 
 # --- 3. SIDEBAR CONTROLS ---
-st.sidebar.header('Analysis Parameters')
-repo_folder = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-
-csv_path = st.sidebar.text_input(
-    'Rail Dataset Path',
-    value=os.path.join(repo_folder, 'CTA_Ridership_All_Teams_2010_Onward.csv'),
-)
-kmz_path = st.sidebar.text_input(
-    'Stations KMZ Path', value=os.path.join(repo_folder, 'CTA_RailStations.kmz')
-)
-rail_lines_path = st.sidebar.text_input(
-    'Rail Lines KMZ Path', value=os.path.join(repo_folder, 'CTA_RailLines.kmz')
-)
+st.sidebar.header("Game Filters")
 
 teams_available = ['cubs', 'whitesox', 'bears', 'blackhawks', 'bulls']
 selected_teams = st.sidebar.multiselect(
@@ -333,13 +321,14 @@ months_dict = {
 selected_month_name = st.sidebar.selectbox('Month', list(months_dict.keys()), index=0)
 selected_month = months_dict[selected_month_name]
 
+st.sidebar.header("Map Settings")
+
 metric_mode = st.sidebar.selectbox(
     'Map Color Metric',
     ['Absolute Rider Increase (Count)', 'Relative Increase (%)'],
 )
 
 
-st.sidebar.header("Nearby Stations")
 stadiums_data = [
     {"name": "Wrigley Field", "team": "Cubs", "lat": 41.9484, "lon": -87.6553},
     {"name": "Guaranteed Rate Field", "team": "White Sox", "lat": 41.8303, "lon": -87.6338},
@@ -360,9 +349,20 @@ nearby_only = st.sidebar.checkbox("Show nearby stations only", value=False)
 radius_miles = st.sidebar.slider(
     "Radius (miles)", min_value=0.0, max_value=5.0, value=1.0, step=0.25
 )
-st.sidebar.caption(
-    "Straight-line distance, not walking distance. "
-    "Choose game teams separately above."
+
+st.sidebar.header("Data Files")
+
+repo_folder = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+csv_path = st.sidebar.text_input(
+    'Rail Dataset Path',
+    value=os.path.join(repo_folder, 'CTA_Ridership_All_Teams_2010_Onward.csv'),
+)
+kmz_path = st.sidebar.text_input(
+    'Stations KMZ Path', value=os.path.join(repo_folder, 'CTA_RailStations.kmz')
+)
+rail_lines_path = st.sidebar.text_input(
+    'Rail Lines KMZ Path', value=os.path.join(repo_folder, 'CTA_RailLines.kmz')
 )
 
 # --- 4. EXECUTION & MAPPING ---
@@ -567,14 +567,10 @@ try:
         st.dataframe(result_df, use_container_width=True)
 
     st.subheader("Nearby Stations")
-    st.caption(
-        f"Stations within {radius_miles:g} miles of {selected_stadium}, "
-        "using the selected teams and dates. Distances are straight-line, not walking distances."
-    )
     nearby_count = 0
     if not nearby_stations.empty:
         nearby_count = nearby_stations['station_id'].nunique()
-    st.metric("Nearby Stations", nearby_count)
+    st.metric("Nearby Stations", nearby_count, label_visibility="collapsed")
 
     if nearby_stations.empty:
         st.info("No mapped stations match this radius and filters.")
